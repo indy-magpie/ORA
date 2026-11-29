@@ -1,0 +1,33 @@
+# Experimental integration stage freeze
+version: experimental-integration-v1
+frozen: 2026-08-11
+network state at freeze: v0.8 (v0.7 archived separately)
+
+CONTENTS
+  precursor_mechanism_matrix.csv   6 precursors x route compatibility
+  claims.csv                       34 tagged claims
+  phd_material_experiments.csv     15 closed-system lab treatments (Langley Ch.6)
+  phd_actualistic_experiments.csv  6 griddle/pit samples, KEPT SEPARATE by design
+  materials.csv                    4 materials
+  figure_network.png/.pdf          three-regime manuscript figure
+
+OPEN ITEM CARRIED FORWARD
+  Feedstock charge is stated in the thesis as 'approximately 65 mL of rapeseed oil'
+  against 4 g of matrix (Ch.6 methods). Bondetti used 65 mg against 100 mg. Under
+  verification by the author; frozen as-stated with the query flagged in the
+  feedstock_charge field. Does not affect isomer PERCENTAGES or E/H, which are
+  within-sample ratios; it does affect any absolute or normalised quantity.
+
+# sha256  file
+12bee6fc8c981ca71e905f82b851755bc868e021d53956bb28ff268207db8fa2  09_experimental_bridge.py
+c70574d311e3e192c8b454a147bbddf6fde528adc905bda70acf64349d45dbbd  build_claims.py
+98bcb0be7f941c2a9bb838d7460de0a93de545f6f7c4d8706b58a987fd06fcca  build_figure.py
+62947c465300a0f315c6f9c2703a7f609aae6a7ca3a4c4e8ec7f7ddf539fd66a  build_phd_experiments.py
+bfca4d7b2c4edbc30a1b1f96901402ba86e92076c26323d83d01f51717365494  build_precursor_matrix.py
+8b2256a6167526bfb5bba0ee0e8bc607e29aa15a09bcd61f5175e4f516de0ae6  claims.csv
+203a734a214f4817b70dcd87ca99312f7c287b38db2769cad75652efe25619ec  figure_network.pdf
+337f7d7c2286fc1cb3949d59d4440e6e017006ee33144035f8b34b93c8aeecfa  figure_network.png
+7c9c13c877a1c555c9731f74e868be91ec7c76ab16a73e828d88c9d273e9f2af  materials.csv
+a3a5c36f46461cadf58d79ce42aa20ca29fe234c4ba56a3925c665df96275a80  phd_actualistic_experiments.csv
+b79ee68d54be162cb899cd8b897962a9db49c33acb318b5f182791cf7e5cc222  phd_material_experiments.csv
+b8a11375e85b63ddb4d40e9fcfb3298d1f6a81bc33200bead73e45baa60116d8  precursor_mechanism_matrix.csv

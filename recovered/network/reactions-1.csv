@@ -1,0 +1,33 @@
+reaction_id,reactant_id,product_id,transformation_type,reversible,proposed_conditions,mechanism_family,scheme_label
+R001,C001,C010,alkali isomerisation to conjugated triene,no,270 C; clay metal ions proposed as catalyst,base/metal-ion mediated double-bond migration,Hansel Scheme 1 step 1 / Evershed Fig. 1 step 1
+R002,C010,C011,"1,5-hydrogen shift",yes,thermal,sigmatropic hydrogen shift,Evershed Fig. 1 step 2
+R003,C011,C012,"1,7-hydrogen shift",yes,thermal,sigmatropic hydrogen shift,Evershed Fig. 1 step 5
+R004,C011,C013,E/Z (cis/trans) isomerisation,yes,thermal,geometric isomerisation,Evershed Fig. 1 step 3
+R005,C013,C014,intramolecular Diels-Alder (IMDA) ring closure,yes (drawn),thermal,IMDA [4+2] cycloaddition,"Evershed Fig. 1, left IMDA arrow"
+R006,C012,C015,intramolecular Diels-Alder (IMDA) ring closure,yes (drawn),thermal,IMDA [4+2] cycloaddition,"Evershed Fig. 1, right IMDA arrow"
+R007,C014,C016,aromatisation (dehydrogenation),no,stated to be rapid and energetically favourable at cooking temperatures; hydrogen acceptor unspecified,dehydrogenative aromatisation,"Evershed Fig. 1 step 4, left"
+R008,C015,C017,aromatisation (dehydrogenation),no,as R007,dehydrogenative aromatisation,"Evershed Fig. 1 step 4, right"
+R009,C011,C018,double-bond migration prior to cyclisation/aromatisation,yes,protracted heating,positional isomerisation generating the full C-I series,NOT DRAWN in any scheme; invoked in Evershed 2008 text
+R010,C003,C024,desaturation (loss of hydrogen) during heating,no,"protracted heating, 270 C",thermal dehydrogenation,NOT DRAWN; Evershed 2008 text only
+R011,C002,C024,desaturation (loss of hydrogen) during heating,no,"protracted heating, 270 C",thermal dehydrogenation,NOT DRAWN; Evershed 2008 text only
+R012,C001,C018,"overall conversion, a-C18:3 to APAA-C18",no,"270 C, 17 h, in vacuo, potsherd (Evershed); 5 h 270 C open with ceramic powder (Bondetti)",sum of R001-R009,overall
+R013,C004,C018,"overall conversion, g-C18:3 to APAA-C18",no,"270 C, 17 h, in vacuo, potsherd","as R012 but from D6,9,12",overall
+R014,C016,C021,thermal degradation of APAA to omega-phenylalkanoic acid,no,"protracted heating, open vial",side-chain loss,not in any scheme
+R015,C016,C022,oxidative degradation of APAA to benzoic acids,no,"270 C, 17 h, oxygen present",oxidative ring-substituent cleavage,not in any scheme
+R016,C001,C023,oxidative cleavage at double bonds to diacids,no,heating; occurs at 120 C as well as 270 C,oxidative cleavage,not in any scheme
+R017,C005,,"NO REACTION (saturated control, C18:0)",n/a,"5 h, 270 C, with and without ceramic",none,control
+R018,C006,,"NO REACTION (saturated control, C16:0)",n/a,"270 C, 17 h, in vacuo, potsherd",none,control
+R019,C001,C014,cyclisation via allylic radical intermediates,no,"thermal, no prior alkali isomerisation",COMPETING PATHWAY: allylic radical,invoked in Bondetti 2021; explicitly EXCLUDED as an APAA route by Hansel 2004
+R030,C011,C039,"intramolecular Diels-Alder to a bicyclic, then aromatisation to an alkylindanyl ester",no,"alkali isomerisation to the 9,11,15-triene, diene migration to 8,10, then IMDA and loss of 2H","IMDA: the 8,10-diene reacts with the D15 bond as dienophile","Eckert Part III scheme; THE BICYCLIC BRANCH, distinct from the APAA branch"
+R031,C028,C038,"aromatisation of an alkylcyclohexadiene with ELIMINATION OF AN ALKANE, giving the unsubstituted omega-phenylalkanoate",no,during aromatisation of the cyclisate,aromatisation with dealkylation,Eckert Part IV; replaces the APAA-degradation reading
+R032,C040,,NO CYCLISATION (diene control under alkali),n/a,"0.5-fold molar excess NaOH in diethylene glycol, 220 C, 6 h",none; at least three conjugated or conjugatable double bonds are required,Sagredos 1971 Table 2
+R028,C028,C036,"reduction of a cyclohexadiene to a cyclohexyl acid (HCFA), the hydrogen-accepting half of the disproportionation",no,Pt/C or Pd/C,"disproportionation, acceptor half","Scharmann 1969 Abb. 1, drawn as the obligate partner of AFA"
+R029,C002,C037,catalytic aromatisation of the FREE acid with decarboxylation to an alkylphenol,no,Pd/C,aromatisation with loss of the carboxyl and phenolic hydroxylation,"Scharmann 1969, Fraction 8; occurs only from free linoleic acid"
+R027,C028,C018,aromatisation by hydrogen transfer and DISPROPORTIONATION,no,alkaline pulping then distillation (industrial); no defined temperature,"disproportionation: one cyclohexadiene donates hydrogen to another, so no external hydrogen acceptor is required","Hase, Hase and Anderegg 1978 discussion"
+R024,C002,C033,"allylic radical H abstraction, double-bond randomisation, ring closure",no,"200 C, 200 h, in air, neat ester, no catalyst",free-radical allylic route to a MONOCYCLIC cyclohexene,Michael 1966 II Fig. 4 and III discussion
+R025,C033,C018,dehydrogenation of a monocyclic cyclohexene to the aromatic APAA,no,thermally in the original reaction; demonstrated separately over Pd on carbon,dehydrogenative aromatisation (loss of 3H per Michael Fig. 4),Michael 1966 II Fig. 4; Michael 1966 III dehydrogenation experiment
+R026,C011,C028,cyclisation of a FULLY conjugated triene to a monocyclic cyclohexadiene,no,thermal,"cyclohexadienoic pathway, distinct from the IMDA route","Matikainen 1997, explicitly distinguished from IMDA"
+R021,C001,C025,"alkali isomerisation, PREPARATIVE (base reagent, separate operation)",no,"NaOH in glycerol, 210 C, 2 h, then re-methylation",base-mediated conjugation,Matikainen 2003 experimental; step 1 of the ORA scheme in reality
+R022,C025,C026,"1,5-hydrogen shift then IMDA to bicyclic hexahydroindene",no,"5% in decalin, sealed ampoule under argon, 260-270 C, 17 h",sigmatropic shift then IMDA [4+2] via anti transition state,"Matikainen 2003 Schemes 1 and 2, routes A and B"
+R023,C028,C018,successive aromatisations of a monocyclic cyclohexadiene to APAAs,no,260-270 C,dehydrogenative aromatisation,"Matikainen 2003, one sentence, citing Hase et al. 1978"
+R020,C001,C014,concerted cyclisation without discrete conjugation step,no,thermal,COMPETING PATHWAY: concerted,Destaillats and Angers 2005

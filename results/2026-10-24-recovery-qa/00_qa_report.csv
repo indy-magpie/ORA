@@ -1,0 +1,30 @@
+check,status,detail
+treatment_id unique,PASS,0 duplicates
+sample_id unique,PASS,0 duplicates
+precursor_ufa product unique,PASS,
+no unrecognised strings in treatment value columns,PASS,{}
+no unrecognised strings in field value columns,PASS,{}
+treatments.ceramic vocabulary,PASS,unexpected []
+treatments.atmosphere vocabulary,PASS,unexpected []
+treatments.APAA_C18_detected vocabulary,PASS,unexpected []
+treatments.APAA_C20_detected vocabulary,PASS,unexpected []
+treatments.source_in_paper vocabulary,PASS,unexpected []
+field.APAA_C18_detected vocabulary,PASS,unexpected []
+treatments: no partial isomer vectors (all-9 or none),PASS,partial: []
+field_samples: no partial isomer vectors (all-9 or none),PASS,partial: []
+treatments: complete compositions sum to 100 +/- 1.5,PASS,off: []
+field_samples: complete compositions sum to 100 +/- 1.5,PASS,off: []
+ceramic=no implies ceramic_powder_mg=0,PASS,0 rows
+ceramic=yes implies ceramic_powder_mg>0,PASS,
+APAA_C18_detected=no implies no isomer values,PASS,isomer values present on a non-detection row
+detection=yes without isomer data is confined to the without-powder arm,PASS,14 rows lack isomers
+stored E_over_H reproduces E/H,PASS,max dev 0.0005
+every S1B foodstuff joins to the Table S3 precursor table,PASS,unmatched []
+no orphan rows in Table S3,PASS,orphans []
+isomers_long record_ids all resolve,PASS,unresolved []
+isomers_long has 9 parts per record,PASS,0 records with != 9
+isomers_long row count matches wide,PASS,long=657 expected=657
+Table S3 rows sum to 100 +/- 1,WARN,4 rows outside; worst: Cod Liver Oil = 100.1
+every treatment row carries a source table,PASS,
+every field row carries a source table,PASS,
+source CSVs match the v1.0 freeze manifest,PASS,"changed: []. If this is a deliberate transcription fix, correct the source, re-run the freeze, and bump the version. Analytical changes belong in scripts, not in data/."

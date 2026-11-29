@@ -1,0 +1,10 @@
+letter,n_alkyl,m_methylene,formula,hansel2004,evershed2008,bondetti2021,assignment_status,notes
+A,8 (only if the letter series is shared),2,CH3(CH2)8-C6H4-(CH2)2-CO2H,"not detected; n>6 reported undetectable, ascribed to steric restriction",not reported; Evershed labels only C to I,"reported, typically <1% of total",UNRESOLVED,Exists only in Bondetti's lettering.
+B,7 (only if shared),3,CH3(CH2)7-C6H4-(CH2)3-CO2H,not detected,not reported,"reported, low abundance",UNRESOLVED,As A.
+C,6,4,CH3(CH2)6-C6H4-(CH2)4-CO2H,"n=6, the longest side chain observed",C; present from a-C18:3 and g-C18:3,reported,ASSIGNED (Evershed 2008 Fig. 4),
+D,5,5,CH3(CH2)5-C6H4-(CH2)5-CO2H,n=5,"D; maximal from C18:2, g-C18:3 and horse adipose fat",reported,ASSIGNED,
+E,4,6,CH3(CH2)4-C6H4-(CH2)6-CO2H,n=4,E; maximal from C18:1 and C18:2,reported; numerator of the E/H index,ASSIGNED,
+F,3,7,CH3(CH2)3-C6H4-(CH2)7-CO2H,n=3,"F; the PREDICTED principal product of a-C18:3 via the 1,5 shift, and maximal from rapeseed oil and cod liver oil",reported; part of the E+F index,ASSIGNED AND MECHANISTICALLY ANCHORED,"Ring spans C9-C14 of a-linolenic acid, leaving a four-carbon alkyl chain. The one isomer tied to a specific mechanistic step by both prediction and observation."
+G,2,8,CH3(CH2)2-C6H4-(CH2)8-CO2H,n=2,"G; its abundance is the stated evidence for the 1,7 shift",reported; elevated under sealed/anaerobic conditions,ASSIGNED AND MECHANISTICALLY ANCHORED,"Ring spans C10-C15, leaving a three-carbon alkyl chain."
+H,1,9,CH3CH2-C6H4-(CH2)9-CO2H,n=1,H,reported; denominator of the E/H index,ASSIGNED,
+I,0,10,CH3-C6H4-(CH2)10-CO2H,n=0,I,reported,ASSIGNED,

@@ -1,0 +1,10 @@
+# Bondetti 2021 dataset freeze
+version: 1.0
+frozen: 2026-08-11
+source: Bondetti et al. 2021, Archaeometry 63(3):594-608, Tables 1/S1A/S1B/S2/S3 (CC-BY)
+
+# sha256  filename
+125ffcaab3a1ba7dd849aa2dbb6b4aa8e99eb509f6df3ea3c87d4c5347b20474  bondetti2021_field_samples.csv
+ec1a8970d14888fa30d8af111bab1d38a3c3df9f199605e47af0917e9ffedf2f  bondetti2021_isomers_long.csv
+4d344a43d03f90ef7d56154cb987fb1a7b5dc0dced8d40978d1cbeb941f04931  bondetti2021_precursor_ufa.csv
+c3b31230c57922f9016323ea11fb9c2307a0195e1f907064215433c9a2966b00  bondetti2021_treatments.csv
