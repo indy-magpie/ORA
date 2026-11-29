@@ -107,6 +107,22 @@ Before adding evidence or interpreting outputs, read
 [the provenance convention](docs/provenance.md) and
 [the reproducibility checklist](docs/reproducibility.md).
 
+## Codex research tasks
+
+The [Codex handoff](docs/codex-handoff.md) starts a bounded research loop with
+[13 task cards](docs/codex-tasks.md), a [durable queue](workflow/tasks.json),
+source checking and separate review. See [the loop protocol](docs/codex-loop.md)
+for checkpoints, acceptance records, dependencies and blocked tasks.
+
+```sh
+python scripts/check_workflow.py next
+python scripts/check_workflow.py check
+```
+
+All tasks initially remain pending. These files prepare the work; they do not
+run a scheduler or establish new scientific results. The checker validates
+task records, commit ancestry and artifact hashes, not scientific correctness.
+
 ## Scope and reuse
 
 Keep this as files, CSV tables and small scripts. A database, workflow platform
