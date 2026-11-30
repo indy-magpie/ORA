@@ -1,0 +1,98 @@
+{
+  "task_id": "ORA-07",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "576de1482521049adcbec025859360c97eebdc6c",
+  "artifact_commit": "8e7470547a00eba26eb0b0b57f9bec2378a7ac71",
+  "summary": "Selected the held-out comparator and specified dependency, fitting and sensitivity checks.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-07-code-review.md",
+      "sha256": "83a2f4e6f4e93ae415f23e8111a76f7c406d42ab929ccbd9c99e6fbcffa98d89"
+    },
+    {
+      "path": "analysis/plan.md",
+      "sha256": "98a56cd63551a4529ac48dd18d8f6775dacca0828bc2a0f28c96a1fb8f5dc15c"
+    },
+    {
+      "path": "workflow/logs/ORA-07-1.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-07-2.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/logs/ORA-07-3.txt",
+      "sha256": "122675dccb7dcfb542da5ac7694edba581d4a5758050e42187fd4bc657b293a1"
+    },
+    {
+      "path": "workflow/logs/ORA-07-4.txt",
+      "sha256": "fab791ae8cee3281d2dce9d2aa920fde097f4e1eccd158145ad6004cc7cff31b"
+    },
+    {
+      "path": "workflow/reviews/ORA-07-attempt-1.md",
+      "sha256": "af69aacf0b4a6769dd3ad7431617b520a2ef2b2671cb93f02f537261a71ee4e0"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-07-1.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-07-2.txt"
+    },
+    {
+      "command": "rg -n 'ac.load|ac.OUT|to_csv|ac.save|/mnt/user-data|/home/claude|from scipy|^import matplotlib' recovered/bondetti/*.py recovered/integration/09_experimental_bridge.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-07-3.txt"
+    },
+    {
+      "command": "sha256sum recovered/bondetti/*.py recovered/integration/09_experimental_bridge.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-07-4.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-07-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-07-code-review.md",
+        "analysis/plan.md",
+        "workflow/reviews/ORA-07-attempt-1.md#ORA-07-C1"
+      ]
+    },
+    {
+      "id": "ORA-07-C2",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-07-code-review.md",
+        "analysis/plan.md",
+        "workflow/reviews/ORA-07-attempt-1.md#ORA-07-C2"
+      ]
+    },
+    {
+      "id": "ORA-07-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-07-code-review.md",
+        "analysis/plan.md",
+        "workflow/reviews/ORA-07-attempt-1.md#ORA-07-C3"
+      ]
+    }
+  ],
+  "source_checks": [],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-07-attempt-1.md"
+  },
+  "limitations": [
+    "No full analysis executed or underlying measurements verified."
+  ]
+}
