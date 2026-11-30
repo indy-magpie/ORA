@@ -12,8 +12,8 @@
       "title": "Confirm the baseline and provenance rules",
       "depends_on": [],
       "validation": "repository",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -29,7 +29,8 @@
           "id": "ORA-01-C3",
           "description": "The provenance rules, task dependencies and reproducibility gaps are checked against the repository; no scientific acceptance is inferred from QA."
         }
-      ]
+      ],
+      "base_commit": "062dc76497e7f7355ca2b878836d122783d17c50"
     },
     {
       "id": "ORA-02",

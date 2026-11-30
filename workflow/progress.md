@@ -1,12 +1,5 @@
 # Research checkpoint
 
-Status: workflow prepared; no queued research task has started.
+ORA-01 · attempt 1 · in_progress
 
-- Scaffold baseline: `c41c665288ef591b2dd0b7cadad17fd399db3752`.
-- Next task: ORA-01, confirm the baseline and provenance rules.
-- Research acceptance reports: none. All 13 tasks are pending.
-- Active worker or recurring schedule: none started by this setup.
-- Next action: open ORA in Codex and use `docs/codex-handoff.md`.
-
-Replace this short checkpoint with actual progress on the first research run.
-Retain detailed evidence in task reports and Git history, not a growing diary.
+Base commit `062dc76497e7f7355ca2b878836d122783d17c50`. Verify the protected paths against c41c665, inspect reviewed-table headers and reproduce the historical QA check. Input hashes are in docs/recovery_manifest.csv.
