@@ -1,0 +1,44 @@
+======================================================================
+ERROR: test_blocked_source_does_not_prevent_independent_code_audit (test_workflow.WorkflowChecks.test_blocked_source_does_not_prevent_independent_code_audit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/ORA/tests/test_workflow.py", line 134, in test_blocked_source_does_not_prevent_independent_code_audit
+    self.assertEqual(workflow.choose(tasks)["task_id"], "ORA-07")
+                     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'task_id'
+
+======================================================================
+ERROR: test_initial_queue_selects_baseline (test_workflow.WorkflowChecks.test_initial_queue_selects_baseline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/ORA/tests/test_workflow.py", line 66, in test_initial_queue_selects_baseline
+    self.assertEqual(workflow.choose(tasks)["task_id"], "ORA-01")
+                     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'task_id'
+
+======================================================================
+ERROR: test_valid_historical_report_survives_later_output_edit (test_workflow.WorkflowChecks.test_valid_historical_report_survives_later_output_edit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/ORA/tests/test_workflow.py", line 91, in test_valid_historical_report_survives_later_output_edit
+    self.assertEqual(workflow.choose(workflow.validate(self.repo, self.queue))["task_id"], "ORA-02")
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'task_id'
+
+======================================================================
+FAIL: test_premature_completion_is_rejected (test_workflow.WorkflowChecks.test_premature_completion_is_rejected)
+----------------------------------------------------------------------
+check_workflow.Invalid: ORA-02: stale blocker on non-blocked task
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/ORA/tests/test_workflow.py", line 81, in test_premature_completion_is_rejected
+    with self.assertRaisesRegex(workflow.Invalid, "dependency is not done"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "dependency is not done" does not match "ORA-02: stale blocker on non-blocked task"
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.083s
+
+FAILED (failures=1, errors=3)
