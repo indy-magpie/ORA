@@ -1,0 +1,115 @@
+{
+  "task_id": "ORA-02",
+  "attempt": 2,
+  "status": "done",
+  "base_commit": "b2a4c54af10c55b257d889f859b02bac69f51d3b",
+  "artifact_commit": "f45747c493732db7c5268f9395653e097b9064d4",
+  "summary": "Verified primary article, supplement and source routes to the four frozen inputs.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-02-sources.md",
+      "sha256": "1380c0386af200f3e4e4b358b7d871492dbcb5382d26a52a87e86b36a516fc3e"
+    },
+    {
+      "path": "data/raw/source_manifest.csv",
+      "sha256": "7733ac4146da1cca169f5641c6ed7faee16aced0cf1ff6d479cae08fc34d32ce"
+    },
+    {
+      "path": "data/literature/references.csv",
+      "sha256": "ab5070d905705cfb0930f7b3aba4a27fce6f72407d1c12acdd8de216076dc2d4"
+    },
+    {
+      "path": "workflow/logs/ORA-02-attempt-2-1.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-02-attempt-2-2.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/logs/ORA-02-attempt-2-3.txt",
+      "sha256": "7cbd92be5797aa7e09a0bad58940539928bdbc50166b8f05b3f19dc62351e874"
+    },
+    {
+      "path": "workflow/reviews/ORA-02-attempt-2.md",
+      "sha256": "8eb4f3d628e5daad1d12b30a4c677555a2ee502904f9d84bf3a49b41dca0e469"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-02-attempt-2-1.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-02-attempt-2-2.txt"
+    },
+    {
+      "command": "sha256sum work/primary/PMC8247306/* && unzip -tq work/primary/PMC8247306/ARCM-63-594-s001.docx",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-02-attempt-2-3.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-02-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-02-sources.md",
+        "data/raw/source_manifest.csv",
+        "data/literature/references.csv",
+        "workflow/reviews/ORA-02-attempt-2.md#ORA-02-C1"
+      ]
+    },
+    {
+      "id": "ORA-02-C2",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-02-sources.md",
+        "data/raw/source_manifest.csv",
+        "data/literature/references.csv",
+        "workflow/reviews/ORA-02-attempt-2.md#ORA-02-C2"
+      ]
+    },
+    {
+      "id": "ORA-02-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-02-sources.md",
+        "data/raw/source_manifest.csv",
+        "data/literature/references.csv",
+        "workflow/reviews/ORA-02-attempt-2.md#ORA-02-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Identity and article licence",
+      "source": "REF-0001",
+      "locator": "article.xml front/article-meta/article-id, title-group, contrib-group, permissions/license",
+      "assessment": "Read directly. DOI 10.1111/arcm.12631 and print citation agree with Crossref. Version of record is CC BY-NC 4.0."
+    },
+    {
+      "claim": "Laboratory treatment, field sample and long profile routes",
+      "source": "REF-0001",
+      "locator": "Article Table 1, supplementary-material arcm12631-supitem-0001; ARCM-63-594-s001.docx Tables S1A, S1B and S2, including A\u2013I columns and S2 note",
+      "assessment": "Read directly. Treatment arms and field sample blocks supply distinct source keys. Recovered identifiers and individual values require subsequent transcription audits."
+    },
+    {
+      "claim": "Precursor composition source",
+      "source": "REF-0001",
+      "locator": "ARCM-63-594-s001.docx Table S3, Product and Yielding C18:1/2/3 (%) columns",
+      "assessment": "Initial product percentages appear in S3. S4 reports correlations. No correction or explanation of nonclosure is inferred."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-02-attempt-2.md"
+  },
+  "limitations": [
+    "Individual values, denominators and replicate independence await dataset audits. Supplement redistribution rights remain unresolved."
+  ]
+}

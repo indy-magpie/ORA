@@ -1,5 +1,3 @@
 # Research checkpoint
 
-ORA-02 · attempt 2 · review
-
-Base commit `b2a4c54af10c55b257d889f859b02bac69f51d3b`. Primary XML and DOCX inspected; review source_manifest.csv, REF-0001 and ORA-02-sources.md.
+ORA-02 attempt 2 complete. Artifact commit `f45747c493732db7c5268f9395653e097b9064d4`. Checks and reviewed hashes are in workflow/reports/ORA-02-attempt-2.json. Run `python scripts/check_workflow.py next` to select the next eligible card.
