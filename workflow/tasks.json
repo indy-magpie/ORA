@@ -256,8 +256,8 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -273,7 +273,8 @@
           "id": "ORA-10-C3",
           "description": "Observed products, intermediate evidence, author mechanisms and project hypotheses remain distinct, including contrary evidence and condition-specific limits."
         }
-      ]
+      ],
+      "base_commit": "b32f788a275b9c8cba14665a128305bb85dc7d27"
     },
     {
       "id": "ORA-11",
