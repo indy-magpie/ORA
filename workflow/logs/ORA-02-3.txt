@@ -1,0 +1,4 @@
+$ curl -fLsS --max-time 20 "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/arcm.12631&format=json" -o /tmp/ora-epmc.json
+curl: (22) The requested URL returned error: 403
+
+exit_code=22

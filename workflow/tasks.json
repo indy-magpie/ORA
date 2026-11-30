@@ -39,10 +39,13 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "in_progress",
+      "status": "blocked",
       "attempts": 1,
-      "report": null,
-      "blocker": null,
+      "report": "workflow/reports/ORA-02-attempt-1.json",
+      "blocker": {
+        "reason": "Required primary article and supporting tables unavailable. Publisher and authoritative lookup endpoints returned 403.",
+        "resume_when": "Resume when a lawful article and supplement are supplied or the publisher/repository endpoints are accessible."
+      },
       "acceptance": [
         {
           "id": "ORA-02-C1",

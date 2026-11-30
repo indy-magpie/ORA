@@ -1,0 +1,4 @@
+$ curl -fLsS --max-time 20 https://api.crossref.org/works/10.1111/arcm.12631 -o /tmp/ora-metadata.json
+curl: (22) The requested URL returned error: 403
+
+exit_code=22

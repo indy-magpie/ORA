@@ -1,0 +1,5 @@
+# Bondetti source access checkpoint
+
+On 30 November 2026 the recovered APAA_reference_corpus.xlsx, sheet1.xml row 32, supplied a candidate citation for Bondetti and colleagues, Archaeometry 63(3), 594–608, DOI 10.1111/arcm.12631. The workbook's verification and licensing labels have no independent authority. No publication or supplement was present in the research checkout or shared downloads. Crossref metadata, the Wiley article and Europe PMC lookup all returned HTTP 403. See workflow/logs/ORA-02-*.txt. No primary file, digest, authoritative bibliographic record or verified redistribution licence was obtained. No REF was promoted.
+
+The source manifest records leads from the frozen CSVs and recovered README. The laboratory and field identifiers in the long table need to be joined to the corresponding source rows. The older unsuffixed treatments table additionally cites Table 1 and prose. Check the article, captions and all supporting files to resolve those differences and identify the actual supplement inventory before auditing values.

@@ -1,0 +1,8 @@
+{
+  "task_id": "ORA-02",
+  "attempt": 1,
+  "status": "blocked",
+  "summary": "Required primary article and supporting tables unavailable. Publisher and authoritative lookup endpoints returned 403.",
+  "base_commit": "8fe4471663ea15b252aad6327a6c32a580d738d5",
+  "resume_when": "Resume when a lawful article and supplement are supplied or the publisher/repository endpoints are accessible."
+}

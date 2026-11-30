@@ -1,5 +1,3 @@
 # Research checkpoint
 
-ORA-02 · attempt 1 · in_progress
-
-Base commit `8fe4471663ea15b252aad6327a6c32a580d738d5`. Check publisher metadata and supplementary material against frozen CSV source columns. Remote delivery blocked by GitHub GH007 commit-email privacy.
+ORA-02 blocked. Required primary article and supporting tables unavailable. Publisher and authoritative lookup endpoints returned 403. Resume when a lawful article and supplement are supplied or the publisher/repository endpoints are accessible. Inspect the next eligible card. GitHub rejected checkpoint delivery (GH007).
