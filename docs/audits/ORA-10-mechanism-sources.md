@@ -1,0 +1,7 @@
+# Distinguishing ring formation from aromatisation
+
+The first audit targets the monoene-to-ring claim because accepting ring formation as evidence of aromatisation would join two distinct steps in the proposed network. The three reaction_evidence snapshots contain 27, 53 and 57 records respectively. Each retains R020/S-DestaillatsAngers2005 with experiment “not extracted”. Their repeated study ID supplies no independent experiment. The standalone integration notes distinguish the CLA experimental paper (107, 167–172) from the CFAM review (107, 767–772). Neither was accessible here.
+
+The notes' verification queue item 1 points to Dobson, Christie and Sebedio (1996), Chemistry and Physics of Lipids 82, 101–110. This remains a bibliographic lead. The notes attribute saturated cyclic products to the study through the CFAM review. The underlying chromatograms, identifications, heating conditions and any limits on aromatic product detection await direct checking. The proposed connection to archaeological APAAs and alternative route via desaturation remain open. The source/claim table retains the different evidential levels.
+
+No primary text was found in the checkout or shared sources. The Crossref and Europe PMC searches returned 403 on 30 November 2026 (workflow/logs/ORA-10-1.txt and -2.txt). Obtain the experimental article and cited review, verify their identities and inspect the experimental section and product evidence before accepting either claim. No REF or mechanism edge was promoted.

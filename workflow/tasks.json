@@ -256,10 +256,13 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "in_progress",
+      "status": "blocked",
       "attempts": 1,
-      "report": null,
-      "blocker": null,
+      "report": "workflow/reports/ORA-10-attempt-1.json",
+      "blocker": {
+        "reason": "Decisive monoene ring-product study and CFAM review unavailable for checking. The recovered attribution cannot establish the aromatic step.",
+        "resume_when": "Resume with lawful access to the Dobson 1996 experimental article and Destaillats CFAM review."
+      },
       "acceptance": [
         {
           "id": "ORA-10-C1",

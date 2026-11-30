@@ -1,5 +1,3 @@
 # Research checkpoint
 
-ORA-10 · attempt 1 · in_progress
-
-Base commit `b32f788a275b9c8cba14665a128305bb85dc7d27`. Inventory competing mechanism-evidence tables and verify a bounded claim against primary literature.
+ORA-10 blocked. Decisive monoene ring-product study and CFAM review unavailable for checking. The recovered attribution cannot establish the aromatic step. Resume with lawful access to the Dobson 1996 experimental article and Destaillats CFAM review. Inspect the next eligible card. GitHub rejected checkpoint delivery (GH007).

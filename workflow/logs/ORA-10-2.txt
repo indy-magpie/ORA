@@ -1,0 +1,4 @@
+$ curl -fsSL --max-time 20 "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH_FIRST%3ADobson%20AND%20FIRST_PDATE%3A1996&format=json" -o /tmp/ora-dobson-epmc.json
+curl: (22) The requested URL returned error: 403
+
+exit_code=22

@@ -1,0 +1,4 @@
+$ curl -fsSL --max-time 20 "https://api.crossref.org/works?query.bibliographic=Dobson%20Christie%20Sebedio%201996%2082%20101%20110&rows=2" -o /tmp/ora-dobson.json
+curl: (22) The requested URL returned error: 403
+
+exit_code=22
