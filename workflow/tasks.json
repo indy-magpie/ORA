@@ -173,8 +173,8 @@
         "ORA-01"
       ],
       "validation": "repository",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -190,7 +190,8 @@
           "id": "ORA-07-C3",
           "description": "Required corrections, statistical assumptions, meaningful tests, dependencies and a reproducible run order are documented; no historical execution is invented."
         }
-      ]
+      ],
+      "base_commit": "576de1482521049adcbec025859360c97eebdc6c"
     },
     {
       "id": "ORA-08",
