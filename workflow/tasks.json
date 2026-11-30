@@ -39,13 +39,10 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "blocked",
-      "attempts": 1,
-      "report": "workflow/reports/ORA-02-attempt-1.json",
-      "blocker": {
-        "reason": "Required primary article and supporting tables unavailable. Publisher and authoritative lookup endpoints returned 403.",
-        "resume_when": "Resume when a lawful article and supplement are supplied or the publisher/repository endpoints are accessible."
-      },
+      "status": "in_progress",
+      "attempts": 2,
+      "report": null,
+      "blocker": null,
       "acceptance": [
         {
           "id": "ORA-02-C1",
@@ -60,7 +57,7 @@
           "description": "References are verified rather than copied from placeholder workbook entries; source redistribution terms and unresolved ambiguities are explicit."
         }
       ],
-      "base_commit": "8fe4471663ea15b252aad6327a6c32a580d738d5"
+      "base_commit": "b2a4c54af10c55b257d889f859b02bac69f51d3b"
     },
     {
       "id": "ORA-03",
