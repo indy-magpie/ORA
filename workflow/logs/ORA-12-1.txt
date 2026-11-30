@@ -1,0 +1,15 @@
+$ python analysis/audits/compare_integration_freeze.py
+09_experimental_bridge.py different available bytes
+build_claims.py absent from searched content
+build_figure.py absent from searched content
+build_phd_experiments.py absent from searched content
+build_precursor_matrix.py absent from searched content
+claims.csv different available bytes
+figure_network.pdf absent from searched content
+figure_network.png absent from searched content
+materials.csv different available bytes
+phd_actualistic_experiments.csv match recovered/integration/phd_actualistic_experiments.csv
+phd_material_experiments.csv match recovered/integration/phd_material_experiments.csv
+precursor_mechanism_matrix.csv match recovered/integration/precursor_mechanism_matrix-1.csv
+
+exit_code=0

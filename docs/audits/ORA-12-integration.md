@@ -1,0 +1,18 @@
+# Integration freeze reconciliation
+
+The fresh comparison in data/audit/ORA-12-freeze-comparison.csv covers every digest in recovered/integration/MANIFEST.txt. The new comparison helper hashed distinct Git blobs reachable from local refs and files present in the shared, scratch and library-files directories. The comparison records the available same-name file separately from a byte-identical match found under another name. No additional original was recovered. This search cannot establish what exists in private project storage or unreachable history.
+
+The lab and actualistic tables match, as does precursor_mechanism_matrix-1.csv. The unsuffixed matrix differs. The available bridge, claims and materials files differ from their freeze digests. Without the expected byte streams a line-level difference or explanation of when they changed is unavailable. None of the four builders or either network figure was found by content. Preserve the partial freeze and all alternate files. A matching file with a new name would be inventoried separately.
+
+## Source and claim mappings
+
+| Question | Exact project locator | Assessment |
+|---|---|---|
+| Oil and matrix charge | MANIFEST.txt, OPEN ITEM CARRIED FORWARD. phd_material_experiments.csv, LBX-3A, matrix_mass_g and feedstock_charge. | Project records attribute “approximately 65 mL” of rapeseed oil and 4 g of matrix to Langley 2024, Chapter 6 methods. The thesis passage, edition and page remain unavailable. An OpenAlex dissertation lookup returned HTTP 403 on 30 November 2026. Retain the original units and query. No conversion to mg, input-mass normalisation or between-study yield comparison is justified. Within-sample ratios can be calculated without the charge, but charge may affect chemistry. |
+| Lab measurements and controls | phd_material_experiments.csv, experiment, replicate, provenance and analytical_method columns. LBX-3A cites Table 6.1 for normalised quantity and Appendix 6.4.5 for A–I areas. | The 15 entries include control rows. The archive labels them as closed-system experiments. Keep recorded non-detections and single preparations separate from replicated estimates. Verify quantities, ion traces and denominators against the original pages before accepting observations. |
+| Field materials | phd_actualistic_experiments.csv, experiment and sample_id columns. | The six entries are griddle or pit samples with different heating histories. They supply no additional laboratory replicates. Keep them in a separate table. |
+| Shared conditions | bondetti2021_treatments-1.csv, BON21-015, and phd_material_experiments.csv, LBX-3A (see log 4). | Both recovered records name ceramic, rapeseed, detected C18 and 200 °C for five hours. BON21-015 is open to air and LBX-3A is sealed. This contradicts the bridge's printed absence of a shared temperature. Source verification, material comparability, charge and atmosphere still preclude a matched replication claim. |
+
+## Disposition of the bridge
+
+Exclude the bridge from reproduced results. Its digest differs, its personal absolute paths and optional previous discrepancy file make execution context-dependent, and its code selects complete rapeseed profiles without an explicit ceramic condition. It prints fixed interpretations including the contradicted temperature statement. Restoring paths alone cannot establish the intended protocol or scientific comparability. No integration code or figure was reconstructed or run. Resume scientific comparison when the thesis methods, Table 6.1, Appendix 6.4.5 and Bondetti primary sources are available. A claim of historical reproduction also needs the original bridge, builders, figures and complete version-matched inputs.
