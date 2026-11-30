@@ -1,0 +1,6 @@
+$ sha256sum work/primary/PMC8247306/* && unzip -tq work/primary/PMC8247306/ARCM-63-594-s001.docx
+bf7edd3640792317ecd95e802e3f6d1367ed665c0fabce33f98ff42588d616d7  work/primary/PMC8247306/ARCM-63-594-s001.docx
+f9915bea203ca0dffb3b5fb0acff642d6b20bb8cf630d9712221751a36b84d82  work/primary/PMC8247306/article.xml
+No errors detected in compressed data of work/primary/PMC8247306/ARCM-63-594-s001.docx.
+
+exit_code=0
