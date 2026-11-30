@@ -39,8 +39,8 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -56,7 +56,8 @@
           "id": "ORA-02-C3",
           "description": "References are verified rather than copied from placeholder workbook entries; source redistribution terms and unresolved ambiguities are explicit."
         }
-      ]
+      ],
+      "base_commit": "8fe4471663ea15b252aad6327a6c32a580d738d5"
     },
     {
       "id": "ORA-03",

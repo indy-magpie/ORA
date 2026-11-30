@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-01 attempt 1 complete. Artifact commit `72cd3edda519c72630450b8e7e77d88e0bb021b4`. Checks and reviewed hashes are in workflow/reports/ORA-01-attempt-1.json. Run `python scripts/check_workflow.py next` to select the next eligible card.
+ORA-02 · attempt 1 · in_progress
+
+Base commit `8fe4471663ea15b252aad6327a6c32a580d738d5`. Check publisher metadata and supplementary material against frozen CSV source columns. Remote delivery blocked by GitHub GH007 commit-email privacy.
