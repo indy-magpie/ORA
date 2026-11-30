@@ -1,0 +1,100 @@
+{
+  "task_id": "ORA-01",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "062dc76497e7f7355ca2b878836d122783d17c50",
+  "artifact_commit": "72cd3edda519c72630450b8e7e77d88e0bb021b4",
+  "summary": "Confirmed scaffold integrity, empty reviewed tables and reproducible recovery QA.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-01-baseline.md",
+      "sha256": "5ed4b747d9e534d4b83111374164b7fd699e5e8c911c51fe85f541a46f932a20"
+    },
+    {
+      "path": "workflow/logs/ORA-01-1.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-01-2.txt",
+      "sha256": "b03e1a56c65cad40a1e7823d6b6432d140fa42a43ac00985fca39eccfdc4a2bf"
+    },
+    {
+      "path": "workflow/logs/ORA-01-3.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/logs/ORA-01-4.txt",
+      "sha256": "96c50f973c29cd49751e66affe458140cca014ae391659320e9468847944d1dc"
+    },
+    {
+      "path": "workflow/logs/ORA-01-5.txt",
+      "sha256": "868a8fbd5289528c0536f0e6b5b3975b4918dcaf901f292f8dac4a7ce1a32211"
+    },
+    {
+      "path": "workflow/reviews/ORA-01-attempt-1.md",
+      "sha256": "14228c815b50973c09e76d50b2f502c3900db1171a05d3d1bb4942f601256576"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-01-1.txt"
+    },
+    {
+      "command": "git diff --exit-code c41c665288ef591b2dd0b7cadad17fd399db3752 -- recovered docs/recovery_manifest.csv docs/freeze_comparison.csv results/2026-10-24-recovery-qa data/literature data/network && wc -l data/{literature,network}/*.csv && cat data/{literature,network}/*.csv",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-01-2.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-01-3.txt"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-01-4.txt"
+    },
+    {
+      "command": ".venv/bin/python scripts/run_recovered_qa.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-01-5.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-01-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-01-baseline.md",
+        "workflow/reviews/ORA-01-attempt-1.md#ORA-01-C1"
+      ]
+    },
+    {
+      "id": "ORA-01-C2",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-01-baseline.md",
+        "workflow/reviews/ORA-01-attempt-1.md#ORA-01-C2"
+      ]
+    },
+    {
+      "id": "ORA-01-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-01-baseline.md",
+        "workflow/reviews/ORA-01-attempt-1.md#ORA-01-C3"
+      ]
+    }
+  ],
+  "source_checks": [],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-01-attempt-1.md"
+  },
+  "limitations": [
+    "Primary-source transcription and replicate structure remain unverified."
+  ]
+}
