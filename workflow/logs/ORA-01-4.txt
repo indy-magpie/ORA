@@ -1,0 +1,19 @@
+$ python -m unittest discover -s tests -v
+test_blocked_source_does_not_prevent_independent_code_audit (test_workflow.WorkflowChecks.test_blocked_source_does_not_prevent_independent_code_audit) ... ok
+test_dependency_cycle_is_rejected (test_workflow.WorkflowChecks.test_dependency_cycle_is_rejected) ... ok
+test_failed_command_cannot_be_marked_done (test_workflow.WorkflowChecks.test_failed_command_cannot_be_marked_done) ... ok
+test_initial_queue_selects_baseline (test_workflow.WorkflowChecks.test_initial_queue_selects_baseline) ... ok
+test_premature_completion_is_rejected (test_workflow.WorkflowChecks.test_premature_completion_is_rejected) ... ok
+test_protected_manifest_cannot_be_rewritten (test_workflow.WorkflowChecks.test_protected_manifest_cannot_be_rewritten) ... ok
+test_self_review_cannot_be_labelled_separate (test_workflow.WorkflowChecks.test_self_review_cannot_be_labelled_separate) ... ok
+test_source_task_requires_source_check_records (test_workflow.WorkflowChecks.test_source_task_requires_source_check_records) ... ok
+test_two_writers_are_rejected (test_workflow.WorkflowChecks.test_two_writers_are_rejected) ... ok
+test_valid_historical_report_survives_later_output_edit (test_workflow.WorkflowChecks.test_valid_historical_report_survives_later_output_edit) ... ok
+test_wrong_artifact_hash_is_rejected (test_workflow.WorkflowChecks.test_wrong_artifact_hash_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.613s
+
+OK
+
+exit_code=0

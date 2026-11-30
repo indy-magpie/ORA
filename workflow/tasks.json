@@ -12,7 +12,7 @@
       "title": "Confirm the baseline and provenance rules",
       "depends_on": [],
       "validation": "repository",
-      "status": "in_progress",
+      "status": "review",
       "attempts": 1,
       "report": null,
       "blocker": null,

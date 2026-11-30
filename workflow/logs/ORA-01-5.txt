@@ -1,0 +1,47 @@
+$ .venv/bin/python scripts/run_recovered_qa.py
+PASS: 38 recovered files match the recovery inventory.
+This checks recovered bytes and row counts, not sources or conclusions.
+Staged QA directory: /workspace/ORA/work/bondetti-qa-9jwytaxa
+
+========================================================================
+00  DATA QA
+========================================================================
+loaded  treatments=75  field=51  isomers_long=657  ufa=39
+  [PASS] treatment_id unique
+  [PASS] sample_id unique
+  [PASS] precursor_ufa product unique
+  [PASS] no unrecognised strings in treatment value columns
+  [PASS] no unrecognised strings in field value columns
+  [PASS] treatments.ceramic vocabulary
+  [PASS] treatments.atmosphere vocabulary
+  [PASS] treatments.APAA_C18_detected vocabulary
+  [PASS] treatments.APAA_C20_detected vocabulary
+  [PASS] treatments.source_in_paper vocabulary
+  [PASS] field.APAA_C18_detected vocabulary
+  [PASS] treatments: no partial isomer vectors (all-9 or none)
+  [PASS] field_samples: no partial isomer vectors (all-9 or none)
+  [PASS] treatments: complete compositions sum to 100 +/- 1.5
+        sum range 99.8 to 100.2 (n=53)
+  [PASS] field_samples: complete compositions sum to 100 +/- 1.5
+        sum range 99.8 to 100.1 (n=20)
+  [PASS] ceramic=no implies ceramic_powder_mg=0
+  [PASS] ceramic=yes implies ceramic_powder_mg>0
+  [PASS] APAA_C18_detected=no implies no isomer values
+  [PASS] detection=yes without isomer data is confined to the without-powder arm
+        14 detection-positive rows carry no distribution (all ceramic=['no'])
+  [PASS] stored E_over_H reproduces E/H
+  [PASS] every S1B foodstuff joins to the Table S3 precursor table
+  [PASS] no orphan rows in Table S3
+  [PASS] isomers_long record_ids all resolve
+  [PASS] isomers_long has 9 parts per record
+  [PASS] isomers_long row count matches wide
+  [WARN] Table S3 rows sum to 100 +/- 1 :: 4 rows outside; worst: Cod Liver Oil = 100.1
+        S3 sum range 91.7 to 100.1; below 99: ['Cod Liver Oil', 'Salmon Fat', 'Salmon Oil', 'Hazelnut Oil']
+  [PASS] every treatment row carries a source table
+  [PASS] every field row carries a source table
+  [PASS] source CSVs match the v1.0 freeze manifest
+
+29 checks: 28 pass, 0 fail, 1 warn
+  report -> 00_qa_report.csv
+
+exit_code=0

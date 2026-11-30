@@ -1,0 +1,14 @@
+$ git diff --exit-code c41c665288ef591b2dd0b7cadad17fd399db3752 -- recovered docs/recovery_manifest.csv docs/freeze_comparison.csv results/2026-10-24-recovery-qa data/literature data/network && wc -l data/{literature,network}/*.csv && cat data/{literature,network}/*.csv
+  1 data/literature/evidence.csv
+  1 data/literature/observations.csv
+  1 data/literature/references.csv
+  1 data/network/compounds.csv
+  1 data/network/reactions.csv
+  5 total
+evidence_id,subject_id,observation_id,reference_id,source_locator,relation,assertion_type,access_basis,review_status,statement,notes
+observation_id,reference_id,source_locator,experiment_id,compound_id,substrate,temperature_C,duration_h,atmosphere,catalyst_or_matrix,preparation,analytical_method,reported_measure,reported_value,reported_unit,observation_status,extraction_method,review_status,legacy_locator,notes
+reference_id,citation,doi_or_url,source_kind,access_status,source_file,notes
+compound_id,label,entity_type,structure,structure_format,identity_status,legacy_locator,notes
+reaction_id,reactant_ids,product_ids,transformation,mechanism_status,legacy_locator,notes
+
+exit_code=0
