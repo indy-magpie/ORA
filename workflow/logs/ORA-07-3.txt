@@ -1,0 +1,86 @@
+$ rg -n 'ac.load|ac.OUT|to_csv|ac.save|/mnt/user-data|/home/claude|from scipy|^import matplotlib' recovered/bondetti/*.py recovered/integration/09_experimental_bridge.py
+recovered/bondetti/01_pure_precursors.py:9:import matplotlib
+recovered/bondetti/01_pure_precursors.py:11:import matplotlib.pyplot as plt
+recovered/bondetti/01_pure_precursors.py:15:tr = ac.load("treatments")
+recovered/bondetti/01_pure_precursors.py:75:mean_tbl.to_csv(ac.OUT / "01_precursor_mean_profiles.csv")
+recovered/bondetti/01_pure_precursors.py:76:rep.to_csv(ac.OUT / "01_replicate_uncertainty.csv", index=False)
+recovered/bondetti/01_pure_precursors.py:77:sepdf.to_csv(ac.OUT / "01_pairwise_separation.csv", index=False)
+recovered/bondetti/01_pure_precursors.py:102:ac.save(fig, "01_pure_precursor_profiles.png")
+recovered/bondetti/00_data_QA.py:22:tr = ac.load("treatments")
+recovered/bondetti/00_data_QA.py:23:fs = ac.load("field_samples")
+recovered/bondetti/00_data_QA.py:24:il = ac.load("isomers_long")
+recovered/bondetti/00_data_QA.py:25:uf = ac.load("precursor_ufa")
+recovered/bondetti/00_data_QA.py:139:rep.to_csv(ac.OUT / "00_qa_report.csv", index=False)
+recovered/bondetti/00_data_QA.py:143:print(f"  report -> {(ac.OUT / '00_qa_report.csv').name}")
+recovered/bondetti/00_data_QA-1.py:22:tr = ac.load("treatments")
+recovered/bondetti/00_data_QA-1.py:23:fs = ac.load("field_samples")
+recovered/bondetti/00_data_QA-1.py:24:il = ac.load("isomers_long")
+recovered/bondetti/00_data_QA-1.py:25:uf = ac.load("precursor_ufa")
+recovered/bondetti/00_data_QA-1.py:161:rep.to_csv(ac.OUT / "00_qa_report.csv", index=False)
+recovered/bondetti/00_data_QA-1.py:165:print(f"  report -> {(ac.OUT / '00_qa_report.csv').name}")
+recovered/bondetti/04_robustness.py:13:from scipy.optimize import nnls
+recovered/bondetti/04_robustness.py:14:import matplotlib
+recovered/bondetti/04_robustness.py:16:import matplotlib.pyplot as plt
+recovered/bondetti/04_robustness.py:21:tr = ac.load("treatments")
+recovered/bondetti/04_robustness.py:22:uf, _ = ac.numeric(ac.load("precursor_ufa"), ["pct_C18_1", "pct_C18_2", "pct_C18_3"])
+recovered/bondetti/04_robustness.py:161:out.to_csv(ac.OUT / "04_robustness.csv", index=False)
+recovered/bondetti/04_robustness.py:171:ac.save(fig, "04_rounding_monte_carlo.png")
+recovered/bondetti/03_linear_mixture_null.py:15:from scipy.optimize import nnls
+recovered/bondetti/03_linear_mixture_null.py:16:import matplotlib
+recovered/bondetti/03_linear_mixture_null.py:18:import matplotlib.pyplot as plt
+recovered/bondetti/03_linear_mixture_null.py:22:tr = ac.load("treatments")
+recovered/bondetti/03_linear_mixture_null.py:23:uf, _ = ac.numeric(ac.load("precursor_ufa"), ["pct_C18_1", "pct_C18_2", "pct_C18_3"])
+recovered/bondetti/03_linear_mixture_null.py:65:    nf = pd.read_csv(ac.OUT / "01_replicate_uncertainty.csv").total_variation.max()
+recovered/bondetti/03_linear_mixture_null.py:102:from scipy.optimize import minimize
+recovered/bondetti/03_linear_mixture_null.py:139:res.sort_values("tvd", ascending=False).to_csv(ac.OUT / "03_mixture_residuals.csv", index=False)
+recovered/bondetti/03_linear_mixture_null.py:140:iso.to_csv(ac.OUT / "03_residual_by_isomer.csv", index=False)
+recovered/bondetti/03_linear_mixture_null.py:141:wc.to_csv(ac.OUT / "03_weight_recovery.csv")
+recovered/bondetti/03_linear_mixture_null.py:174:ac.save(fig, "03_mixture_null.png")
+recovered/integration/09_experimental_bridge.py:16:sys.path.insert(0, "/home/claude/apaa/analysis")
+recovered/integration/09_experimental_bridge.py:24:L = pd.read_csv("/home/claude/apaa/network/phd_material_experiments.csv")
+recovered/integration/09_experimental_bridge.py:29:B = ac.load("treatments")
+recovered/integration/09_experimental_bridge.py:57:    rep = pd.read_csv(ac.OUT / "01_replicate_uncertainty.csv").total_variation.max()
+recovered/integration/09_experimental_bridge.py:70:allrows = pd.read_csv("/home/claude/apaa/network/phd_material_experiments.csv")
+recovered/bondetti/apaa_common.py:28:    for d in (HERE / "data", HERE, Path("/mnt/user-data/outputs"), Path("/mnt/user-data/uploads")):
+recovered/bondetti/02_reaction_environment.py:12:import matplotlib
+recovered/bondetti/02_reaction_environment.py:14:import matplotlib.pyplot as plt
+recovered/bondetti/02_reaction_environment.py:18:tr = ac.load("treatments")
+recovered/bondetti/02_reaction_environment.py:80:    prec = pd.read_csv(ac.OUT / "01_pairwise_separation.csv")
+recovered/bondetti/02_reaction_environment.py:94:out.sort_values(["atmosphere", "temperature_C", "duration_h"]).to_csv(
+recovered/bondetti/02_reaction_environment.py:95:    ac.OUT / "02_rapeseed_conditions.csv", index=False)
+recovered/bondetti/02_reaction_environment.py:96:pdf.to_csv(ac.OUT / "02_atmosphere_pairs.csv", index=False)
+recovered/bondetti/02_reaction_environment.py:122:ac.save(fig, "02_reaction_environment.png")
+recovered/bondetti/03_linear_mixture_null-2.py:15:from scipy.optimize import nnls
+recovered/bondetti/03_linear_mixture_null-2.py:16:import matplotlib
+recovered/bondetti/03_linear_mixture_null-2.py:18:import matplotlib.pyplot as plt
+recovered/bondetti/03_linear_mixture_null-2.py:22:tr = ac.load("treatments")
+recovered/bondetti/03_linear_mixture_null-2.py:23:uf, _ = ac.numeric(ac.load("precursor_ufa"), ["pct_C18_1", "pct_C18_2", "pct_C18_3"])
+recovered/bondetti/03_linear_mixture_null-2.py:69:    nf = pd.read_csv(ac.OUT / "01_replicate_uncertainty.csv").total_variation.max()
+recovered/bondetti/03_linear_mixture_null-2.py:108:from scipy.optimize import minimize
+recovered/bondetti/03_linear_mixture_null-2.py:147:res.sort_values("tvd", ascending=False).to_csv(ac.OUT / "03_mixture_residuals.csv", index=False)
+recovered/bondetti/03_linear_mixture_null-2.py:148:iso.to_csv(ac.OUT / "03_residual_by_isomer.csv", index=False)
+recovered/bondetti/03_linear_mixture_null-2.py:149:wc.to_csv(ac.OUT / "03_weight_recovery.csv")
+recovered/bondetti/03_linear_mixture_null-2.py:182:ac.save(fig, "03_mixture_null.png")
+recovered/bondetti/06_endmember_identifiability.py:24:from scipy.optimize import nnls
+recovered/bondetti/06_endmember_identifiability.py:25:import matplotlib
+recovered/bondetti/06_endmember_identifiability.py:27:import matplotlib.pyplot as plt
+recovered/bondetti/06_endmember_identifiability.py:34:tr = ac.load("treatments")
+recovered/bondetti/06_endmember_identifiability.py:35:uf, _ = ac.numeric(ac.load("precursor_ufa"), ["pct_C18_1", "pct_C18_2", "pct_C18_3"])
+recovered/bondetti/06_endmember_identifiability.py:181:)).to_csv(ac.OUT / "06_identifiability.csv", index=False)
+recovered/bondetti/06_endmember_identifiability.py:187:                   artefact=bool(artefact))]).to_csv(
+recovered/bondetti/06_endmember_identifiability.py:188:    ac.OUT / "06_identifiability_summary.csv", index=False)
+recovered/bondetti/06_endmember_identifiability.py:204:ac.save(fig, "06_identifiability.png")
+recovered/bondetti/05_effective_precursor_weights.py:27:from scipy.optimize import nnls, minimize
+recovered/bondetti/05_effective_precursor_weights.py:28:import matplotlib
+recovered/bondetti/05_effective_precursor_weights.py:30:import matplotlib.pyplot as plt
+recovered/bondetti/05_effective_precursor_weights.py:37:tr = ac.load("treatments")
+recovered/bondetti/05_effective_precursor_weights.py:38:uf, _ = ac.numeric(ac.load("precursor_ufa"), ["pct_C18_1", "pct_C18_2", "pct_C18_3"])
+recovered/bondetti/05_effective_precursor_weights.py:58:    REPDISC = pd.read_csv(ac.OUT / "01_replicate_uncertainty.csv").total_variation.max()
+recovered/bondetti/05_effective_precursor_weights.py:151:pd.concat([B1, B2]).to_csv(ac.OUT / "05_bootstrap_coefficients.csv", index=False)
+recovered/bondetti/05_effective_precursor_weights.py:169:pd.DataFrame(rows).to_csv(ac.OUT / "05_measured_vs_inferred.csv", index=False)
+recovered/bondetti/05_effective_precursor_weights.py:170:comp.to_csv(ac.OUT / "05_inferred_weights.csv", index=False)
+recovered/bondetti/05_effective_precursor_weights.py:189:ac.save(fig, "05_measured_vs_inferred.png")
+recovered/bondetti/05_effective_precursor_weights.py:209:ac.save(fig, "05_model_error_by_class.png")
+recovered/bondetti/05_effective_precursor_weights.py:230:              for r in (ALL, NOAQ)]).to_csv(ac.OUT / "05_model_comparison.csv", index=False)
+
+exit_code=0

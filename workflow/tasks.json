@@ -173,7 +173,7 @@
         "ORA-01"
       ],
       "validation": "repository",
-      "status": "in_progress",
+      "status": "review",
       "attempts": 1,
       "report": null,
       "blocker": null,
