@@ -312,8 +312,8 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -329,7 +329,8 @@
           "id": "ORA-12-C3",
           "description": "The bridge is either reproduced on fully declared supported inputs or excluded with a precise reason; newly written replacements are never called recovered historical builders."
         }
-      ]
+      ],
+      "base_commit": "0b13dc39dbce358f19bed660aa8754787467272a"
     },
     {
       "id": "ORA-13",
