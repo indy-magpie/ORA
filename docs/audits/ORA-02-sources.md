@@ -6,7 +6,7 @@ The source manifest records leads from the frozen CSVs and recovered README. The
 
 ## Attempt 2 — primary files accessed on 30 November 2026
 
-Crossref and the Europe PMC article front matter agree on REF-0001, DOI 10.1111/arcm.12631, PMID 34219747 and PMCID PMC8247306 (identifiers checked against the article XML). The publisher registered the article with Crossref. Europe PMC served the article JATS XML and a supplementaryFiles ZIP. The two supplementary-material links in the XML point to the same DOCX. Unzip ARCM-63-594-s001.docx from that ZIP. Retain the XML and DOCX in work/primary/PMC8247306/ for local checking. The manifest hashes the extracted DOCX because a newly generated ZIP may have different packaging.
+Crossref and the Europe PMC article front matter agree on the bibliographic identity of REF-0001 and DOI 10.1111/arcm.12631. The article XML identifies PMID 34219747 and PMCID PMC8247306. The publisher registered the article with Crossref. Europe PMC served the article JATS XML and a supplementaryFiles ZIP. The two supplementary-material links in the XML point to the same DOCX. Unzip ARCM-63-594-s001.docx from that ZIP. Retain the XML and DOCX in work/primary/PMC8247306/ for local checking. The manifest hashes the extracted DOCX because a newly generated ZIP may have different packaging.
 
 The article licence paragraph and Crossref version-of-record licence specify CC BY-NC 4.0. The historical README's “CC-BY” omits the non-commercial restriction. The article describes the supporting material as author supplied. Separate reuse terms for the DOCX were not established here. Keep the primary files outside tracked outputs and use the retrieval URLs in the manifest.
 
