@@ -259,7 +259,7 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "in_progress",
+      "status": "review",
       "attempts": 2,
       "report": null,
       "blocker": null,

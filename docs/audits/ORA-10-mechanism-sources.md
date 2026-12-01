@@ -1,12 +1,27 @@
 # Oleic-acid ring products and the proposed APAA intermediate
 
-The two claims in `data/audit/ORA-10-claims.csv` were selected because the proposed APAA pathway depends on two experimental questions. Which rings were identified after heating an oleic-acid-containing oil? Has an identified ring product been shown to yield an aromatic APAA?
+The two claims in `data/audit/ORA-10-claims.csv` ask which rings Dobson and colleagues identified and whether the papers connect those products experimentally to aromatic APAAs. The distinction determines which steps the project can include in its reaction network.
 
-## What the accessible sources establish
+## What formed in the frying oils
 
-1. **Product identification.** The title of Dobson, Christie and Sebedio (1996) identifies saturated monocyclic fatty acids formed from oleic acid in heated sunflower oils. The indexed title gives no isomer assignments. The project note attributes four saturated products (two five-membered and two six-membered rings) at 275 °C to this paper through the 2005 review. Confirmation requires the heating and workup methods, oil composition, and the table, chromatogram or passage assigning each product. Those details matter to whether the assignments and precursor attribution apply to the products in the heated oil. The claims about catalyst use and prior desaturation also remain unchecked. [REF-0002](https://doi.org/10.1016/0009-3084%2896%2902567-4)
-2. **Mechanism proposed by the review authors.** Destaillats and Angers (2005), indexed abstract, sentences 1–4, explain how they used published structures and the limited number of isomers to propose concerted reactions and rearrangements yielding cyclic and bicyclic fatty acid monomers. Crossref's publisher-deposited reference entry `e_1_2_1_12_2` identifies the Dobson paper. The abstract and citation establish the scope and relationship of these publications. Checking how the scheme maps an oleic-derived product to a particular structure requires the review passage itself. The similarly named CLA study on pp. 167–172 has a distinct DOI, 10.1002/ejlt.200401088. [Review, pp. 767–772](https://doi.org/10.1002/ejlt.200501159) · [Indexed abstract](https://api.openalex.org/works/W2056231203)
-3. **APAA intermediate proposed by the project.** CL-72 in `recovered/network/destaillats_integration_notes.md`, lines 24–26, proposes heating a purified oleic-derived cyclohexyl monomer and assaying for APAA-C18. This is an experiment proposal. Even a confirmed ring assignment in the oil would leave the subsequent aromatisation untested. No accessible passage gives an APAA assay, its sensitivity or a non-detection for that experiment. Prior desaturation under other conditions remains an open alternative.
+Dobson et al. (1996), p. 102 §2.1, describe separate commercial fryers with one litre each of normal or high-oleate sunflower oil. Thirty 100 g potato batches per oil were fried for six minutes each at six-minute intervals over six hours, without replenishment. Temperature fluctuated between 140 and 200 °C. The thirty batches shared the same oil in each fryer. Saponification of 150 g of each used oil, methylation, fractionation and derivative preparation followed frying (§§2.2–2.3). These workup reagents are distinct from the frying conditions.
+
+GC of methyl esters and GC/MS of dimethyloxazoline derivatives resolved eight components representing four basic C18 saturated monocyclic structures. Ring positions below use the original oleate chain numbering. The primary locators are Fig. 1 on p. 103, Figs. 2–3 on pp. 104–105, Table 1 on p. 106 and Fig. 4 on p. 107.
+
+| Ring | Carbon positions | Table 1 peaks | Peak-specific configuration |
+| --- | --- | --- | --- |
+| Cyclopentyl | C5–C9 | 1, 4 | Unassigned individually |
+| Cyclopentyl | C10–C14 | 2, 6 | 2 trans, 6 cis |
+| Cyclohexyl | C4–C9 | 3, 5 | Unassigned individually |
+| Cyclohexyl | C10–C15 | 7, 8 | 7 trans, 8 cis |
+
+The authors assign oleate as precursor by structural analogy and the greater proportion of these compounds among cyclic products in high-oleate oil (discussion pp. 105, 107). The fryers contained mixed oils. The study supplies neither a pure-oleate tracer experiment nor a direct observation of a reactive intermediate. The authors considered a possible contribution from frying potatoes and cited unpublished observations in heated oil alone (p. 107).
+
+## What the reaction schemes propose
+
+Dobson et al., pp. 108–109, Fig. 5 and Table 2, propose allylic radicals and hydrogen shifts. They mark four of eight predicted five- or six-membered ring positions as unobserved in this study. Destaillats and Angers (2005), pp. 768–769 §2.1, Fig. 3A and Fig. 4, reuse Dobson’s structures and propose concerted cyclisation assisted by [1,6]-prototropic migration for cyclopentyl products 2 and 3 and [1,7] for cyclohexyl products 4 and 5. These are alternative author interpretations of the same structural evidence.
+
+The review describes heating high-oleic sunflower oil at 275 °C while citing Dobson as ref. 11. Dobson p. 108 attributes 275 °C under nitrogen and 200 °C under air to an earlier study, ref. 2. For the Table 1 products, use the measured frying conditions in §2.1. Four constitutional structures and eight chromatographic components describe different levels of identification. Neither paper assays conversion of a purified cyclohexyl product into APAA-C18. CL-72 (integration note lines 24–26) proposes exactly that experiment. An aromatic intermediate or a negative APAA result cannot be inferred from these data.
 
 ## Conflicting project records
 
@@ -14,8 +29,6 @@ The two claims in `data/audit/ORA-10-claims.csv` were selected because the propo
 
 The recovered literature workbook, `recovered/literature/APAA_reference_corpus.xlsx`, contains two discrepancies corrected in the reference table on 1 December 2026. On the `Corpus` sheet, J45 gives Dobson's DOI as `10.1016/0009-3084(96)02576-6`, with K45 marked “Verified”. That DOI returned HTTP 404 from Crossref. Matching authors, title, year, volume and pages identified the DOI ending `02567-4`; the 2005 review also cites that DOI. For the review, H59 gives issue 11 and K59 reads “Verified”. The Crossref record for the DOI in J59 gives issue 10. R59 lists concerted, allylic-radical and alkali-isomerisation routes as unresolved alternatives. These are historical interpretations whose experimental conditions require separate checking.
 
-## Access checkpoint, 1 December 2026
+## Source access
 
-The 30 November searches were denied. On 1 December Crossref resolved both citations, and OpenAlex supplied the review abstract and an INRAE/HAL record for Dobson. Neither OpenAlex record listed a PDF. Europe PMC returned zero hits for the tested DOI queries. The Dobson publisher and HAL routes returned a proxy denial, and the Wiley full-text and PDF routes returned HTTP 403. Source response hashes and lookup results are in `workflow/logs/ORA-10-attempt-2-sources.txt`. No full article was inspected. [Dobson archive record](https://hal.inrae.fr/hal-02686585)
-
-Resume with readable copies of the Dobson experimental and structural-assignment pages and the corresponding Destaillats and Angers oleic-acid scheme, caption and discussion. Record exact pages and product labels, distinguish analytical derivatisation from the heating treatment, then reassess the two claims. ORA-10 remains blocked at this checkpoint.
+The author supplied both complete articles on 1 December 2026. File paths are in `data/literature/references.csv`; SHA-256 and page counts are in `workflow/logs/ORA-10-full-1.txt`. Restore the supplied PDFs to the indicated private paths to repeat the page checks. The earlier lookup log and blocked reports record the preceding metadata-only checkpoints.

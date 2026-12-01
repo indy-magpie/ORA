@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-10 resumes attempt 2 at aaa0281 after the author supplied both requested articles. The original attempt baseline and blocked reports remain available. Files are in ignored work/primary/ORA-10. Check the heating protocol, product assignments and scheme directly, then submit for separate review.
+ORA-10 · attempt 2 · review
+
+Base commit `5100e5663244e0c85d7e9d115750d89f07045693`. Full articles checked. Separate review of the corrected temperature, eight peaks, four structures, mechanisms and APAA hypothesis.
