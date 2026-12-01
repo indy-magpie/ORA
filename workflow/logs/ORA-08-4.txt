@@ -1,0 +1,12 @@
+$ cd /tmp/ora08-clean-second && /workspace/ORA/work/reviewed-env/bin/python analysis/reviewed/run.py --root . --out /tmp/ora08-output-second && diff -qr /tmp/ora08-output-first /tmp/ora08-output-second
+39 foods, 33 held-out groups, 73 validated profiles
+M0 mean TVD 0.133515107
+group_mean mean TVD 0.091664879
+row_mean mean TVD 0.091366540
+M1_heldout mean TVD 0.099473310
+M1_full mean TVD 0.095058369
+simplex_in_sample mean TVD 0.039172366
+NNLS_in_sample mean TVD 0.042593656
+34 coefficient fits; boundary hits 0
+
+exit_code=0

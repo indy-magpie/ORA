@@ -1,0 +1,11 @@
+treatment,temperature_C,duration_h,tube,C18_detected,E_over_H
+BON21-001,270,1,sealed,yes,0.798780487805
+BON21-003,270,5,sealed,yes,0.863905325444
+BON21-005,270,10,sealed,yes,1.08280254777
+BON21-007,270,17,sealed,yes,1
+BON21-009,270,1,open,yes,1.6171875
+BON21-011,270,5,open,yes,2.11428571429
+BON21-013,250,5,open,yes,2.57425742574
+BON21-015,200,5,open,yes,6.78431372549
+BON21-017,150,5,open,no,
+BON21-019,100,5,open,no,

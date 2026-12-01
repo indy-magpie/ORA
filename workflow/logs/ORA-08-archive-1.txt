@@ -1,0 +1,10 @@
+$ python analysis/reviewed/compare_archive.py results/2026-12-01-bondetti-reviewed
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+{'pandas': '2.2.3', 'numpy': '2.3.5', 'matplotlib': '3.10.8', 'scipy': '1.17.0'}
+01_pure_precursors.py exit 0
+03_linear_mixture_null-2.py exit 0
+M0 maximum absolute difference on 39 keyed TVDs 4.570788192381769e-13
+row_mean maximum absolute difference on 39 keyed TVDs 4.770350781058141e-13
+NNLS_in_sample maximum absolute difference on 39 keyed TVDs 3.4411362648256727e-13
+
+exit_code=0

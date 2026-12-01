@@ -1,0 +1,40 @@
+product,sum_pct,outside_one_point
+Acorn seed,100,False
+Almond,100.1,False
+Barley,100,False
+Beaver-6,100,False
+Cabbage,100,False
+Carrot,100,False
+Carrot leave,100,False
+Catfish,99.1,False
+Chestnut Flour,100,False
+Cod Liver Oil,91.7,True
+Duck,100,False
+Elk,100,False
+Hazelnut Oil,98.4,True
+Hemp Oil,100,False
+Leek leave,100,False
+Leek white part,100,False
+Millet seed,100,False
+Olive oil,100,False
+Onion,100,False
+Organic Butter,100,False
+Perch,99.9,False
+Pistachio,99.9,False
+Pork,100,False
+Quinoa seed,100,False
+Red Deer1,100,False
+Red Deer2,100,False
+Rice Bran Oil,100,False
+Rice grain,100,False
+Salmon Fat,98.8,True
+Salmon Oil,97.9,True
+Sesame seed,100,False
+Spinach,100,False
+Sturgeon,99.3,False
+Unio Shellfish,100,False
+Viburnum,100,False
+Viviparus Shellfish,100.1,False
+Walnut,100,False
+Walnut Oil,99.9,False
+Wheat,100,False

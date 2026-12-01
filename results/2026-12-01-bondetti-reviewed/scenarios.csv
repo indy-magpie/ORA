@@ -1,0 +1,17 @@
+scenario,setting,metric,n,mean_M0,mean_simplex
+reference_choice,111,TVD,39,0.13332648407,0.0400237592467
+reference_choice,112,TVD,39,0.13305439168,0.0412050439341
+reference_choice,121,TVD,39,0.132837723468,0.0397589845806
+reference_choice,122,TVD,39,0.132565087259,0.0414746626904
+reference_choice,211,TVD,39,0.135550258738,0.0387937107252
+reference_choice,212,TVD,39,0.135052504927,0.0393009428806
+reference_choice,221,TVD,39,0.135032921695,0.0384459582175
+reference_choice,222,TVD,39,0.134527337489,0.0393384732986
+subset,all,TVD,39,0.13351510665,0.0391723661104
+subset,non_aquatic,TVD,30,0.117225793132,0.036753965334
+subset,within_1pp,TVD,35,0.129289193164,0.0373103099472
+subset,deficit_at_most_0.15pp,TVD,33,0.128752989092,0.0364066229557
+assumed_missing_component,C18:1,TVD,39,0.133623952548,
+assumed_missing_component,C18:2,TVD,39,0.132866926907,
+assumed_missing_component,α-C18:3,TVD,39,0.132402999043,
+assumed_missing_component,uniform,TVD,39,0.13354164628,
