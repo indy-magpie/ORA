@@ -66,8 +66,8 @@
         "ORA-02"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -83,7 +83,8 @@
           "id": "ORA-03-C3",
           "description": "Units, denominators, component coverage and missingness are documented; any unresolved value has an explicit consequence for analysis eligibility."
         }
-      ]
+      ],
+      "base_commit": "df1ee30588adbc42b6359de3eabb59ca40327d94"
     },
     {
       "id": "ORA-04",

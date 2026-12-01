@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-02 attempt 2 complete. Artifact commit `f45747c493732db7c5268f9395653e097b9064d4`. Checks and reviewed hashes are in workflow/reports/ORA-02-attempt-2.json. Run `python scripts/check_workflow.py next` to select the next eligible card.
+ORA-03 · attempt 1 · in_progress
+
+Base commit `df1ee30588adbc42b6359de3eabb59ca40327d94`. Check all 39 products against REF-0001 Table S3; primary source hashes are recorded in data/raw/source_manifest.csv.
