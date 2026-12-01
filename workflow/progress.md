@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-06 attempt 1 complete. Artifact commit `d4c800efc877de3c9a1274d742a514c70bcaa7a0`. Checks and reviewed hashes are in workflow/reports/ORA-06-attempt-1.json. Run `python scripts/check_workflow.py next` to select the next eligible card.
+ORA-08 · attempt 1 · in_progress
+
+Base commit `bec4e2a9732c97822b9e41862e2348930c7621ed`. Build the reviewed laboratory analysis from accepted audited inputs. Validate grouped predictions, constrained fits and perturbations in clean checkouts.

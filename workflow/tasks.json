@@ -205,8 +205,8 @@
         "ORA-07"
       ],
       "validation": "analysis",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -222,7 +222,8 @@
           "id": "ORA-08-C3",
           "description": "Numerical outputs pass justified checks or source comparisons with declared tolerances; reproduced old numbers are distinguished from newly computed and scientifically validated results."
         }
-      ]
+      ],
+      "base_commit": "bec4e2a9732c97822b9e41862e2348930c7621ed"
     },
     {
       "id": "ORA-09",
