@@ -93,8 +93,8 @@
         "ORA-02"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -110,7 +110,8 @@
           "id": "ORA-04-C3",
           "description": "Alternative-file differences and all corrections/exclusions are recorded without silently merging snapshots or treating relative abundances as yields."
         }
-      ]
+      ],
+      "base_commit": "aaa4b33e94165e12ed1e414176ec33880824bc98"
     },
     {
       "id": "ORA-05",
