@@ -1,0 +1,41 @@
+2026-12-01 | Bibliographic records and abstract access. Raw API responses retained in the ignored work directory.
+
+$ curl --fail -sSL --max-time 60 -o work/primary/ORA-10/Dobson-Crossref.json -w '%{http_code}' 'https://api.crossref.org/works/10.1016/0009-3084(96)02567-4'
+HTTP 200, curl exit 0
+SHA-256 d482ad31d554ff4187215f6325dd4593217e62617bce0b2d9a6299670be30b0e
+Monocyclic saturated fatty acids formed from oleic acid in heated sunflower oils | 82(2), 101-110
+
+$ curl --fail -sSL --max-time 60 -o work/primary/ORA-10/Dobson-OpenAlex.json -w '%{http_code}' 'https://api.openalex.org/works/https://doi.org/10.1016/0009-3084(96)02567-4'
+HTTP 200, curl exit 0
+SHA-256 8ffa85b8cf08aefe403b3b0c0b08bd406deed4fb52645a29f253ec64e5471d8e
+https://openalex.org/W2047499604 | indexed abstract False | locations [('https://doi.org/10.1016/0009-3084(96)02567-4', None), ('https://hal.inrae.fr/hal-02686585', None)]
+
+$ curl --fail -sSL --max-time 60 -o work/primary/ORA-10/Dobson-EuropePMC.json -w '%{http_code}' 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2F0009-3084%2896%2902567-4%22&format=json&resultType=core'
+HTTP 200, curl exit 0
+SHA-256 afff850a8d7074a3a44bafab83949b353ecb0f808429f6c4c44beb4d3ad2cd4b
+hitCount 0
+
+$ curl --fail -sSL --max-time 60 -o work/primary/ORA-10/Destaillats-Crossref.json -w '%{http_code}' https://api.crossref.org/works/10.1002/ejlt.200501159
+HTTP 200, curl exit 0
+SHA-256 9f8199ca1c249e76979d678dfc88152089f5cf280c190987e7f76a9278e2364b
+On the mechanisms of cyclic and bicyclic fatty acid monomer formation in heated edible oils | 107(10), 767-772 | cites {'key': 'e_1_2_1_12_2', 'doi-asserted-by': 'publisher', 'DOI': '10.1016/0009-3084(96)02567-4'}
+
+$ curl --fail -sSL --max-time 60 -o work/primary/ORA-10/Destaillats-OpenAlex.json -w '%{http_code}' https://api.openalex.org/works/https://doi.org/10.1002/ejlt.200501159
+HTTP 200, curl exit 0
+SHA-256 6d6c3fae1277ec5f1f5421755df5d7fc233fda82a9f8dcc17e3fe3e41804f17d
+https://openalex.org/W2056231203 | indexed abstract True | locations [('https://doi.org/10.1002/ejlt.200501159', None)]
+
+$ curl --fail -sSL --max-time 60 -o work/primary/ORA-10/Destaillats-EuropePMC.json -w '%{http_code}' 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2Fejlt.200501159%22&format=json&resultType=core'
+HTTP 200, curl exit 0
+SHA-256 a5608bff790f438c18559f5bc26b05fab6d9e90022ac4718687a7bca8c5c079f
+hitCount 0
+
+Full-text retrieval outcomes, 2026-12-01. Commands below give the individual curl invocations used by the lookup batch. The second attempt used the environment's approval path.
+$ curl -LsS --max-time 45 -o /tmp/ora10-sci -w '%{http_code}' https://www.sciencedirect.com/science/article/pii/0009308496025674
+000, curl exit 56, CONNECT tunnel failed, response 403
+$ curl -LsS --max-time 45 -o /tmp/ora10-hal-document -w '%{http_code}' https://hal.inrae.fr/hal-02686585/document
+000, curl exit 56, CONNECT tunnel failed, response 403
+$ curl -LsS --max-time 45 -o /tmp/ora10-des-pub -w '%{http_code}' https://onlinelibrary.wiley.com/doi/full/10.1002/ejlt.200501159
+403, curl exit 0, HTML challenge page
+$ curl -LsS --max-time 45 -o /tmp/ora10-wiley-pdf -w '%{http_code}' https://onlinelibrary.wiley.com/doi/pdf/10.1002/ejlt.200501159
+403, curl exit 0
