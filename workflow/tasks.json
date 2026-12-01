@@ -259,9 +259,9 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "review",
+      "status": "done",
       "attempts": 2,
-      "report": null,
+      "report": "workflow/reports/ORA-10-full.json",
       "blocker": null,
       "acceptance": [
         {

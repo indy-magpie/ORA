@@ -1,0 +1,124 @@
+{
+  "task_id": "ORA-10",
+  "attempt": 2,
+  "status": "done",
+  "base_commit": "5100e5663244e0c85d7e9d115750d89f07045693",
+  "artifact_commit": "801b402e3547fc1dd2f913f1df006e08bddda66c",
+  "summary": "Direct full-text audit identifies eight frying-oil components across four saturated ring structures. The review's 275 \u00b0C conflicts with the primary frying protocol. Competing mechanisms and the proposed APAA conversion remain unresolved.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-10-mechanism-sources.md",
+      "sha256": "6e7c9106f89b74e10eb0b31b0c01d0c97327044582fc63341b9e573b09bb3892"
+    },
+    {
+      "path": "data/audit/ORA-10-claims.csv",
+      "sha256": "f7e4ca84b50e6ca6c9ac875b14fe0f1cdeab04a80d4604ea6df3323693b70290"
+    },
+    {
+      "path": "data/literature/references.csv",
+      "sha256": "be2350b25d24c6717444d8b177452f9878c98d84348734b518ce6fbac658bc24"
+    },
+    {
+      "path": "workflow/logs/ORA-10-attempt-2-sources.txt",
+      "sha256": "26660bf9369e1896417a7db60b21af3217f6641a25d48cd3644a3857a8c06b68"
+    },
+    {
+      "path": "workflow/logs/ORA-10-full-1.txt",
+      "sha256": "3af2de46217ea9c2f2a5b7206da9e9b3006e86be4394b16e79cba509d8d79e50"
+    },
+    {
+      "path": "workflow/logs/ORA-10-full-2.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-10-full-3.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/logs/ORA-10-full-4.txt",
+      "sha256": "fa77ab6dcf895a30623113e37b6ee812c6cd35b0cbb9693a0c18de550e6b1cf6"
+    },
+    {
+      "path": "workflow/reviews/ORA-10-full.md",
+      "sha256": "41b10fc8d12f46567fc3136f7ef124e07798b402940c529967d978a05d463cc7"
+    }
+  ],
+  "checks": [
+    {
+      "command": "sha256sum work/primary/ORA-10/*.pdf && for f in work/primary/ORA-10/*.pdf; do pdfinfo \"$f\" | rg -a \"^Pages:\"; done",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-10-full-1.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-10-full-2.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-10-full-3.txt"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-10-full-4.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-10-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-10-mechanism-sources.md",
+        "data/literature/references.csv",
+        "workflow/reviews/ORA-10-full.md"
+      ]
+    },
+    {
+      "id": "ORA-10-C2",
+      "result": "pass",
+      "evidence": [
+        "data/audit/ORA-10-claims.csv",
+        "docs/audits/ORA-10-mechanism-sources.md",
+        "workflow/reviews/ORA-10-full.md"
+      ]
+    },
+    {
+      "id": "ORA-10-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-10-mechanism-sources.md",
+        "workflow/reviews/ORA-10-full.md"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Saturated ring structures in two sunflower frying oils",
+      "source": "REF-0002",
+      "locator": "p. 102 \u00a7\u00a72.1\u20132.3; Figs. 1\u20134 and Table 1, pp. 103\u2013107, peaks 1\u20138",
+      "assessment": "Four ring positions, eight components, four peak-specific configurations assigned. Actual matrix is mixed frying oil. Precursor attribution is the authors\u2019 inference."
+    },
+    {
+      "claim": "Review mechanism and conflicting temperature",
+      "source": "REF-0003 and REF-0002",
+      "locator": "Destaillats and Angers pp. 768\u2013769 \u00a72.1 Figs. 3\u20134; Dobson p. 102 \u00a72.1, pp. 108\u2013109 Fig. 5 and Table 2",
+      "assessment": "Review proposes concerted cyclisation and attributes 275 \u00b0C to the cited study. Dobson describes fluctuating frying temperatures and a different candidate mechanism."
+    },
+    {
+      "claim": "Conversion to APAA-C18",
+      "source": "recovered/network/destaillats_integration_notes.md",
+      "locator": "lines 24\u201326, CL-72",
+      "assessment": "Proposed experiment, no conversion assay in the two audited papers."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-10-full.md"
+  },
+  "limitations": [
+    "Restricted PDFs require the user-supplied copies or lawful article access for renewed source inspection. No tracer or purified-intermediate APAA conversion in the audited experiment."
+  ]
+}
