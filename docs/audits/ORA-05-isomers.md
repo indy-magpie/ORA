@@ -4,7 +4,7 @@ All 657 values match the corresponding printed cell and the frozen wide record a
 
 ## Measurement and missingness
 
-The article's “Lipid analysis” section describes DB23 GC-MS in selected ion monitoring mode. In “Distinguishing different foodstuffs based on the APAA-C18 isomeric distribution”, first paragraph, the authors describe integrating the m/z 290 signal to calculate each isomer's percentage contribution to the C18 total. Fig. 2 illustrates peak labels on a partial m/z 105 chromatogram. The tabulated C18 profile is a within-sample relative distribution. C20/C18 and E/H have separate denominators.
+The article's “Lipid analysis” section describes DB23 GC-MS in selected ion monitoring mode. In “Distinguishing different foodstuffs based on the APAA-C18 distribution”, first paragraph, the authors describe integrating the m/z 290 signal to calculate each isomer's percentage contribution to the C18 total. Fig. 2 illustrates peak labels on a partial m/z 105 chromatogram. The tabulated C18 profile is a within-sample relative distribution. C20/C18 and E/H have separate denominators.
 
 The audit reads the numeric Word table cells directly. Agreement establishes a route to reproduce the long values; how the historical worker originally transcribed them is undocumented. No figure digitisation or renormalisation was needed. The nine printed values sum to 99.8–100.2%, consistent with their display precision. Fourteen displayed zeros (nine laboratory and five field) remain numeric zero at that precision. This comparison supplies no compound-specific detection or quantification limit.
 
