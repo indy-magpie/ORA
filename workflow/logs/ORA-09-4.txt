@@ -1,0 +1,5 @@
+$ python scripts/verify_recovery.py
+PASS: 38 recovered files match the recovery inventory.
+This checks recovered bytes and row counts, not sources or conclusions.
+
+exit_code=0

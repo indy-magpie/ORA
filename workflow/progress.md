@@ -1,5 +1,5 @@
 # Research checkpoint
 
-ORA-09 · attempt 1 · in_progress
+ORA-09 · attempt 1 · review
 
-Base commit `8eb3feb6694b92b311b0e543fde814a986f5a28c`. Regenerate robustness tables and paired-error figure from accepted ORA-08 results. Keep prediction separate from in-sample reconstruction and document conditional uncertainty.
+Base commit `8eb3feb6694b92b311b0e543fde814a986f5a28c`. Prespecified scenarios rerun; figure, sensitivity summaries and scope-limited memo ready for separate review.
