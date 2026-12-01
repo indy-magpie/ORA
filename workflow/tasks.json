@@ -147,8 +147,8 @@
         "ORA-02"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -164,7 +164,8 @@
           "id": "ORA-06-C3",
           "description": "Any biological-source or archaeological attribution is labelled as observation, source-author interpretation or project inference with its evidential basis."
         }
-      ]
+      ],
+      "base_commit": "1cf9bb4d862ac839f3ca4e042e79017df4353a48"
     },
     {
       "id": "ORA-07",
