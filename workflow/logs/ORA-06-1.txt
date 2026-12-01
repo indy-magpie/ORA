@@ -1,0 +1,4 @@
+$ python analysis/audits/field_cells.py
+51 source IDs; 969 checked cells [('correct to skimmed', 9), ('derived within 0.0005', 20), ('food label agrees', 50), ('mapped', 51), ('marker agrees', 42), ('match', 412), ('source context conflict', 1), ('unavailable', 358), ('uncertain', 26)]
+
+exit_code=0

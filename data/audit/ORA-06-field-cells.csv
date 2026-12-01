@@ -1,0 +1,970 @@
+sample_id,vessel_group,field,legacy_value,reference_id,source_locator,source_value,assessment
+EDA1-cer,EDA1,sample_id,EDA1-cer,REF-0001,"S2 Word table 3 row 5, Sample No",EDA1-cer,match
+EDA1-cer,EDA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 5, section header",Before burial,mapped
+EDA1-cer,EDA1,duration_h,15,REF-0001,"S2 Word table 3 row 5, Cooking time (h)",15,match
+EDA1-cer,EDA1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 5, Foodstuff cooked",Red deer,food label agrees
+EDA1-cer,EDA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 5, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDA1-cer,EDA1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 5, Type of samples",Ceramic,match
+EDA1-cer,EDA1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 5, APAA_C18_detected",yes,match
+EDA1-cer,EDA1,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 5, APAA_C20_detected",?,uncertain
+EDA1-cer,EDA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, A",-,unavailable
+EDA1-cer,EDA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, B",-,unavailable
+EDA1-cer,EDA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, C",-,unavailable
+EDA1-cer,EDA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, D",-,unavailable
+EDA1-cer,EDA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, E",-,unavailable
+EDA1-cer,EDA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, F",-,unavailable
+EDA1-cer,EDA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, G",-,unavailable
+EDA1-cer,EDA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, H",-,unavailable
+EDA1-cer,EDA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, I",-,unavailable
+EDA1-cer,EDA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, APAA_C20_over_C18",-,unavailable
+EDA1-cer,EDA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 5, E/H from displayed percentages",-,unavailable
+EDA1-fc-int,EDA1,sample_id,EDA1-fc-int,REF-0001,"S2 Word table 3 row 6, Sample No",EDA1-fc-int,match
+EDA1-fc-int,EDA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 6, section header",Before burial,mapped
+EDA1-fc-int,EDA1,duration_h,15,REF-0001,"S2 Word table 3 row 6, Cooking time (h)",15,match
+EDA1-fc-int,EDA1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 6, Foodstuff cooked",Red deer,food label agrees
+EDA1-fc-int,EDA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 6, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDA1-fc-int,EDA1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 6, Type of samples",Foodcrusts,match
+EDA1-fc-int,EDA1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 6, APAA_C18_detected",?,uncertain
+EDA1-fc-int,EDA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 6, APAA_C20_detected",no,match
+EDA1-fc-int,EDA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, A",-,unavailable
+EDA1-fc-int,EDA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, B",-,unavailable
+EDA1-fc-int,EDA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, C",-,unavailable
+EDA1-fc-int,EDA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, D",-,unavailable
+EDA1-fc-int,EDA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, E",-,unavailable
+EDA1-fc-int,EDA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, F",-,unavailable
+EDA1-fc-int,EDA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, G",-,unavailable
+EDA1-fc-int,EDA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, H",-,unavailable
+EDA1-fc-int,EDA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, I",-,unavailable
+EDA1-fc-int,EDA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, APAA_C20_over_C18",-,unavailable
+EDA1-fc-int,EDA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 6, E/H from displayed percentages",-,unavailable
+EDA1-fc-ext,EDA1,sample_id,EDA1-fc-ext,REF-0001,"S2 Word table 3 row 7, Sample No",EDA1-fc-ext,match
+EDA1-fc-ext,EDA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 7, section header",Before burial,mapped
+EDA1-fc-ext,EDA1,duration_h,15,REF-0001,"S2 Word table 3 row 7, Cooking time (h)",15,match
+EDA1-fc-ext,EDA1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 7, Foodstuff cooked",Red deer,food label agrees
+EDA1-fc-ext,EDA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 7, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDA1-fc-ext,EDA1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 7, Type of samples",Foodcrusts,match
+EDA1-fc-ext,EDA1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 7, APAA_C18_detected",?,uncertain
+EDA1-fc-ext,EDA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 7, APAA_C20_detected",no,match
+EDA1-fc-ext,EDA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, A",-,unavailable
+EDA1-fc-ext,EDA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, B",-,unavailable
+EDA1-fc-ext,EDA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, C",-,unavailable
+EDA1-fc-ext,EDA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, D",-,unavailable
+EDA1-fc-ext,EDA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, E",-,unavailable
+EDA1-fc-ext,EDA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, F",-,unavailable
+EDA1-fc-ext,EDA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, G",-,unavailable
+EDA1-fc-ext,EDA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, H",-,unavailable
+EDA1-fc-ext,EDA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, I",-,unavailable
+EDA1-fc-ext,EDA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, APAA_C20_over_C18",-,unavailable
+EDA1-fc-ext,EDA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 7, E/H from displayed percentages",-,unavailable
+EDB1-cer,EDB1,sample_id,EDB1-cer,REF-0001,"S2 Word table 3 row 8, Sample No",EDB1-cer,match
+EDB1-cer,EDB1,burial_state,before burial,REF-0001,"S2 Word table 3 row 8, section header",Before burial,mapped
+EDB1-cer,EDB1,duration_h,15,REF-0001,"S2 Word table 3 row 8, Cooking time (h)",15,match
+EDB1-cer,EDB1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 8, Foodstuff cooked",Red deer,food label agrees
+EDB1-cer,EDB1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 8, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDB1-cer,EDB1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 8, Type of samples",Ceramic,match
+EDB1-cer,EDB1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 8, APAA_C18_detected",yes,match
+EDB1-cer,EDB1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 8, APAA_C20_detected",no,match
+EDB1-cer,EDB1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, A",-,unavailable
+EDB1-cer,EDB1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, B",-,unavailable
+EDB1-cer,EDB1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, C",-,unavailable
+EDB1-cer,EDB1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, D",-,unavailable
+EDB1-cer,EDB1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, E",-,unavailable
+EDB1-cer,EDB1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, F",-,unavailable
+EDB1-cer,EDB1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, G",-,unavailable
+EDB1-cer,EDB1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, H",-,unavailable
+EDB1-cer,EDB1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, I",-,unavailable
+EDB1-cer,EDB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, APAA_C20_over_C18",-,unavailable
+EDB1-cer,EDB1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 8, E/H from displayed percentages",-,unavailable
+EDB1-fc-int,EDB1,sample_id,EDB1-fc-int,REF-0001,"S2 Word table 3 row 9, Sample No",EDB1-fc-int,match
+EDB1-fc-int,EDB1,burial_state,before burial,REF-0001,"S2 Word table 3 row 9, section header",Before burial,mapped
+EDB1-fc-int,EDB1,duration_h,15,REF-0001,"S2 Word table 3 row 9, Cooking time (h)",15,match
+EDB1-fc-int,EDB1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 9, Foodstuff cooked",Red deer,food label agrees
+EDB1-fc-int,EDB1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 9, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDB1-fc-int,EDB1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 9, Type of samples",Foodcrusts,match
+EDB1-fc-int,EDB1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 9, APAA_C18_detected",?,uncertain
+EDB1-fc-int,EDB1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 9, APAA_C20_detected",no,match
+EDB1-fc-int,EDB1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, A",-,unavailable
+EDB1-fc-int,EDB1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, B",-,unavailable
+EDB1-fc-int,EDB1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, C",-,unavailable
+EDB1-fc-int,EDB1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, D",-,unavailable
+EDB1-fc-int,EDB1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, E",-,unavailable
+EDB1-fc-int,EDB1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, F",-,unavailable
+EDB1-fc-int,EDB1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, G",-,unavailable
+EDB1-fc-int,EDB1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, H",-,unavailable
+EDB1-fc-int,EDB1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, I",-,unavailable
+EDB1-fc-int,EDB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, APAA_C20_over_C18",-,unavailable
+EDB1-fc-int,EDB1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 9, E/H from displayed percentages",-,unavailable
+EDB1-fc-ext,EDB1,sample_id,EDB1-fc-ext,REF-0001,"S2 Word table 3 row 10, Sample No",EDB1-fc-ext,match
+EDB1-fc-ext,EDB1,burial_state,before burial,REF-0001,"S2 Word table 3 row 10, section header",Before burial,mapped
+EDB1-fc-ext,EDB1,duration_h,15,REF-0001,"S2 Word table 3 row 10, Cooking time (h)",15,match
+EDB1-fc-ext,EDB1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 10, Foodstuff cooked",Red deer,food label agrees
+EDB1-fc-ext,EDB1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 10, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDB1-fc-ext,EDB1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 10, Type of samples",Foodcrusts,match
+EDB1-fc-ext,EDB1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 10, APAA_C18_detected",yes,match
+EDB1-fc-ext,EDB1,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 10, APAA_C20_detected",?,uncertain
+EDB1-fc-ext,EDB1,A,0.0,REF-0001,"S2 Word table 3 row 10, A",0.0,match
+EDB1-fc-ext,EDB1,B,3.2,REF-0001,"S2 Word table 3 row 10, B",3.2,match
+EDB1-fc-ext,EDB1,C,10.2,REF-0001,"S2 Word table 3 row 10, C",10.2,match
+EDB1-fc-ext,EDB1,D,10.3,REF-0001,"S2 Word table 3 row 10, D",10.3,match
+EDB1-fc-ext,EDB1,E,23.3,REF-0001,"S2 Word table 3 row 10, E",23.3,match
+EDB1-fc-ext,EDB1,F,24.5,REF-0001,"S2 Word table 3 row 10, F",24.5,match
+EDB1-fc-ext,EDB1,G,10.6,REF-0001,"S2 Word table 3 row 10, G",10.6,match
+EDB1-fc-ext,EDB1,H,10.4,REF-0001,"S2 Word table 3 row 10, H",10.4,match
+EDB1-fc-ext,EDB1,I,7.6,REF-0001,"S2 Word table 3 row 10, I",7.6,match
+EDB1-fc-ext,EDB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 10, APAA_C20_over_C18",-,unavailable
+EDB1-fc-ext,EDB1,E_over_H,2.24,REF-0001,"S2 Word table 3 row 10, E/H from displayed percentages",23.3/10.4,derived within 0.0005
+EDC1-cer,EDC1,sample_id,EDC1-cer,REF-0001,"S2 Word table 3 row 11, Sample No",EDC1-cer,match
+EDC1-cer,EDC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 11, section header",Before burial,mapped
+EDC1-cer,EDC1,duration_h,15,REF-0001,"S2 Word table 3 row 11, Cooking time (h)",15,match
+EDC1-cer,EDC1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 11, Foodstuff cooked",Red deer,food label agrees
+EDC1-cer,EDC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 11, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDC1-cer,EDC1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 11, Type of samples",Ceramic,match
+EDC1-cer,EDC1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 11, APAA_C18_detected",yes,match
+EDC1-cer,EDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 11, APAA_C20_detected",no,match
+EDC1-cer,EDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, A",-,unavailable
+EDC1-cer,EDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, B",-,unavailable
+EDC1-cer,EDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, C",-,unavailable
+EDC1-cer,EDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, D",-,unavailable
+EDC1-cer,EDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, E",-,unavailable
+EDC1-cer,EDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, F",-,unavailable
+EDC1-cer,EDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, G",-,unavailable
+EDC1-cer,EDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, H",-,unavailable
+EDC1-cer,EDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, I",-,unavailable
+EDC1-cer,EDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, APAA_C20_over_C18",-,unavailable
+EDC1-cer,EDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 11, E/H from displayed percentages",-,unavailable
+EDC1-fc-01,EDC1,sample_id,EDC1-fc-01,REF-0001,"S2 Word table 3 row 12, Sample No",EDC1-fc-01,match
+EDC1-fc-01,EDC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 12, section header",Before burial,mapped
+EDC1-fc-01,EDC1,duration_h,15,REF-0001,"S2 Word table 3 row 12, Cooking time (h)",15,match
+EDC1-fc-01,EDC1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 12, Foodstuff cooked",Red deer,food label agrees
+EDC1-fc-01,EDC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 12, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDC1-fc-01,EDC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 12, Type of samples",Foodcrusts,match
+EDC1-fc-01,EDC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 12, APAA_C18_detected",?,uncertain
+EDC1-fc-01,EDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 12, APAA_C20_detected",no,match
+EDC1-fc-01,EDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, A",-,unavailable
+EDC1-fc-01,EDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, B",-,unavailable
+EDC1-fc-01,EDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, C",-,unavailable
+EDC1-fc-01,EDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, D",-,unavailable
+EDC1-fc-01,EDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, E",-,unavailable
+EDC1-fc-01,EDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, F",-,unavailable
+EDC1-fc-01,EDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, G",-,unavailable
+EDC1-fc-01,EDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, H",-,unavailable
+EDC1-fc-01,EDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, I",-,unavailable
+EDC1-fc-01,EDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, APAA_C20_over_C18",-,unavailable
+EDC1-fc-01,EDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 12, E/H from displayed percentages",-,unavailable
+EDC1-fc-02,EDC1,sample_id,EDC1-fc-02,REF-0001,"S2 Word table 3 row 13, Sample No",EDC1-fc-02,match
+EDC1-fc-02,EDC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 13, section header",Before burial,mapped
+EDC1-fc-02,EDC1,duration_h,15,REF-0001,"S2 Word table 3 row 13, Cooking time (h)",15,match
+EDC1-fc-02,EDC1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 13, Foodstuff cooked",Red deer,food label agrees
+EDC1-fc-02,EDC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 13, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDC1-fc-02,EDC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 13, Type of samples",Foodcrusts,match
+EDC1-fc-02,EDC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 13, APAA_C18_detected",?,uncertain
+EDC1-fc-02,EDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 13, APAA_C20_detected",no,match
+EDC1-fc-02,EDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, A",-,unavailable
+EDC1-fc-02,EDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, B",-,unavailable
+EDC1-fc-02,EDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, C",-,unavailable
+EDC1-fc-02,EDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, D",-,unavailable
+EDC1-fc-02,EDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, E",-,unavailable
+EDC1-fc-02,EDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, F",-,unavailable
+EDC1-fc-02,EDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, G",-,unavailable
+EDC1-fc-02,EDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, H",-,unavailable
+EDC1-fc-02,EDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, I",-,unavailable
+EDC1-fc-02,EDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, APAA_C20_over_C18",-,unavailable
+EDC1-fc-02,EDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 13, E/H from displayed percentages",-,unavailable
+EFA1-cer,EFA1,sample_id,EFA1-cer,REF-0001,"S2 Word table 3 row 14, Sample No",EFA1-cer,match
+EFA1-cer,EFA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 14, section header",Before burial,mapped
+EFA1-cer,EFA1,duration_h,15,REF-0001,"S2 Word table 3 row 14, Cooking time (h)",15,match
+EFA1-cer,EFA1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 14, Foodstuff cooked",Salmon,food label agrees
+EFA1-cer,EFA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 14, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFA1-cer,EFA1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 14, Type of samples",Ceramic,match
+EFA1-cer,EFA1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 14, APAA_C18_detected",yes,match
+EFA1-cer,EFA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 14, APAA_C20_detected",no,match
+EFA1-cer,EFA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, A",-,unavailable
+EFA1-cer,EFA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, B",-,unavailable
+EFA1-cer,EFA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, C",-,unavailable
+EFA1-cer,EFA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, D",-,unavailable
+EFA1-cer,EFA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, E",-,unavailable
+EFA1-cer,EFA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, F",-,unavailable
+EFA1-cer,EFA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, G",-,unavailable
+EFA1-cer,EFA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, H",-,unavailable
+EFA1-cer,EFA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, I",-,unavailable
+EFA1-cer,EFA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, APAA_C20_over_C18",-,unavailable
+EFA1-cer,EFA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 14, E/H from displayed percentages",-,unavailable
+EFA1-fc,EFA1,sample_id,EFA1-fc,REF-0001,"S2 Word table 3 row 15, Sample No",EFA1-fc,match
+EFA1-fc,EFA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 15, section header",Before burial,mapped
+EFA1-fc,EFA1,duration_h,15,REF-0001,"S2 Word table 3 row 15, Cooking time (h)",15,match
+EFA1-fc,EFA1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 15, Foodstuff cooked",Salmon,food label agrees
+EFA1-fc,EFA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 15, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFA1-fc,EFA1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 15, Type of samples",Foodcrusts,match
+EFA1-fc,EFA1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 15, APAA_C18_detected",?,uncertain
+EFA1-fc,EFA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 15, APAA_C20_detected",no,match
+EFA1-fc,EFA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, A",-,unavailable
+EFA1-fc,EFA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, B",-,unavailable
+EFA1-fc,EFA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, C",-,unavailable
+EFA1-fc,EFA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, D",-,unavailable
+EFA1-fc,EFA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, E",-,unavailable
+EFA1-fc,EFA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, F",-,unavailable
+EFA1-fc,EFA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, G",-,unavailable
+EFA1-fc,EFA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, H",-,unavailable
+EFA1-fc,EFA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, I",-,unavailable
+EFA1-fc,EFA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, APAA_C20_over_C18",-,unavailable
+EFA1-fc,EFA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 15, E/H from displayed percentages",-,unavailable
+EFB1-cer,EFB1,sample_id,EFB1-cer,REF-0001,"S2 Word table 3 row 16, Sample No",EFB1-cer,match
+EFB1-cer,EFB1,burial_state,before burial,REF-0001,"S2 Word table 3 row 16, section header",Before burial,mapped
+EFB1-cer,EFB1,duration_h,15,REF-0001,"S2 Word table 3 row 16, Cooking time (h)",15,match
+EFB1-cer,EFB1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 16, Foodstuff cooked",Salmon,food label agrees
+EFB1-cer,EFB1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 16, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFB1-cer,EFB1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 16, Type of samples",Ceramic,match
+EFB1-cer,EFB1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 16, APAA_C18_detected",yes,match
+EFB1-cer,EFB1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 16, APAA_C20_detected",no,match
+EFB1-cer,EFB1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, A",-,unavailable
+EFB1-cer,EFB1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, B",-,unavailable
+EFB1-cer,EFB1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, C",-,unavailable
+EFB1-cer,EFB1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, D",-,unavailable
+EFB1-cer,EFB1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, E",-,unavailable
+EFB1-cer,EFB1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, F",-,unavailable
+EFB1-cer,EFB1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, G",-,unavailable
+EFB1-cer,EFB1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, H",-,unavailable
+EFB1-cer,EFB1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, I",-,unavailable
+EFB1-cer,EFB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, APAA_C20_over_C18",-,unavailable
+EFB1-cer,EFB1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 16, E/H from displayed percentages",-,unavailable
+EFB1-fc,EFB1,sample_id,EFB1-fc,REF-0001,"S2 Word table 3 row 17, Sample No",EFB1-fc,match
+EFB1-fc,EFB1,burial_state,before burial,REF-0001,"S2 Word table 3 row 17, section header",Before burial,mapped
+EFB1-fc,EFB1,duration_h,15,REF-0001,"S2 Word table 3 row 17, Cooking time (h)",15,match
+EFB1-fc,EFB1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 17, Foodstuff cooked",Salmon,food label agrees
+EFB1-fc,EFB1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 17, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFB1-fc,EFB1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 17, Type of samples",Foodcrusts,match
+EFB1-fc,EFB1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 17, APAA_C18_detected",?,uncertain
+EFB1-fc,EFB1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 17, APAA_C20_detected",no,match
+EFB1-fc,EFB1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, A",-,unavailable
+EFB1-fc,EFB1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, B",-,unavailable
+EFB1-fc,EFB1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, C",-,unavailable
+EFB1-fc,EFB1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, D",-,unavailable
+EFB1-fc,EFB1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, E",-,unavailable
+EFB1-fc,EFB1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, F",-,unavailable
+EFB1-fc,EFB1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, G",-,unavailable
+EFB1-fc,EFB1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, H",-,unavailable
+EFB1-fc,EFB1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, I",-,unavailable
+EFB1-fc,EFB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, APAA_C20_over_C18",-,unavailable
+EFB1-fc,EFB1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 17, E/H from displayed percentages",-,unavailable
+EFC1-cer,EFC1,sample_id,EFC1-cer,REF-0001,"S2 Word table 3 row 18, Sample No",EFC1-cer,match
+EFC1-cer,EFC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 18, section header",Before burial,mapped
+EFC1-cer,EFC1,duration_h,15,REF-0001,"S2 Word table 3 row 18, Cooking time (h)",15,match
+EFC1-cer,EFC1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 18, Foodstuff cooked",Salmon,food label agrees
+EFC1-cer,EFC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 18, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFC1-cer,EFC1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 18, Type of samples",Ceramic,match
+EFC1-cer,EFC1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 18, APAA_C18_detected",yes,match
+EFC1-cer,EFC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 18, APAA_C20_detected",no,match
+EFC1-cer,EFC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, A",-,unavailable
+EFC1-cer,EFC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, B",-,unavailable
+EFC1-cer,EFC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, C",-,unavailable
+EFC1-cer,EFC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, D",-,unavailable
+EFC1-cer,EFC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, E",-,unavailable
+EFC1-cer,EFC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, F",-,unavailable
+EFC1-cer,EFC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, G",-,unavailable
+EFC1-cer,EFC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, H",-,unavailable
+EFC1-cer,EFC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, I",-,unavailable
+EFC1-cer,EFC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, APAA_C20_over_C18",-,unavailable
+EFC1-cer,EFC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 18, E/H from displayed percentages",-,unavailable
+EFC1-fc-01,EFC1,sample_id,EFC1-fc-01,REF-0001,"S2 Word table 3 row 19, Sample No",EFC1-fc-01,match
+EFC1-fc-01,EFC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 19, section header",Before burial,mapped
+EFC1-fc-01,EFC1,duration_h,15,REF-0001,"S2 Word table 3 row 19, Cooking time (h)",15,match
+EFC1-fc-01,EFC1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 19, Foodstuff cooked",Salmon,food label agrees
+EFC1-fc-01,EFC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 19, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFC1-fc-01,EFC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 19, Type of samples",Foodcrusts,match
+EFC1-fc-01,EFC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 19, APAA_C18_detected",?,uncertain
+EFC1-fc-01,EFC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 19, APAA_C20_detected",no,match
+EFC1-fc-01,EFC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, A",-,unavailable
+EFC1-fc-01,EFC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, B",-,unavailable
+EFC1-fc-01,EFC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, C",-,unavailable
+EFC1-fc-01,EFC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, D",-,unavailable
+EFC1-fc-01,EFC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, E",-,unavailable
+EFC1-fc-01,EFC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, F",-,unavailable
+EFC1-fc-01,EFC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, G",-,unavailable
+EFC1-fc-01,EFC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, H",-,unavailable
+EFC1-fc-01,EFC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, I",-,unavailable
+EFC1-fc-01,EFC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, APAA_C20_over_C18",-,unavailable
+EFC1-fc-01,EFC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 19, E/H from displayed percentages",-,unavailable
+EFC1-fc-02,EFC1,sample_id,EFC1-fc-02,REF-0001,"S2 Word table 3 row 20, Sample No",EFC1-fc-02,match
+EFC1-fc-02,EFC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 20, section header",Before burial,mapped
+EFC1-fc-02,EFC1,duration_h,15,REF-0001,"S2 Word table 3 row 20, Cooking time (h)",15,match
+EFC1-fc-02,EFC1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 20, Foodstuff cooked",Salmon,food label agrees
+EFC1-fc-02,EFC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 20, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFC1-fc-02,EFC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 20, Type of samples",Foodcrusts,match
+EFC1-fc-02,EFC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 20, APAA_C18_detected",?,uncertain
+EFC1-fc-02,EFC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 20, APAA_C20_detected",no,match
+EFC1-fc-02,EFC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, A",-,unavailable
+EFC1-fc-02,EFC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, B",-,unavailable
+EFC1-fc-02,EFC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, C",-,unavailable
+EFC1-fc-02,EFC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, D",-,unavailable
+EFC1-fc-02,EFC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, E",-,unavailable
+EFC1-fc-02,EFC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, F",-,unavailable
+EFC1-fc-02,EFC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, G",-,unavailable
+EFC1-fc-02,EFC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, H",-,unavailable
+EFC1-fc-02,EFC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, I",-,unavailable
+EFC1-fc-02,EFC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, APAA_C20_over_C18",-,unavailable
+EFC1-fc-02,EFC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 20, E/H from displayed percentages",-,unavailable
+EFC1-fc-03,EFC1,sample_id,EFC1-fc-03,REF-0001,"S2 Word table 3 row 21, Sample No",EFC1-fc-03,match
+EFC1-fc-03,EFC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 21, section header",Before burial,mapped
+EFC1-fc-03,EFC1,duration_h,15,REF-0001,"S2 Word table 3 row 21, Cooking time (h)",15,match
+EFC1-fc-03,EFC1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 21, Foodstuff cooked",Salmon,food label agrees
+EFC1-fc-03,EFC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 21, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFC1-fc-03,EFC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 21, Type of samples",Foodcrusts,match
+EFC1-fc-03,EFC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 21, APAA_C18_detected",?,uncertain
+EFC1-fc-03,EFC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 21, APAA_C20_detected",no,match
+EFC1-fc-03,EFC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, A",-,unavailable
+EFC1-fc-03,EFC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, B",-,unavailable
+EFC1-fc-03,EFC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, C",-,unavailable
+EFC1-fc-03,EFC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, D",-,unavailable
+EFC1-fc-03,EFC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, E",-,unavailable
+EFC1-fc-03,EFC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, F",-,unavailable
+EFC1-fc-03,EFC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, G",-,unavailable
+EFC1-fc-03,EFC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, H",-,unavailable
+EFC1-fc-03,EFC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, I",-,unavailable
+EFC1-fc-03,EFC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, APAA_C20_over_C18",-,unavailable
+EFC1-fc-03,EFC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 21, E/H from displayed percentages",-,unavailable
+ECA2-cer,ECA2,sample_id,ECA2-cer,REF-0001,"S2 Word table 3 row 22, Sample No",ECA2-cer,match
+ECA2-cer,ECA2,burial_state,before burial,REF-0001,"S2 Word table 3 row 22, section header",Before burial,mapped
+ECA2-cer,ECA2,duration_h,5,REF-0001,"S2 Word table 3 row 22, Cooking time (h)",5,match
+ECA2-cer,ECA2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 22, Foodstuff cooked",Chestnut flour,food label agrees
+ECA2-cer,ECA2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 22, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECA2-cer,ECA2,matrix,Ceramic,REF-0001,"S2 Word table 3 row 22, Type of samples",Ceramic,match
+ECA2-cer,ECA2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 22, APAA_C18_detected",yes,match
+ECA2-cer,ECA2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 22, APAA_C20_detected",?,uncertain
+ECA2-cer,ECA2,A,1.1,REF-0001,"S2 Word table 3 row 22, A",1.1,match
+ECA2-cer,ECA2,B,2.3,REF-0001,"S2 Word table 3 row 22, B",2.3,match
+ECA2-cer,ECA2,C,3.8,REF-0001,"S2 Word table 3 row 22, C",3.8,match
+ECA2-cer,ECA2,D,7.8,REF-0001,"S2 Word table 3 row 22, D",7.8,match
+ECA2-cer,ECA2,E,26.4,REF-0001,"S2 Word table 3 row 22, E",26.4,match
+ECA2-cer,ECA2,F,28.2,REF-0001,"S2 Word table 3 row 22, F",28.2,match
+ECA2-cer,ECA2,G,14.6,REF-0001,"S2 Word table 3 row 22, G",14.6,match
+ECA2-cer,ECA2,H,8.2,REF-0001,"S2 Word table 3 row 22, H",8.2,match
+ECA2-cer,ECA2,I,7.6,REF-0001,"S2 Word table 3 row 22, I",7.6,match
+ECA2-cer,ECA2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 22, APAA_C20_over_C18",-,unavailable
+ECA2-cer,ECA2,E_over_H,3.22,REF-0001,"S2 Word table 3 row 22, E/H from displayed percentages",26.4/8.2,derived within 0.0005
+ECA2-fc-int,ECA2,sample_id,ECA2-fc-int,REF-0001,"S2 Word table 3 row 23, Sample No",ECA2-fc-int,match
+ECA2-fc-int,ECA2,burial_state,before burial,REF-0001,"S2 Word table 3 row 23, section header",Before burial,mapped
+ECA2-fc-int,ECA2,duration_h,5,REF-0001,"S2 Word table 3 row 23, Cooking time (h)",5,match
+ECA2-fc-int,ECA2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 23, Foodstuff cooked",Chestnut flour,food label agrees
+ECA2-fc-int,ECA2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 23, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECA2-fc-int,ECA2,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 23, Type of samples",Foodcrusts,match
+ECA2-fc-int,ECA2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 23, APAA_C18_detected",yes,match
+ECA2-fc-int,ECA2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 23, APAA_C20_detected",?,uncertain
+ECA2-fc-int,ECA2,A,0.9,REF-0001,"S2 Word table 3 row 23, A",0.9,match
+ECA2-fc-int,ECA2,B,2.7,REF-0001,"S2 Word table 3 row 23, B",2.7,match
+ECA2-fc-int,ECA2,C,3.6,REF-0001,"S2 Word table 3 row 23, C",3.6,match
+ECA2-fc-int,ECA2,D,7.8,REF-0001,"S2 Word table 3 row 23, D",7.8,match
+ECA2-fc-int,ECA2,E,28.3,REF-0001,"S2 Word table 3 row 23, E",28.3,match
+ECA2-fc-int,ECA2,F,30.8,REF-0001,"S2 Word table 3 row 23, F",30.8,match
+ECA2-fc-int,ECA2,G,11.0,REF-0001,"S2 Word table 3 row 23, G",11.0,match
+ECA2-fc-int,ECA2,H,7.7,REF-0001,"S2 Word table 3 row 23, H",7.7,match
+ECA2-fc-int,ECA2,I,7.1,REF-0001,"S2 Word table 3 row 23, I",7.1,match
+ECA2-fc-int,ECA2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 23, APAA_C20_over_C18",-,unavailable
+ECA2-fc-int,ECA2,E_over_H,3.675,REF-0001,"S2 Word table 3 row 23, E/H from displayed percentages",28.3/7.7,derived within 0.0005
+ECA2-fc-ext,ECA2,sample_id,ECA2-fc-ext,REF-0001,"S2 Word table 3 row 24, Sample No",ECA2-fc-ext,match
+ECA2-fc-ext,ECA2,burial_state,before burial,REF-0001,"S2 Word table 3 row 24, section header",Before burial,mapped
+ECA2-fc-ext,ECA2,duration_h,5,REF-0001,"S2 Word table 3 row 24, Cooking time (h)",5,match
+ECA2-fc-ext,ECA2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 24, Foodstuff cooked",Chestnut flour,food label agrees
+ECA2-fc-ext,ECA2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 24, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECA2-fc-ext,ECA2,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 24, Type of samples",Foodcrusts,match
+ECA2-fc-ext,ECA2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 24, APAA_C18_detected",yes,match
+ECA2-fc-ext,ECA2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 24, APAA_C20_detected",?,uncertain
+ECA2-fc-ext,ECA2,A,1.0,REF-0001,"S2 Word table 3 row 24, A",1.0,match
+ECA2-fc-ext,ECA2,B,1.9,REF-0001,"S2 Word table 3 row 24, B",1.9,match
+ECA2-fc-ext,ECA2,C,3.8,REF-0001,"S2 Word table 3 row 24, C",3.8,match
+ECA2-fc-ext,ECA2,D,5.4,REF-0001,"S2 Word table 3 row 24, D",5.4,match
+ECA2-fc-ext,ECA2,E,33.7,REF-0001,"S2 Word table 3 row 24, E",33.7,match
+ECA2-fc-ext,ECA2,F,37.4,REF-0001,"S2 Word table 3 row 24, F",37.4,match
+ECA2-fc-ext,ECA2,G,7.3,REF-0001,"S2 Word table 3 row 24, G",7.3,match
+ECA2-fc-ext,ECA2,H,4.9,REF-0001,"S2 Word table 3 row 24, H",4.9,match
+ECA2-fc-ext,ECA2,I,4.5,REF-0001,"S2 Word table 3 row 24, I",4.5,match
+ECA2-fc-ext,ECA2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 24, APAA_C20_over_C18",-,unavailable
+ECA2-fc-ext,ECA2,E_over_H,6.878,REF-0001,"S2 Word table 3 row 24, E/H from displayed percentages",33.7/4.9,derived within 0.0005
+ECB2-cer,ECB2,sample_id,ECB2-cer,REF-0001,"S2 Word table 3 row 25, Sample No",ECB2-cer,match
+ECB2-cer,ECB2,burial_state,before burial,REF-0001,"S2 Word table 3 row 25, section header",Before burial,mapped
+ECB2-cer,ECB2,duration_h,5,REF-0001,"S2 Word table 3 row 25, Cooking time (h)",5,match
+ECB2-cer,ECB2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 25, Foodstuff cooked",Chestnut flour,food label agrees
+ECB2-cer,ECB2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 25, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECB2-cer,ECB2,matrix,Ceramic,REF-0001,"S2 Word table 3 row 25, Type of samples",Ceramic,match
+ECB2-cer,ECB2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 25, APAA_C18_detected",yes,match
+ECB2-cer,ECB2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 25, APAA_C20_detected",?,uncertain
+ECB2-cer,ECB2,A,1.1,REF-0001,"S2 Word table 3 row 25, A",1.1,match
+ECB2-cer,ECB2,B,2.2,REF-0001,"S2 Word table 3 row 25, B",2.2,match
+ECB2-cer,ECB2,C,4.3,REF-0001,"S2 Word table 3 row 25, C",4.3,match
+ECB2-cer,ECB2,D,9.4,REF-0001,"S2 Word table 3 row 25, D",9.4,match
+ECB2-cer,ECB2,E,28.3,REF-0001,"S2 Word table 3 row 25, E",28.3,match
+ECB2-cer,ECB2,F,29.3,REF-0001,"S2 Word table 3 row 25, F",29.3,match
+ECB2-cer,ECB2,G,12.3,REF-0001,"S2 Word table 3 row 25, G",12.3,match
+ECB2-cer,ECB2,H,6.9,REF-0001,"S2 Word table 3 row 25, H",6.9,match
+ECB2-cer,ECB2,I,6.3,REF-0001,"S2 Word table 3 row 25, I",6.3,match
+ECB2-cer,ECB2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 25, APAA_C20_over_C18",-,unavailable
+ECB2-cer,ECB2,E_over_H,4.101,REF-0001,"S2 Word table 3 row 25, E/H from displayed percentages",28.3/6.9,derived within 0.0005
+ECB2-fc-int,ECB2,sample_id,ECB2-fc-int,REF-0001,"S2 Word table 3 row 26, Sample No",ECB2-fc-int,match
+ECB2-fc-int,ECB2,burial_state,before burial,REF-0001,"S2 Word table 3 row 26, section header",Before burial,mapped
+ECB2-fc-int,ECB2,duration_h,5,REF-0001,"S2 Word table 3 row 26, Cooking time (h)",5,match
+ECB2-fc-int,ECB2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 26, Foodstuff cooked",Chestnut flour,food label agrees
+ECB2-fc-int,ECB2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 26, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECB2-fc-int,ECB2,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 26, Type of samples",Foodcrusts,match
+ECB2-fc-int,ECB2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 26, APAA_C18_detected",yes,match
+ECB2-fc-int,ECB2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 26, APAA_C20_detected",?,uncertain
+ECB2-fc-int,ECB2,A,0.9,REF-0001,"S2 Word table 3 row 26, A",0.9,match
+ECB2-fc-int,ECB2,B,2.3,REF-0001,"S2 Word table 3 row 26, B",2.3,match
+ECB2-fc-int,ECB2,C,3.4,REF-0001,"S2 Word table 3 row 26, C",3.4,match
+ECB2-fc-int,ECB2,D,7.3,REF-0001,"S2 Word table 3 row 26, D",7.3,match
+ECB2-fc-int,ECB2,E,29.6,REF-0001,"S2 Word table 3 row 26, E",29.6,match
+ECB2-fc-int,ECB2,F,32.7,REF-0001,"S2 Word table 3 row 26, F",32.7,match
+ECB2-fc-int,ECB2,G,10.6,REF-0001,"S2 Word table 3 row 26, G",10.6,match
+ECB2-fc-int,ECB2,H,7.0,REF-0001,"S2 Word table 3 row 26, H",7.0,match
+ECB2-fc-int,ECB2,I,6.1,REF-0001,"S2 Word table 3 row 26, I",6.1,match
+ECB2-fc-int,ECB2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 26, APAA_C20_over_C18",-,unavailable
+ECB2-fc-int,ECB2,E_over_H,4.229,REF-0001,"S2 Word table 3 row 26, E/H from displayed percentages",29.6/7.0,derived within 0.0005
+ECC2-cer,ECC2,sample_id,ECC2-cer,REF-0001,"S2 Word table 3 row 27, Sample No",ECC2-cer,match
+ECC2-cer,ECC2,burial_state,before burial,REF-0001,"S2 Word table 3 row 27, section header",Before burial,mapped
+ECC2-cer,ECC2,duration_h,5,REF-0001,"S2 Word table 3 row 27, Cooking time (h)",5,match
+ECC2-cer,ECC2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 27, Foodstuff cooked",Chestnut flour,food label agrees
+ECC2-cer,ECC2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 27, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECC2-cer,ECC2,matrix,Ceramic,REF-0001,"S2 Word table 3 row 27, Type of samples",Ceramic,match
+ECC2-cer,ECC2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 27, APAA_C18_detected",yes,match
+ECC2-cer,ECC2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 27, APAA_C20_detected",?,uncertain
+ECC2-cer,ECC2,A,0.9,REF-0001,"S2 Word table 3 row 27, A",0.9,match
+ECC2-cer,ECC2,B,2.1,REF-0001,"S2 Word table 3 row 27, B",2.1,match
+ECC2-cer,ECC2,C,3.4,REF-0001,"S2 Word table 3 row 27, C",3.4,match
+ECC2-cer,ECC2,D,7.9,REF-0001,"S2 Word table 3 row 27, D",7.9,match
+ECC2-cer,ECC2,E,26.3,REF-0001,"S2 Word table 3 row 27, E",26.3,match
+ECC2-cer,ECC2,F,29.3,REF-0001,"S2 Word table 3 row 27, F",29.3,match
+ECC2-cer,ECC2,G,15.3,REF-0001,"S2 Word table 3 row 27, G",15.3,match
+ECC2-cer,ECC2,H,7.7,REF-0001,"S2 Word table 3 row 27, H",7.7,match
+ECC2-cer,ECC2,I,7.1,REF-0001,"S2 Word table 3 row 27, I",7.1,match
+ECC2-cer,ECC2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 27, APAA_C20_over_C18",-,unavailable
+ECC2-cer,ECC2,E_over_H,3.416,REF-0001,"S2 Word table 3 row 27, E/H from displayed percentages",26.3/7.7,derived within 0.0005
+ECC2-fc-int,ECC2,sample_id,ECC2-fc-int,REF-0001,"S2 Word table 3 row 28, Sample No",ECC2-fc-int,match
+ECC2-fc-int,ECC2,burial_state,before burial,REF-0001,"S2 Word table 3 row 28, section header",Before burial,mapped
+ECC2-fc-int,ECC2,duration_h,5,REF-0001,"S2 Word table 3 row 28, Cooking time (h)",5,match
+ECC2-fc-int,ECC2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 28, Foodstuff cooked",Chestnut flour,food label agrees
+ECC2-fc-int,ECC2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 28, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECC2-fc-int,ECC2,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 28, Type of samples",Foodcrusts,match
+ECC2-fc-int,ECC2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 28, APAA_C18_detected",yes,match
+ECC2-fc-int,ECC2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 28, APAA_C20_detected",?,uncertain
+ECC2-fc-int,ECC2,A,0.8,REF-0001,"S2 Word table 3 row 28, A",0.8,match
+ECC2-fc-int,ECC2,B,2.0,REF-0001,"S2 Word table 3 row 28, B",2.0,match
+ECC2-fc-int,ECC2,C,3.2,REF-0001,"S2 Word table 3 row 28, C",3.2,match
+ECC2-fc-int,ECC2,D,6.4,REF-0001,"S2 Word table 3 row 28, D",6.4,match
+ECC2-fc-int,ECC2,E,29.1,REF-0001,"S2 Word table 3 row 28, E",29.1,match
+ECC2-fc-int,ECC2,F,33.0,REF-0001,"S2 Word table 3 row 28, F",33.0,match
+ECC2-fc-int,ECC2,G,10.7,REF-0001,"S2 Word table 3 row 28, G",10.7,match
+ECC2-fc-int,ECC2,H,7.9,REF-0001,"S2 Word table 3 row 28, H",7.9,match
+ECC2-fc-int,ECC2,I,7.0,REF-0001,"S2 Word table 3 row 28, I",7.0,match
+ECC2-fc-int,ECC2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 28, APAA_C20_over_C18",-,unavailable
+ECC2-fc-int,ECC2,E_over_H,3.684,REF-0001,"S2 Word table 3 row 28, E/H from displayed percentages",29.1/7.9,derived within 0.0005
+ECC2-fc-ext,ECC2,sample_id,ECC2-fc-ext,REF-0001,"S2 Word table 3 row 29, Sample No",ECC2-fc-ext,match
+ECC2-fc-ext,ECC2,burial_state,before burial,REF-0001,"S2 Word table 3 row 29, section header",Before burial,mapped
+ECC2-fc-ext,ECC2,duration_h,5,REF-0001,"S2 Word table 3 row 29, Cooking time (h)",5,match
+ECC2-fc-ext,ECC2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 3 row 29, Foodstuff cooked",Chestnut flour,food label agrees
+ECC2-fc-ext,ECC2,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 29, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECC2-fc-ext,ECC2,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 29, Type of samples",Foodcrusts,match
+ECC2-fc-ext,ECC2,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 29, APAA_C18_detected",yes,match
+ECC2-fc-ext,ECC2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 29, APAA_C20_detected",?,uncertain
+ECC2-fc-ext,ECC2,A,1.0,REF-0001,"S2 Word table 3 row 29, A",1.0,match
+ECC2-fc-ext,ECC2,B,2.2,REF-0001,"S2 Word table 3 row 29, B",2.2,match
+ECC2-fc-ext,ECC2,C,3.5,REF-0001,"S2 Word table 3 row 29, C",3.5,match
+ECC2-fc-ext,ECC2,D,7.0,REF-0001,"S2 Word table 3 row 29, D",7.0,match
+ECC2-fc-ext,ECC2,E,33.5,REF-0001,"S2 Word table 3 row 29, E",33.5,match
+ECC2-fc-ext,ECC2,F,35.0,REF-0001,"S2 Word table 3 row 29, F",35.0,match
+ECC2-fc-ext,ECC2,G,8.1,REF-0001,"S2 Word table 3 row 29, G",8.1,match
+ECC2-fc-ext,ECC2,H,4.7,REF-0001,"S2 Word table 3 row 29, H",4.7,match
+ECC2-fc-ext,ECC2,I,5.0,REF-0001,"S2 Word table 3 row 29, I",5.0,match
+ECC2-fc-ext,ECC2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 29, APAA_C20_over_C18",-,unavailable
+ECC2-fc-ext,ECC2,E_over_H,7.128,REF-0001,"S2 Word table 3 row 29, E/H from displayed percentages",33.5/4.7,derived within 0.0005
+EFFA1-cer,EFFA1,sample_id,EFFA1-cer,REF-0001,"S2 Word table 3 row 30, Sample No",EFFA1-cer,match
+EFFA1-cer,EFFA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 30, section header",Before burial,mapped
+EFFA1-cer,EFFA1,duration_h,15,REF-0001,"S2 Word table 3 row 30, Cooking time (h)",15,match
+EFFA1-cer,EFFA1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 30, Foodstuff cooked",Salmon*,food label agrees
+EFFA1-cer,EFFA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 30, Foodstuff cooked; S2 caption (*)",Salmon*,correct to skimmed
+EFFA1-cer,EFFA1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 30, Type of samples",Ceramic,match
+EFFA1-cer,EFFA1,APAA_C18_detected,no,REF-0001,"S2 Word table 3 row 30, APAA_C18_detected",no,match
+EFFA1-cer,EFFA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 30, APAA_C20_detected",no,match
+EFFA1-cer,EFFA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, A",-,unavailable
+EFFA1-cer,EFFA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, B",-,unavailable
+EFFA1-cer,EFFA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, C",-,unavailable
+EFFA1-cer,EFFA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, D",-,unavailable
+EFFA1-cer,EFFA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, E",-,unavailable
+EFFA1-cer,EFFA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, F",-,unavailable
+EFFA1-cer,EFFA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, G",-,unavailable
+EFFA1-cer,EFFA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, H",-,unavailable
+EFFA1-cer,EFFA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, I",-,unavailable
+EFFA1-cer,EFFA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, APAA_C20_over_C18",-,unavailable
+EFFA1-cer,EFFA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 30, E/H from displayed percentages",-,unavailable
+EFFA1-fc-ext-01,EFFA1,sample_id,EFFA1-fc-ext-01,REF-0001,"S2 Word table 3 row 31, Sample No",EFFA1-fc-ext-01,match
+EFFA1-fc-ext-01,EFFA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 31, section header",Before burial,mapped
+EFFA1-fc-ext-01,EFFA1,duration_h,15,REF-0001,"S2 Word table 3 row 31, Cooking time (h)",15,match
+EFFA1-fc-ext-01,EFFA1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 31, Foodstuff cooked",Salmon*,food label agrees
+EFFA1-fc-ext-01,EFFA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 31, Foodstuff cooked; S2 caption (*)",Salmon*,correct to skimmed
+EFFA1-fc-ext-01,EFFA1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 31, Type of samples",Foodcrusts,match
+EFFA1-fc-ext-01,EFFA1,APAA_C18_detected,no,REF-0001,"S2 Word table 3 row 31, APAA_C18_detected",no,match
+EFFA1-fc-ext-01,EFFA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 31, APAA_C20_detected",no,match
+EFFA1-fc-ext-01,EFFA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, A",-,unavailable
+EFFA1-fc-ext-01,EFFA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, B",-,unavailable
+EFFA1-fc-ext-01,EFFA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, C",-,unavailable
+EFFA1-fc-ext-01,EFFA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, D",-,unavailable
+EFFA1-fc-ext-01,EFFA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, E",-,unavailable
+EFFA1-fc-ext-01,EFFA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, F",-,unavailable
+EFFA1-fc-ext-01,EFFA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, G",-,unavailable
+EFFA1-fc-ext-01,EFFA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, H",-,unavailable
+EFFA1-fc-ext-01,EFFA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, I",-,unavailable
+EFFA1-fc-ext-01,EFFA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, APAA_C20_over_C18",-,unavailable
+EFFA1-fc-ext-01,EFFA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 31, E/H from displayed percentages",-,unavailable
+EFFA1-fc-ext-02,EFFA1,sample_id,EFFA1-fc-ext-02,REF-0001,"S2 Word table 3 row 32, Sample No",EFFA1-fc-ext-02,match
+EFFA1-fc-ext-02,EFFA1,burial_state,before burial,REF-0001,"S2 Word table 3 row 32, section header",Before burial,mapped
+EFFA1-fc-ext-02,EFFA1,duration_h,15,REF-0001,"S2 Word table 3 row 32, Cooking time (h)",15,match
+EFFA1-fc-ext-02,EFFA1,foodstuff,Salmon,REF-0001,"S2 Word table 3 row 32, Foodstuff cooked",Salmon*,food label agrees
+EFFA1-fc-ext-02,EFFA1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 32, Foodstuff cooked; S2 caption (*)",Salmon*,correct to skimmed
+EFFA1-fc-ext-02,EFFA1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 32, Type of samples",Foodcrusts,match
+EFFA1-fc-ext-02,EFFA1,APAA_C18_detected,no,REF-0001,"S2 Word table 3 row 32, APAA_C18_detected",no,match
+EFFA1-fc-ext-02,EFFA1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 32, APAA_C20_detected",no,match
+EFFA1-fc-ext-02,EFFA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, A",-,unavailable
+EFFA1-fc-ext-02,EFFA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, B",-,unavailable
+EFFA1-fc-ext-02,EFFA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, C",-,unavailable
+EFFA1-fc-ext-02,EFFA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, D",-,unavailable
+EFFA1-fc-ext-02,EFFA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, E",-,unavailable
+EFFA1-fc-ext-02,EFFA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, F",-,unavailable
+EFFA1-fc-ext-02,EFFA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, G",-,unavailable
+EFFA1-fc-ext-02,EFFA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, H",-,unavailable
+EFFA1-fc-ext-02,EFFA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, I",-,unavailable
+EFFA1-fc-ext-02,EFFA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, APAA_C20_over_C18",-,unavailable
+EFFA1-fc-ext-02,EFFA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 32, E/H from displayed percentages",-,unavailable
+EFDC1-cer,EFDC1,sample_id,EFDC1-cer,REF-0001,"S2 Word table 3 row 33, Sample No",EFDC1-cer,match
+EFDC1-cer,EFDC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 33, section header",Before burial,mapped
+EFDC1-cer,EFDC1,duration_h,15,REF-0001,"S2 Word table 3 row 33, Cooking time (h)",15,match
+EFDC1-cer,EFDC1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 33, Foodstuff cooked",Red deer*,food label agrees
+EFDC1-cer,EFDC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 33, Foodstuff cooked; S2 caption (*)",Red deer*,correct to skimmed
+EFDC1-cer,EFDC1,matrix,Ceramic,REF-0001,"S2 Word table 3 row 33, Type of samples",Ceramic,match
+EFDC1-cer,EFDC1,APAA_C18_detected,yes,REF-0001,"S2 Word table 3 row 33, APAA_C18_detected",yes,match
+EFDC1-cer,EFDC1,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 3 row 33, APAA_C20_detected",?,uncertain
+EFDC1-cer,EFDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, A",-,unavailable
+EFDC1-cer,EFDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, B",-,unavailable
+EFDC1-cer,EFDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, C",-,unavailable
+EFDC1-cer,EFDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, D",-,unavailable
+EFDC1-cer,EFDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, E",-,unavailable
+EFDC1-cer,EFDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, F",-,unavailable
+EFDC1-cer,EFDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, G",-,unavailable
+EFDC1-cer,EFDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, H",-,unavailable
+EFDC1-cer,EFDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, I",-,unavailable
+EFDC1-cer,EFDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, APAA_C20_over_C18",-,unavailable
+EFDC1-cer,EFDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 33, E/H from displayed percentages",-,unavailable
+EFDC1-fc-int-01,EFDC1,sample_id,EFDC1-fc-int-01,REF-0001,"S2 Word table 3 row 34, Sample No",EFDC1-fc-int-01,match
+EFDC1-fc-int-01,EFDC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 34, section header",Before burial,mapped
+EFDC1-fc-int-01,EFDC1,duration_h,15,REF-0001,"S2 Word table 3 row 34, Cooking time (h)",15,match
+EFDC1-fc-int-01,EFDC1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 34, Foodstuff cooked",Red deer*,food label agrees
+EFDC1-fc-int-01,EFDC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 34, Foodstuff cooked; S2 caption (*)",Red deer*,correct to skimmed
+EFDC1-fc-int-01,EFDC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 34, Type of samples",Foodcrusts,match
+EFDC1-fc-int-01,EFDC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 34, APAA_C18_detected",?,uncertain
+EFDC1-fc-int-01,EFDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 34, APAA_C20_detected",no,match
+EFDC1-fc-int-01,EFDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, A",-,unavailable
+EFDC1-fc-int-01,EFDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, B",-,unavailable
+EFDC1-fc-int-01,EFDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, C",-,unavailable
+EFDC1-fc-int-01,EFDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, D",-,unavailable
+EFDC1-fc-int-01,EFDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, E",-,unavailable
+EFDC1-fc-int-01,EFDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, F",-,unavailable
+EFDC1-fc-int-01,EFDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, G",-,unavailable
+EFDC1-fc-int-01,EFDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, H",-,unavailable
+EFDC1-fc-int-01,EFDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, I",-,unavailable
+EFDC1-fc-int-01,EFDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, APAA_C20_over_C18",-,unavailable
+EFDC1-fc-int-01,EFDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 34, E/H from displayed percentages",-,unavailable
+EFDC1-fc-int-02,EFDC1,sample_id,EFDC1-fc-int-02,REF-0001,"S2 Word table 3 row 35, Sample No",EFDC1-fc-int-02,match
+EFDC1-fc-int-02,EFDC1,burial_state,before burial,REF-0001,"S2 Word table 3 row 35, section header",Before burial,mapped
+EFDC1-fc-int-02,EFDC1,duration_h,15,REF-0001,"S2 Word table 3 row 35, Cooking time (h)",15,match
+EFDC1-fc-int-02,EFDC1,foodstuff,Red deer,REF-0001,"S2 Word table 3 row 35, Foodstuff cooked",Red deer*,food label agrees
+EFDC1-fc-int-02,EFDC1,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 35, Foodstuff cooked; S2 caption (*)",Red deer*,correct to skimmed
+EFDC1-fc-int-02,EFDC1,matrix,Foodcrusts,REF-0001,"S2 Word table 3 row 35, Type of samples",Foodcrusts,match
+EFDC1-fc-int-02,EFDC1,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 35, APAA_C18_detected",?,uncertain
+EFDC1-fc-int-02,EFDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 35, APAA_C20_detected",no,match
+EFDC1-fc-int-02,EFDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, A",-,unavailable
+EFDC1-fc-int-02,EFDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, B",-,unavailable
+EFDC1-fc-int-02,EFDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, C",-,unavailable
+EFDC1-fc-int-02,EFDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, D",-,unavailable
+EFDC1-fc-int-02,EFDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, E",-,unavailable
+EFDC1-fc-int-02,EFDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, F",-,unavailable
+EFDC1-fc-int-02,EFDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, G",-,unavailable
+EFDC1-fc-int-02,EFDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, H",-,unavailable
+EFDC1-fc-int-02,EFDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, I",-,unavailable
+EFDC1-fc-int-02,EFDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, APAA_C20_over_C18",-,unavailable
+EFDC1-fc-int-02,EFDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 35, E/H from displayed percentages",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,sample_id,Exp1-Blk-cer,REF-0001,"S2 Word table 3 row 36, Sample No",Exp1-Blk-cer,match
+Exp1-Blk-cer,Exp1-Blk,burial_state,before burial,REF-0001,"S2 Word table 3 row 36, section header",Before burial,mapped
+Exp1-Blk-cer,Exp1-Blk,duration_h,15,REF-0001,"S2 Word table 3 row 36, Cooking time (h)",15,match
+Exp1-Blk-cer,Exp1-Blk,foodstuff,Blank,REF-0001,"S2 Word table 3 row 36, Foodstuff cooked",Blank,food label agrees
+Exp1-Blk-cer,Exp1-Blk,skimmed_lipid,no,REF-0001,"S2 Word table 3 row 36, Foodstuff cooked; S2 caption (*)",Blank,marker agrees
+Exp1-Blk-cer,Exp1-Blk,matrix,Ceramic,REF-0001,"S2 Word table 3 row 36, Type of samples",Ceramic,match
+Exp1-Blk-cer,Exp1-Blk,APAA_C18_detected,uncertain,REF-0001,"S2 Word table 3 row 36, APAA_C18_detected",?,uncertain
+Exp1-Blk-cer,Exp1-Blk,APAA_C20_detected,no,REF-0001,"S2 Word table 3 row 36, APAA_C20_detected",no,match
+Exp1-Blk-cer,Exp1-Blk,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, A",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, B",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, C",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, D",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, E",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, F",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, G",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, H",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, I",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, APAA_C20_over_C18",-,unavailable
+Exp1-Blk-cer,Exp1-Blk,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 3 row 36, E/H from displayed percentages",-,unavailable
+EDA1-cer-bur,EDA1,sample_id,EDA1-cer-bur,REF-0001,"S2 Word table 4 row 4, Sample No",EDA1-cer-bur,match
+EDA1-cer-bur,EDA1,burial_state,after burial,REF-0001,"S2 Word table 4 row 4, section header",After burial (6 months),mapped
+EDA1-cer-bur,EDA1,duration_h,15,REF-0001,"S2 Word table 4 row 4, Cooking time (h)",15,match
+EDA1-cer-bur,EDA1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 4, Foodstuff cooked",Red deer,food label agrees
+EDA1-cer-bur,EDA1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 4, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDA1-cer-bur,EDA1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 4, Type of samples",Ceramic,match
+EDA1-cer-bur,EDA1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 4, APAA_C18_detected",yes,match
+EDA1-cer-bur,EDA1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 4, APAA_C20_detected",no,match
+EDA1-cer-bur,EDA1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, A",-,unavailable
+EDA1-cer-bur,EDA1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, B",-,unavailable
+EDA1-cer-bur,EDA1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, C",-,unavailable
+EDA1-cer-bur,EDA1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, D",-,unavailable
+EDA1-cer-bur,EDA1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, E",-,unavailable
+EDA1-cer-bur,EDA1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, F",-,unavailable
+EDA1-cer-bur,EDA1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, G",-,unavailable
+EDA1-cer-bur,EDA1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, H",-,unavailable
+EDA1-cer-bur,EDA1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, I",-,unavailable
+EDA1-cer-bur,EDA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, APAA_C20_over_C18",-,unavailable
+EDA1-cer-bur,EDA1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 4, E/H from displayed percentages",-,unavailable
+EDB1-cer-bur,EDB1,sample_id,EDB1-cer-bur,REF-0001,"S2 Word table 4 row 5, Sample No",EDB1-cer-bur,match
+EDB1-cer-bur,EDB1,burial_state,after burial,REF-0001,"S2 Word table 4 row 5, section header",After burial (6 months),mapped
+EDB1-cer-bur,EDB1,duration_h,15,REF-0001,"S2 Word table 4 row 5, Cooking time (h)",15,match
+EDB1-cer-bur,EDB1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 5, Foodstuff cooked",Red deer,food label agrees
+EDB1-cer-bur,EDB1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 5, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDB1-cer-bur,EDB1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 5, Type of samples",Ceramic,match
+EDB1-cer-bur,EDB1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 5, APAA_C18_detected",yes,match
+EDB1-cer-bur,EDB1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 5, APAA_C20_detected",no,match
+EDB1-cer-bur,EDB1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, A",-,unavailable
+EDB1-cer-bur,EDB1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, B",-,unavailable
+EDB1-cer-bur,EDB1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, C",-,unavailable
+EDB1-cer-bur,EDB1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, D",-,unavailable
+EDB1-cer-bur,EDB1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, E",-,unavailable
+EDB1-cer-bur,EDB1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, F",-,unavailable
+EDB1-cer-bur,EDB1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, G",-,unavailable
+EDB1-cer-bur,EDB1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, H",-,unavailable
+EDB1-cer-bur,EDB1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, I",-,unavailable
+EDB1-cer-bur,EDB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, APAA_C20_over_C18",-,unavailable
+EDB1-cer-bur,EDB1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 5, E/H from displayed percentages",-,unavailable
+EDB1-fc-bur-int,EDB1,sample_id,EDB1-fc-bur-int,REF-0001,"S2 Word table 4 row 6, Sample No",EDB1-fc-bur-int,match
+EDB1-fc-bur-int,EDB1,burial_state,after burial,REF-0001,"S2 Word table 4 row 6, section header",After burial (6 months),mapped
+EDB1-fc-bur-int,EDB1,duration_h,15,REF-0001,"S2 Word table 4 row 6, Cooking time (h)",15,match
+EDB1-fc-bur-int,EDB1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 6, Foodstuff cooked",Red deer,food label agrees
+EDB1-fc-bur-int,EDB1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 6, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDB1-fc-bur-int,EDB1,matrix,Foodcrusts,REF-0001,"S2 Word table 4 row 6, Type of samples",Foodcrusts,match
+EDB1-fc-bur-int,EDB1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 6, APAA_C18_detected",yes,match
+EDB1-fc-bur-int,EDB1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 6, APAA_C20_detected",no,match
+EDB1-fc-bur-int,EDB1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, A",-,unavailable
+EDB1-fc-bur-int,EDB1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, B",-,unavailable
+EDB1-fc-bur-int,EDB1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, C",-,unavailable
+EDB1-fc-bur-int,EDB1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, D",-,unavailable
+EDB1-fc-bur-int,EDB1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, E",-,unavailable
+EDB1-fc-bur-int,EDB1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, F",-,unavailable
+EDB1-fc-bur-int,EDB1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, G",-,unavailable
+EDB1-fc-bur-int,EDB1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, H",-,unavailable
+EDB1-fc-bur-int,EDB1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, I",-,unavailable
+EDB1-fc-bur-int,EDB1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, APAA_C20_over_C18",-,unavailable
+EDB1-fc-bur-int,EDB1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 6, E/H from displayed percentages",-,unavailable
+EDC1-cer-bur,EDC1,sample_id,EDC1-cer-bur,REF-0001,"S2 Word table 4 row 7, Sample No",EDC1-cer-bur,match
+EDC1-cer-bur,EDC1,burial_state,after burial,REF-0001,"S2 Word table 4 row 7, section header",After burial (6 months),mapped
+EDC1-cer-bur,EDC1,duration_h,15,REF-0001,"S2 Word table 4 row 7, Cooking time (h)",15,match
+EDC1-cer-bur,EDC1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 7, Foodstuff cooked",Red deer,food label agrees
+EDC1-cer-bur,EDC1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 7, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDC1-cer-bur,EDC1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 7, Type of samples",Ceramic,match
+EDC1-cer-bur,EDC1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 7, APAA_C18_detected",yes,match
+EDC1-cer-bur,EDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 7, APAA_C20_detected",no,match
+EDC1-cer-bur,EDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, A",-,unavailable
+EDC1-cer-bur,EDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, B",-,unavailable
+EDC1-cer-bur,EDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, C",-,unavailable
+EDC1-cer-bur,EDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, D",-,unavailable
+EDC1-cer-bur,EDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, E",-,unavailable
+EDC1-cer-bur,EDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, F",-,unavailable
+EDC1-cer-bur,EDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, G",-,unavailable
+EDC1-cer-bur,EDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, H",-,unavailable
+EDC1-cer-bur,EDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, I",-,unavailable
+EDC1-cer-bur,EDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, APAA_C20_over_C18",-,unavailable
+EDC1-cer-bur,EDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 7, E/H from displayed percentages",-,unavailable
+EDC1-fc-bur-int,EDC1,sample_id,EDC1-fc-bur-int,REF-0001,"S2 Word table 4 row 8, Sample No",EDC1-fc-bur-int,match
+EDC1-fc-bur-int,EDC1,burial_state,after burial,REF-0001,"S2 Word table 4 row 8, section header",After burial (6 months),mapped
+EDC1-fc-bur-int,EDC1,duration_h,15,REF-0001,"S2 Word table 4 row 8, Cooking time (h)",15,match
+EDC1-fc-bur-int,EDC1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 8, Foodstuff cooked",Red deer,food label agrees
+EDC1-fc-bur-int,EDC1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 8, Foodstuff cooked; S2 caption (*)",Red deer,marker agrees
+EDC1-fc-bur-int,EDC1,matrix,Foodcrusts,REF-0001,"S2 Word table 4 row 8, Type of samples",Foodcrusts,match
+EDC1-fc-bur-int,EDC1,APAA_C18_detected,no,REF-0001,"S2 Word table 4 row 8, APAA_C18_detected",no,match
+EDC1-fc-bur-int,EDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 8, APAA_C20_detected",no,match
+EDC1-fc-bur-int,EDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, A",-,unavailable
+EDC1-fc-bur-int,EDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, B",-,unavailable
+EDC1-fc-bur-int,EDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, C",-,unavailable
+EDC1-fc-bur-int,EDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, D",-,unavailable
+EDC1-fc-bur-int,EDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, E",-,unavailable
+EDC1-fc-bur-int,EDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, F",-,unavailable
+EDC1-fc-bur-int,EDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, G",-,unavailable
+EDC1-fc-bur-int,EDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, H",-,unavailable
+EDC1-fc-bur-int,EDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, I",-,unavailable
+EDC1-fc-bur-int,EDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, APAA_C20_over_C18",-,unavailable
+EDC1-fc-bur-int,EDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 8, E/H from displayed percentages",-,unavailable
+EFA1-cer-bur,EFA1,sample_id,EFA1-cer-bur,REF-0001,"S2 Word table 4 row 9, Sample No",EFA1-cer-bur,match
+EFA1-cer-bur,EFA1,burial_state,after burial,REF-0001,"S2 Word table 4 row 9, section header",After burial (6 months),mapped
+EFA1-cer-bur,EFA1,duration_h,15,REF-0001,"S2 Word table 4 row 9, Cooking time (h)",15,match
+EFA1-cer-bur,EFA1,foodstuff,Salmon,REF-0001,"S2 Word table 4 row 9, Foodstuff cooked",Salmon,food label agrees
+EFA1-cer-bur,EFA1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 9, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFA1-cer-bur,EFA1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 9, Type of samples",Ceramic,match
+EFA1-cer-bur,EFA1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 9, APAA_C18_detected",yes,match
+EFA1-cer-bur,EFA1,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 4 row 9, APAA_C20_detected",?,uncertain
+EFA1-cer-bur,EFA1,A,0.8,REF-0001,"S2 Word table 4 row 9, A",0.8,match
+EFA1-cer-bur,EFA1,B,1.3,REF-0001,"S2 Word table 4 row 9, B",1.3,match
+EFA1-cer-bur,EFA1,C,3.8,REF-0001,"S2 Word table 4 row 9, C",3.8,match
+EFA1-cer-bur,EFA1,D,4.4,REF-0001,"S2 Word table 4 row 9, D",4.4,match
+EFA1-cer-bur,EFA1,E,21.3,REF-0001,"S2 Word table 4 row 9, E",21.3,match
+EFA1-cer-bur,EFA1,F,25.4,REF-0001,"S2 Word table 4 row 9, F",25.4,match
+EFA1-cer-bur,EFA1,G,12.4,REF-0001,"S2 Word table 4 row 9, G",12.4,match
+EFA1-cer-bur,EFA1,H,25.6,REF-0001,"S2 Word table 4 row 9, H",25.6,match
+EFA1-cer-bur,EFA1,I,5.1,REF-0001,"S2 Word table 4 row 9, I",5.1,match
+EFA1-cer-bur,EFA1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 9, APAA_C20_over_C18",-,unavailable
+EFA1-cer-bur,EFA1,E_over_H,0.832,REF-0001,"S2 Word table 4 row 9, E/H from displayed percentages",21.3/25.6,derived within 0.0005
+EFB1-cer-bur,EFB1,sample_id,EFB1-cer-bur,REF-0001,"S2 Word table 4 row 10, Sample No",EFB1-cer-bur,match
+EFB1-cer-bur,EFB1,burial_state,after burial,REF-0001,"S2 Word table 4 row 10, section header",After burial (6 months),mapped
+EFB1-cer-bur,EFB1,duration_h,15,REF-0001,"S2 Word table 4 row 10, Cooking time (h)",15,match
+EFB1-cer-bur,EFB1,foodstuff,Salmon,REF-0001,"S2 Word table 4 row 10, Foodstuff cooked",Salmon,food label agrees
+EFB1-cer-bur,EFB1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 10, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFB1-cer-bur,EFB1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 10, Type of samples",Ceramic,match
+EFB1-cer-bur,EFB1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 10, APAA_C18_detected",yes,match
+EFB1-cer-bur,EFB1,APAA_C20_detected,yes,REF-0001,"S2 Word table 4 row 10, APAA_C20_detected",yes,match
+EFB1-cer-bur,EFB1,A,0.3,REF-0001,"S2 Word table 4 row 10, A",0.3,match
+EFB1-cer-bur,EFB1,B,1.3,REF-0001,"S2 Word table 4 row 10, B",1.3,match
+EFB1-cer-bur,EFB1,C,3.1,REF-0001,"S2 Word table 4 row 10, C",3.1,match
+EFB1-cer-bur,EFB1,D,5.7,REF-0001,"S2 Word table 4 row 10, D",5.7,match
+EFB1-cer-bur,EFB1,E,20.8,REF-0001,"S2 Word table 4 row 10, E",20.8,match
+EFB1-cer-bur,EFB1,F,24.6,REF-0001,"S2 Word table 4 row 10, F",24.6,match
+EFB1-cer-bur,EFB1,G,15.5,REF-0001,"S2 Word table 4 row 10, G",15.5,match
+EFB1-cer-bur,EFB1,H,22.6,REF-0001,"S2 Word table 4 row 10, H",22.6,match
+EFB1-cer-bur,EFB1,I,6.1,REF-0001,"S2 Word table 4 row 10, I",6.1,match
+EFB1-cer-bur,EFB1,APAA_C20_over_C18,0.11,REF-0001,"S2 Word table 4 row 10, APAA_C20_over_C18",0.11,match
+EFB1-cer-bur,EFB1,E_over_H,0.92,REF-0001,"S2 Word table 4 row 10, E/H from displayed percentages",20.8/22.6,derived within 0.0005
+EFC1-cer-bur,EFC1,sample_id,EFC1-cer-bur,REF-0001,"S2 Word table 4 row 11, Sample No",EFC1-cer-bur,match
+EFC1-cer-bur,EFC1,burial_state,after burial,REF-0001,"S2 Word table 4 row 11, section header",After burial (6 months),mapped
+EFC1-cer-bur,EFC1,duration_h,15,REF-0001,"S2 Word table 4 row 11, Cooking time (h)",15,match
+EFC1-cer-bur,EFC1,foodstuff,Salmon,REF-0001,"S2 Word table 4 row 11, Foodstuff cooked",Salmon,food label agrees
+EFC1-cer-bur,EFC1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 11, Foodstuff cooked; S2 caption (*)",Salmon,marker agrees
+EFC1-cer-bur,EFC1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 11, Type of samples",Ceramic,match
+EFC1-cer-bur,EFC1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 11, APAA_C18_detected",yes,match
+EFC1-cer-bur,EFC1,APAA_C20_detected,yes,REF-0001,"S2 Word table 4 row 11, APAA_C20_detected",yes,match
+EFC1-cer-bur,EFC1,A,1.1,REF-0001,"S2 Word table 4 row 11, A",1.1,match
+EFC1-cer-bur,EFC1,B,2.8,REF-0001,"S2 Word table 4 row 11, B",2.8,match
+EFC1-cer-bur,EFC1,C,4.6,REF-0001,"S2 Word table 4 row 11, C",4.6,match
+EFC1-cer-bur,EFC1,D,8.0,REF-0001,"S2 Word table 4 row 11, D",8.0,match
+EFC1-cer-bur,EFC1,E,26.8,REF-0001,"S2 Word table 4 row 11, E",26.8,match
+EFC1-cer-bur,EFC1,F,29.1,REF-0001,"S2 Word table 4 row 11, F",29.1,match
+EFC1-cer-bur,EFC1,G,11.2,REF-0001,"S2 Word table 4 row 11, G",11.2,match
+EFC1-cer-bur,EFC1,H,11.0,REF-0001,"S2 Word table 4 row 11, H",11.0,match
+EFC1-cer-bur,EFC1,I,5.4,REF-0001,"S2 Word table 4 row 11, I",5.4,match
+EFC1-cer-bur,EFC1,APAA_C20_over_C18,0.09,REF-0001,"S2 Word table 4 row 11, APAA_C20_over_C18",0.09,match
+EFC1-cer-bur,EFC1,E_over_H,2.436,REF-0001,"S2 Word table 4 row 11, E/H from displayed percentages",26.8/11.0,derived within 0.0005
+ECA2-cer-bur,ECA2,sample_id,ECA2-cer-bur,REF-0001,"S2 Word table 4 row 12, Sample No",ECA2-cer-bur,match
+ECA2-cer-bur,ECA2,burial_state,after burial,REF-0001,"S2 Word table 4 row 12, section header",After burial (6 months),mapped
+ECA2-cer-bur,ECA2,duration_h,5,REF-0001,"S2 Word table 4 row 12, Cooking time (h)",5,match
+ECA2-cer-bur,ECA2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 12, Foodstuff cooked",Chestnut flour,food label agrees
+ECA2-cer-bur,ECA2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 12, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECA2-cer-bur,ECA2,matrix,Ceramic,REF-0001,"S2 Word table 4 row 12, Type of samples",Ceramic,match
+ECA2-cer-bur,ECA2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 12, APAA_C18_detected",yes,match
+ECA2-cer-bur,ECA2,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 12, APAA_C20_detected",no,match
+ECA2-cer-bur,ECA2,A,1.1,REF-0001,"S2 Word table 4 row 12, A",1.1,match
+ECA2-cer-bur,ECA2,B,0.0,REF-0001,"S2 Word table 4 row 12, B",0.0,match
+ECA2-cer-bur,ECA2,C,3.6,REF-0001,"S2 Word table 4 row 12, C",3.6,match
+ECA2-cer-bur,ECA2,D,8.8,REF-0001,"S2 Word table 4 row 12, D",8.8,match
+ECA2-cer-bur,ECA2,E,25.6,REF-0001,"S2 Word table 4 row 12, E",25.6,match
+ECA2-cer-bur,ECA2,F,29.7,REF-0001,"S2 Word table 4 row 12, F",29.7,match
+ECA2-cer-bur,ECA2,G,17.7,REF-0001,"S2 Word table 4 row 12, G",17.7,match
+ECA2-cer-bur,ECA2,H,6.7,REF-0001,"S2 Word table 4 row 12, H",6.7,match
+ECA2-cer-bur,ECA2,I,6.8,REF-0001,"S2 Word table 4 row 12, I",6.8,match
+ECA2-cer-bur,ECA2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 12, APAA_C20_over_C18",-,unavailable
+ECA2-cer-bur,ECA2,E_over_H,3.821,REF-0001,"S2 Word table 4 row 12, E/H from displayed percentages",25.6/6.7,derived within 0.0005
+ECA2-fc-bur-int,ECA2,sample_id,ECA2-fc-bur-int,REF-0001,"S2 Word table 4 row 13, Sample No",ECA2-fc-bur-int,match
+ECA2-fc-bur-int,ECA2,burial_state,after burial,REF-0001,"S2 Word table 4 row 13, section header",After burial (6 months),mapped
+ECA2-fc-bur-int,ECA2,duration_h,5,REF-0001,"S2 Word table 4 row 13, Cooking time (h)",5,match
+ECA2-fc-bur-int,ECA2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 13, Foodstuff cooked",Chestnut flour,food label agrees
+ECA2-fc-bur-int,ECA2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 13, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECA2-fc-bur-int,ECA2,matrix,Foodcrusts,REF-0001,"S2 Word table 4 row 13, Type of samples",Foodcrusts,match
+ECA2-fc-bur-int,ECA2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 13, APAA_C18_detected",yes,match
+ECA2-fc-bur-int,ECA2,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 13, APAA_C20_detected",no,match
+ECA2-fc-bur-int,ECA2,A,0.7,REF-0001,"S2 Word table 4 row 13, A",0.7,match
+ECA2-fc-bur-int,ECA2,B,2.0,REF-0001,"S2 Word table 4 row 13, B",2.0,match
+ECA2-fc-bur-int,ECA2,C,2.4,REF-0001,"S2 Word table 4 row 13, C",2.4,match
+ECA2-fc-bur-int,ECA2,D,5.8,REF-0001,"S2 Word table 4 row 13, D",5.8,match
+ECA2-fc-bur-int,ECA2,E,31.3,REF-0001,"S2 Word table 4 row 13, E",31.3,match
+ECA2-fc-bur-int,ECA2,F,35.5,REF-0001,"S2 Word table 4 row 13, F",35.5,match
+ECA2-fc-bur-int,ECA2,G,10.1,REF-0001,"S2 Word table 4 row 13, G",10.1,match
+ECA2-fc-bur-int,ECA2,H,6.6,REF-0001,"S2 Word table 4 row 13, H",6.6,match
+ECA2-fc-bur-int,ECA2,I,5.7,REF-0001,"S2 Word table 4 row 13, I",5.7,match
+ECA2-fc-bur-int,ECA2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 13, APAA_C20_over_C18",-,unavailable
+ECA2-fc-bur-int,ECA2,E_over_H,4.742,REF-0001,"S2 Word table 4 row 13, E/H from displayed percentages",31.3/6.6,derived within 0.0005
+ECB2-cer-bur,ECB2,sample_id,ECB2-cer-bur,REF-0001,"S2 Word table 4 row 14, Sample No",ECB2-cer-bur,match
+ECB2-cer-bur,ECB2,burial_state,after burial,REF-0001,"S2 Word table 4 row 14, section header",After burial (6 months),mapped
+ECB2-cer-bur,ECB2,duration_h,5,REF-0001,"S2 Word table 4 row 14, Cooking time (h)",5,match
+ECB2-cer-bur,ECB2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 14, Foodstuff cooked",Chestnut flour,food label agrees
+ECB2-cer-bur,ECB2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 14, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECB2-cer-bur,ECB2,matrix,Ceramic,REF-0001,"S2 Word table 4 row 14, Type of samples",Ceramic,match
+ECB2-cer-bur,ECB2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 14, APAA_C18_detected",yes,match
+ECB2-cer-bur,ECB2,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 14, APAA_C20_detected",no,match
+ECB2-cer-bur,ECB2,A,0.0,REF-0001,"S2 Word table 4 row 14, A",0.0,match
+ECB2-cer-bur,ECB2,B,0.0,REF-0001,"S2 Word table 4 row 14, B",0.0,match
+ECB2-cer-bur,ECB2,C,2.5,REF-0001,"S2 Word table 4 row 14, C",2.5,match
+ECB2-cer-bur,ECB2,D,6.6,REF-0001,"S2 Word table 4 row 14, D",6.6,match
+ECB2-cer-bur,ECB2,E,30.0,REF-0001,"S2 Word table 4 row 14, E",30.0,match
+ECB2-cer-bur,ECB2,F,30.1,REF-0001,"S2 Word table 4 row 14, F",30.1,match
+ECB2-cer-bur,ECB2,G,12.0,REF-0001,"S2 Word table 4 row 14, G",12.0,match
+ECB2-cer-bur,ECB2,H,12.5,REF-0001,"S2 Word table 4 row 14, H",12.5,match
+ECB2-cer-bur,ECB2,I,6.3,REF-0001,"S2 Word table 4 row 14, I",6.3,match
+ECB2-cer-bur,ECB2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 14, APAA_C20_over_C18",-,unavailable
+ECB2-cer-bur,ECB2,E_over_H,2.4,REF-0001,"S2 Word table 4 row 14, E/H from displayed percentages",30.0/12.5,derived within 0.0005
+ECB2-fc-bur-int,ECB2,sample_id,ECB2-fc-bur-int,REF-0001,"S2 Word table 4 row 15, Sample No",ECB2-fc-bur-int,match
+ECB2-fc-bur-int,ECB2,burial_state,after burial,REF-0001,"S2 Word table 4 row 15, section header",After burial (6 months),mapped
+ECB2-fc-bur-int,ECB2,duration_h,5,REF-0001,"S2 Word table 4 row 15, Cooking time (h)",5,match
+ECB2-fc-bur-int,ECB2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 15, Foodstuff cooked",Chestnut flour,food label agrees
+ECB2-fc-bur-int,ECB2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 15, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECB2-fc-bur-int,ECB2,matrix,Foodcrusts,REF-0001,"S2 Word table 4 row 15, Type of samples",Foodcrusts,match
+ECB2-fc-bur-int,ECB2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 15, APAA_C18_detected",yes,match
+ECB2-fc-bur-int,ECB2,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 15, APAA_C20_detected",no,match
+ECB2-fc-bur-int,ECB2,A,1.2,REF-0001,"S2 Word table 4 row 15, A",1.2,match
+ECB2-fc-bur-int,ECB2,B,2.7,REF-0001,"S2 Word table 4 row 15, B",2.7,match
+ECB2-fc-bur-int,ECB2,C,3.8,REF-0001,"S2 Word table 4 row 15, C",3.8,match
+ECB2-fc-bur-int,ECB2,D,7.3,REF-0001,"S2 Word table 4 row 15, D",7.3,match
+ECB2-fc-bur-int,ECB2,E,27.7,REF-0001,"S2 Word table 4 row 15, E",27.7,match
+ECB2-fc-bur-int,ECB2,F,31.3,REF-0001,"S2 Word table 4 row 15, F",31.3,match
+ECB2-fc-bur-int,ECB2,G,11.7,REF-0001,"S2 Word table 4 row 15, G",11.7,match
+ECB2-fc-bur-int,ECB2,H,7.5,REF-0001,"S2 Word table 4 row 15, H",7.5,match
+ECB2-fc-bur-int,ECB2,I,6.9,REF-0001,"S2 Word table 4 row 15, I",6.9,match
+ECB2-fc-bur-int,ECB2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 15, APAA_C20_over_C18",-,unavailable
+ECB2-fc-bur-int,ECB2,E_over_H,3.693,REF-0001,"S2 Word table 4 row 15, E/H from displayed percentages",27.7/7.5,derived within 0.0005
+ECC2-cer-bur,ECC2,sample_id,ECC2-cer-bur,REF-0001,"S2 Word table 4 row 16, Sample No",ECC2-cer-bur,match
+ECC2-cer-bur,ECC2,burial_state,after burial,REF-0001,"S2 Word table 4 row 16, section header",After burial (6 months),mapped
+ECC2-cer-bur,ECC2,duration_h,5,REF-0001,"S2 Word table 4 row 16, Cooking time (h)",5,match
+ECC2-cer-bur,ECC2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 16, Foodstuff cooked",Chestnut flour,food label agrees
+ECC2-cer-bur,ECC2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 16, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECC2-cer-bur,ECC2,matrix,Ceramic,REF-0001,"S2 Word table 4 row 16, Type of samples",Ceramic,match
+ECC2-cer-bur,ECC2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 16, APAA_C18_detected",yes,match
+ECC2-cer-bur,ECC2,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 16, APAA_C20_detected",no,match
+ECC2-cer-bur,ECC2,A,1.2,REF-0001,"S2 Word table 4 row 16, A",1.2,match
+ECC2-cer-bur,ECC2,B,2.6,REF-0001,"S2 Word table 4 row 16, B",2.6,match
+ECC2-cer-bur,ECC2,C,4.2,REF-0001,"S2 Word table 4 row 16, C",4.2,match
+ECC2-cer-bur,ECC2,D,8.7,REF-0001,"S2 Word table 4 row 16, D",8.7,match
+ECC2-cer-bur,ECC2,E,27.0,REF-0001,"S2 Word table 4 row 16, E",27.0,match
+ECC2-cer-bur,ECC2,F,28.2,REF-0001,"S2 Word table 4 row 16, F",28.2,match
+ECC2-cer-bur,ECC2,G,13.5,REF-0001,"S2 Word table 4 row 16, G",13.5,match
+ECC2-cer-bur,ECC2,H,6.5,REF-0001,"S2 Word table 4 row 16, H",6.5,match
+ECC2-cer-bur,ECC2,I,8.0,REF-0001,"S2 Word table 4 row 16, I",8.0,match
+ECC2-cer-bur,ECC2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 16, APAA_C20_over_C18",-,unavailable
+ECC2-cer-bur,ECC2,E_over_H,4.154,REF-0001,"S2 Word table 4 row 16, E/H from displayed percentages",27.0/6.5,derived within 0.0005
+ECC2-fc-bur-int,ECC2,sample_id,ECC2-fc-bur-int,REF-0001,"S2 Word table 4 row 17, Sample No",ECC2-fc-bur-int,match
+ECC2-fc-bur-int,ECC2,burial_state,after burial,REF-0001,"S2 Word table 4 row 17, section header",After burial (6 months),mapped
+ECC2-fc-bur-int,ECC2,duration_h,5,REF-0001,"S2 Word table 4 row 17, Cooking time (h)",5,match
+ECC2-fc-bur-int,ECC2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 17, Foodstuff cooked",Chestnut flour,food label agrees
+ECC2-fc-bur-int,ECC2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 17, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECC2-fc-bur-int,ECC2,matrix,Foodcrusts,REF-0001,"S2 Word table 4 row 17, Type of samples",Foodcrusts,match
+ECC2-fc-bur-int,ECC2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 17, APAA_C18_detected",yes,match
+ECC2-fc-bur-int,ECC2,APAA_C20_detected,uncertain,REF-0001,"S2 Word table 4 row 17, APAA_C20_detected",?,uncertain
+ECC2-fc-bur-int,ECC2,A,1.0,REF-0001,"S2 Word table 4 row 17, A",1.0,match
+ECC2-fc-bur-int,ECC2,B,2.6,REF-0001,"S2 Word table 4 row 17, B",2.6,match
+ECC2-fc-bur-int,ECC2,C,3.5,REF-0001,"S2 Word table 4 row 17, C",3.5,match
+ECC2-fc-bur-int,ECC2,D,7.6,REF-0001,"S2 Word table 4 row 17, D",7.6,match
+ECC2-fc-bur-int,ECC2,E,29.0,REF-0001,"S2 Word table 4 row 17, E",29.0,match
+ECC2-fc-bur-int,ECC2,F,32.0,REF-0001,"S2 Word table 4 row 17, F",32.0,match
+ECC2-fc-bur-int,ECC2,G,11.0,REF-0001,"S2 Word table 4 row 17, G",11.0,match
+ECC2-fc-bur-int,ECC2,H,6.8,REF-0001,"S2 Word table 4 row 17, H",6.8,match
+ECC2-fc-bur-int,ECC2,I,6.4,REF-0001,"S2 Word table 4 row 17, I",6.4,match
+ECC2-fc-bur-int,ECC2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 17, APAA_C20_over_C18",-,unavailable
+ECC2-fc-bur-int,ECC2,E_over_H,4.265,REF-0001,"S2 Word table 4 row 17, E/H from displayed percentages",29.0/6.8,derived within 0.0005
+ECC2-fc-bur-ext,ECC2,sample_id,ECC2-fc-bur-ext,REF-0001,"S2 Word table 4 row 18, Sample No",ECC2-fc-bur-ext,match
+ECC2-fc-bur-ext,ECC2,burial_state,after burial,REF-0001,"S2 Word table 4 row 18, section header",After burial (6 months),mapped
+ECC2-fc-bur-ext,ECC2,duration_h,5,REF-0001,"S2 Word table 4 row 18, Cooking time (h)",5,match
+ECC2-fc-bur-ext,ECC2,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 18, Foodstuff cooked",Chestnut flour,food label agrees
+ECC2-fc-bur-ext,ECC2,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 18, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+ECC2-fc-bur-ext,ECC2,matrix,Foodcrusts,REF-0001,"S2 Word table 4 row 18, Type of samples",Foodcrusts,match
+ECC2-fc-bur-ext,ECC2,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 18, APAA_C18_detected",yes,match
+ECC2-fc-bur-ext,ECC2,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 18, APAA_C20_detected",no,match
+ECC2-fc-bur-ext,ECC2,A,0.9,REF-0001,"S2 Word table 4 row 18, A",0.9,match
+ECC2-fc-bur-ext,ECC2,B,2.3,REF-0001,"S2 Word table 4 row 18, B",2.3,match
+ECC2-fc-bur-ext,ECC2,C,3.0,REF-0001,"S2 Word table 4 row 18, C",3.0,match
+ECC2-fc-bur-ext,ECC2,D,7.1,REF-0001,"S2 Word table 4 row 18, D",7.1,match
+ECC2-fc-bur-ext,ECC2,E,33.5,REF-0001,"S2 Word table 4 row 18, E",33.5,match
+ECC2-fc-bur-ext,ECC2,F,35.8,REF-0001,"S2 Word table 4 row 18, F",35.8,match
+ECC2-fc-bur-ext,ECC2,G,8.2,REF-0001,"S2 Word table 4 row 18, G",8.2,match
+ECC2-fc-bur-ext,ECC2,H,4.1,REF-0001,"S2 Word table 4 row 18, H",4.1,match
+ECC2-fc-bur-ext,ECC2,I,4.9,REF-0001,"S2 Word table 4 row 18, I",4.9,match
+ECC2-fc-bur-ext,ECC2,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 18, APAA_C20_over_C18",-,unavailable
+ECC2-fc-bur-ext,ECC2,E_over_H,8.171,REF-0001,"S2 Word table 4 row 18, E/H from displayed percentages",33.5/4.1,derived within 0.0005
+Exp1-Blk-cer-bur,Exp1-Blk,sample_id,Exp1-Blk-cer-bur,REF-0001,"S2 Word table 4 row 19, Sample No",Exp1-Blk-cer-bur,match
+Exp1-Blk-cer-bur,Exp1-Blk,burial_state,after burial,REF-0001,"S2 Word table 4 row 19, section header",After burial (6 months),mapped
+Exp1-Blk-cer-bur,Exp1-Blk,duration_h,15,REF-0001,"S2 Word table 4 row 19, Cooking time (h)",15,match
+Exp1-Blk-cer-bur,Exp1-Blk,foodstuff,Chestnut flour,REF-0001,"S2 Word table 4 row 19, Foodstuff cooked",Chestnut flour,source context conflict
+Exp1-Blk-cer-bur,Exp1-Blk,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 19, Foodstuff cooked; S2 caption (*)",Chestnut flour,marker agrees
+Exp1-Blk-cer-bur,Exp1-Blk,matrix,Ceramic,REF-0001,"S2 Word table 4 row 19, Type of samples",Ceramic,match
+Exp1-Blk-cer-bur,Exp1-Blk,APAA_C18_detected,no,REF-0001,"S2 Word table 4 row 19, APAA_C18_detected",no,match
+Exp1-Blk-cer-bur,Exp1-Blk,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 19, APAA_C20_detected",no,match
+Exp1-Blk-cer-bur,Exp1-Blk,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, A",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, B",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, C",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, D",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, E",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, F",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, G",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, H",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, I",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, APAA_C20_over_C18",-,unavailable
+Exp1-Blk-cer-bur,Exp1-Blk,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 19, E/H from displayed percentages",-,unavailable
+EFFA1-cer-bur,EFFA1,sample_id,EFFA1-cer-bur,REF-0001,"S2 Word table 4 row 20, Sample No",EFFA1-cer-bur,match
+EFFA1-cer-bur,EFFA1,burial_state,after burial,REF-0001,"S2 Word table 4 row 20, section header",After burial (6 months),mapped
+EFFA1-cer-bur,EFFA1,duration_h,15,REF-0001,"S2 Word table 4 row 20, Cooking time (h)",15,match
+EFFA1-cer-bur,EFFA1,foodstuff,Salmon,REF-0001,"S2 Word table 4 row 20, Foodstuff cooked",Salmon*,food label agrees
+EFFA1-cer-bur,EFFA1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 20, Foodstuff cooked; S2 caption (*)",Salmon*,correct to skimmed
+EFFA1-cer-bur,EFFA1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 20, Type of samples",Ceramic,match
+EFFA1-cer-bur,EFFA1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 20, APAA_C18_detected",yes,match
+EFFA1-cer-bur,EFFA1,APAA_C20_detected,yes,REF-0001,"S2 Word table 4 row 20, APAA_C20_detected",yes,match
+EFFA1-cer-bur,EFFA1,A,0.0,REF-0001,"S2 Word table 4 row 20, A",0.0,match
+EFFA1-cer-bur,EFFA1,B,1.4,REF-0001,"S2 Word table 4 row 20, B",1.4,match
+EFFA1-cer-bur,EFFA1,C,3.5,REF-0001,"S2 Word table 4 row 20, C",3.5,match
+EFFA1-cer-bur,EFFA1,D,7.3,REF-0001,"S2 Word table 4 row 20, D",7.3,match
+EFFA1-cer-bur,EFFA1,E,29.5,REF-0001,"S2 Word table 4 row 20, E",29.5,match
+EFFA1-cer-bur,EFFA1,F,34.9,REF-0001,"S2 Word table 4 row 20, F",34.9,match
+EFFA1-cer-bur,EFFA1,G,9.8,REF-0001,"S2 Word table 4 row 20, G",9.8,match
+EFFA1-cer-bur,EFFA1,H,9.8,REF-0001,"S2 Word table 4 row 20, H",9.8,match
+EFFA1-cer-bur,EFFA1,I,3.8,REF-0001,"S2 Word table 4 row 20, I",3.8,match
+EFFA1-cer-bur,EFFA1,APAA_C20_over_C18,0.1,REF-0001,"S2 Word table 4 row 20, APAA_C20_over_C18",0.10,match
+EFFA1-cer-bur,EFFA1,E_over_H,3.01,REF-0001,"S2 Word table 4 row 20, E/H from displayed percentages",29.5/9.8,derived within 0.0005
+EFDC1-cer-bur,EFDC1,sample_id,EFDC1-cer-bur,REF-0001,"S2 Word table 4 row 21, Sample No",EFDC1-cer-bur,match
+EFDC1-cer-bur,EFDC1,burial_state,after burial,REF-0001,"S2 Word table 4 row 21, section header",After burial (6 months),mapped
+EFDC1-cer-bur,EFDC1,duration_h,15,REF-0001,"S2 Word table 4 row 21, Cooking time (h)",15,match
+EFDC1-cer-bur,EFDC1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 21, Foodstuff cooked",Red deer*,food label agrees
+EFDC1-cer-bur,EFDC1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 21, Foodstuff cooked; S2 caption (*)",Red deer*,correct to skimmed
+EFDC1-cer-bur,EFDC1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 21, Type of samples",Ceramic,match
+EFDC1-cer-bur,EFDC1,APAA_C18_detected,yes,REF-0001,"S2 Word table 4 row 21, APAA_C18_detected",yes,match
+EFDC1-cer-bur,EFDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 21, APAA_C20_detected",no,match
+EFDC1-cer-bur,EFDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, A",-,unavailable
+EFDC1-cer-bur,EFDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, B",-,unavailable
+EFDC1-cer-bur,EFDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, C",-,unavailable
+EFDC1-cer-bur,EFDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, D",-,unavailable
+EFDC1-cer-bur,EFDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, E",-,unavailable
+EFDC1-cer-bur,EFDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, F",-,unavailable
+EFDC1-cer-bur,EFDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, G",-,unavailable
+EFDC1-cer-bur,EFDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, H",-,unavailable
+EFDC1-cer-bur,EFDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, I",-,unavailable
+EFDC1-cer-bur,EFDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, APAA_C20_over_C18",-,unavailable
+EFDC1-cer-bur,EFDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 21, E/H from displayed percentages",-,unavailable
+EFDC1-fc-int-bur,EFDC1,sample_id,EFDC1-fc-int-bur,REF-0001,"S2 Word table 4 row 22, Sample No",EFDC1-fc-int-bur,match
+EFDC1-fc-int-bur,EFDC1,burial_state,after burial,REF-0001,"S2 Word table 4 row 22, section header",After burial (6 months),mapped
+EFDC1-fc-int-bur,EFDC1,duration_h,15,REF-0001,"S2 Word table 4 row 22, Cooking time (h)",15,match
+EFDC1-fc-int-bur,EFDC1,foodstuff,Red deer,REF-0001,"S2 Word table 4 row 22, Foodstuff cooked",Red deer*,food label agrees
+EFDC1-fc-int-bur,EFDC1,skimmed_lipid,no,REF-0001,"S2 Word table 4 row 22, Foodstuff cooked; S2 caption (*)",Red deer*,correct to skimmed
+EFDC1-fc-int-bur,EFDC1,matrix,Ceramic,REF-0001,"S2 Word table 4 row 22, Type of samples",Ceramic,match
+EFDC1-fc-int-bur,EFDC1,APAA_C18_detected,no,REF-0001,"S2 Word table 4 row 22, APAA_C18_detected",no,match
+EFDC1-fc-int-bur,EFDC1,APAA_C20_detected,no,REF-0001,"S2 Word table 4 row 22, APAA_C20_detected",no,match
+EFDC1-fc-int-bur,EFDC1,A,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, A",-,unavailable
+EFDC1-fc-int-bur,EFDC1,B,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, B",-,unavailable
+EFDC1-fc-int-bur,EFDC1,C,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, C",-,unavailable
+EFDC1-fc-int-bur,EFDC1,D,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, D",-,unavailable
+EFDC1-fc-int-bur,EFDC1,E,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, E",-,unavailable
+EFDC1-fc-int-bur,EFDC1,F,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, F",-,unavailable
+EFDC1-fc-int-bur,EFDC1,G,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, G",-,unavailable
+EFDC1-fc-int-bur,EFDC1,H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, H",-,unavailable
+EFDC1-fc-int-bur,EFDC1,I,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, I",-,unavailable
+EFDC1-fc-int-bur,EFDC1,APAA_C20_over_C18,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, APAA_C20_over_C18",-,unavailable
+EFDC1-fc-int-bur,EFDC1,E_over_H,NOT_OBTAINABLE,REF-0001,"S2 Word table 4 row 22, E/H from displayed percentages",-,unavailable
