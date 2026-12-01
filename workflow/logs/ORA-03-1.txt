@@ -1,0 +1,8 @@
+$ python analysis/audits/precursor_cells.py
+Cod Liver Oil 91.7
+Salmon Fat 98.8
+Salmon Oil 97.9
+Hazelnut Oil 98.4
+39 products; 117 cells compared
+
+exit_code=0

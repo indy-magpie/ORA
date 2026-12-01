@@ -1,0 +1,118 @@
+legacy_row,product,commodity_group,field,legacy_value,reference_id,source_locator,reported_value,unit,assessment,three_column_sum_pct
+1,Red Deer1,Terrestrial animal,pct_C18_1,92.3,REF-0001,"S3 row 3, Yielding C18:1 (%)","92,3",%,match,100.0
+1,Red Deer1,Terrestrial animal,pct_C18_2,6.5,REF-0001,"S3 row 3, Yielding C18:2 (%)","6,5",%,match,100.0
+1,Red Deer1,Terrestrial animal,pct_C18_3,1.2,REF-0001,"S3 row 3, Yielding C18:3 (%)","1,2",%,match,100.0
+2,Organic Butter,Terrestrial animal,pct_C18_1,87.0,REF-0001,"S3 row 4, Yielding C18:1 (%)","87,0",%,match,100.0
+2,Organic Butter,Terrestrial animal,pct_C18_2,10.3,REF-0001,"S3 row 4, Yielding C18:2 (%)","10,3",%,match,100.0
+2,Organic Butter,Terrestrial animal,pct_C18_3,2.7,REF-0001,"S3 row 4, Yielding C18:3 (%)","2,7",%,match,100.0
+3,Elk,Terrestrial animal,pct_C18_1,41.6,REF-0001,"S3 row 5, Yielding C18:1 (%)","41,6",%,match,100.0
+3,Elk,Terrestrial animal,pct_C18_2,49.9,REF-0001,"S3 row 5, Yielding C18:2 (%)","49,9",%,match,100.0
+3,Elk,Terrestrial animal,pct_C18_3,8.5,REF-0001,"S3 row 5, Yielding C18:3 (%)","8,5",%,match,100.0
+4,Red Deer2,Terrestrial animal,pct_C18_1,43.5,REF-0001,"S3 row 6, Yielding C18:1 (%)","43,5",%,match,100.0
+4,Red Deer2,Terrestrial animal,pct_C18_2,43.4,REF-0001,"S3 row 6, Yielding C18:2 (%)","43,4",%,match,100.0
+4,Red Deer2,Terrestrial animal,pct_C18_3,13.1,REF-0001,"S3 row 6, Yielding C18:3 (%)","13,1",%,match,100.0
+5,Beaver-6,Terrestrial animal,pct_C18_1,43.9,REF-0001,"S3 row 7, Yielding C18:1 (%)","43,9",%,match,100.0
+5,Beaver-6,Terrestrial animal,pct_C18_2,43.6,REF-0001,"S3 row 7, Yielding C18:2 (%)","43,6",%,match,100.0
+5,Beaver-6,Terrestrial animal,pct_C18_3,12.5,REF-0001,"S3 row 7, Yielding C18:3 (%)","12,5",%,match,100.0
+6,Pork,Terrestrial animal,pct_C18_1,43.3,REF-0001,"S3 row 8, Yielding C18:1 (%)","43,3",%,match,100.0
+6,Pork,Terrestrial animal,pct_C18_2,54.9,REF-0001,"S3 row 8, Yielding C18:2 (%)","54,9",%,match,100.0
+6,Pork,Terrestrial animal,pct_C18_3,1.8,REF-0001,"S3 row 8, Yielding C18:3 (%)","1,8",%,match,100.0
+7,Cod Liver Oil,Aquatic animal,pct_C18_1,80.5,REF-0001,"S3 row 10, Yielding C18:1 (%)","80,5",%,match,91.7
+7,Cod Liver Oil,Aquatic animal,pct_C18_2,7.5,REF-0001,"S3 row 10, Yielding C18:2 (%)","7,5",%,match,91.7
+7,Cod Liver Oil,Aquatic animal,pct_C18_3,3.7,REF-0001,"S3 row 10, Yielding C18:3 (%)","3,7",%,match,91.7
+8,Salmon Fat,Aquatic animal,pct_C18_1,66.7,REF-0001,"S3 row 11, Yielding C18:1 (%)","66,7",%,match,98.8
+8,Salmon Fat,Aquatic animal,pct_C18_2,22.1,REF-0001,"S3 row 11, Yielding C18:2 (%)","22,1",%,match,98.8
+8,Salmon Fat,Aquatic animal,pct_C18_3,10.0,REF-0001,"S3 row 11, Yielding C18:3 (%)","10,0",%,match,98.8
+9,Salmon Oil,Aquatic animal,pct_C18_1,63.0,REF-0001,"S3 row 12, Yielding C18:1 (%)","63,0",%,match,97.9
+9,Salmon Oil,Aquatic animal,pct_C18_2,26.8,REF-0001,"S3 row 12, Yielding C18:2 (%)","26,8",%,match,97.9
+9,Salmon Oil,Aquatic animal,pct_C18_3,8.1,REF-0001,"S3 row 12, Yielding C18:3 (%)","8,1",%,match,97.9
+10,Duck,Aquatic animal,pct_C18_1,50.2,REF-0001,"S3 row 13, Yielding C18:1 (%)","50,2",%,match,100.0
+10,Duck,Aquatic animal,pct_C18_2,35.3,REF-0001,"S3 row 13, Yielding C18:2 (%)","35,3",%,match,100.0
+10,Duck,Aquatic animal,pct_C18_3,14.5,REF-0001,"S3 row 13, Yielding C18:3 (%)","14,5",%,match,100.0
+11,Catfish,Aquatic animal,pct_C18_1,78.6,REF-0001,"S3 row 14, Yielding C18:1 (%)","78,6",%,match,99.1
+11,Catfish,Aquatic animal,pct_C18_2,10.8,REF-0001,"S3 row 14, Yielding C18:2 (%)","10,8",%,match,99.1
+11,Catfish,Aquatic animal,pct_C18_3,9.7,REF-0001,"S3 row 14, Yielding C18:3 (%)","9,7",%,match,99.1
+12,Sturgeon,Aquatic animal,pct_C18_1,64.3,REF-0001,"S3 row 15, Yielding C18:1 (%)","64,3",%,match,99.3
+12,Sturgeon,Aquatic animal,pct_C18_2,28.9,REF-0001,"S3 row 15, Yielding C18:2 (%)","28,9",%,match,99.3
+12,Sturgeon,Aquatic animal,pct_C18_3,6.1,REF-0001,"S3 row 15, Yielding C18:3 (%)","6,1",%,match,99.3
+13,Unio Shellfish,Aquatic animal,pct_C18_1,91.9,REF-0001,"S3 row 16, Yielding C18:1 (%)","91,9",%,match,100.0
+13,Unio Shellfish,Aquatic animal,pct_C18_2,8.1,REF-0001,"S3 row 16, Yielding C18:2 (%)","8,1",%,match,100.0
+13,Unio Shellfish,Aquatic animal,pct_C18_3,0.0,REF-0001,"S3 row 16, Yielding C18:3 (%)","0,0",%,match,100.0
+14,Viviparus Shellfish,Aquatic animal,pct_C18_1,73.4,REF-0001,"S3 row 17, Yielding C18:1 (%)","73,4",%,match,100.1
+14,Viviparus Shellfish,Aquatic animal,pct_C18_2,17.9,REF-0001,"S3 row 17, Yielding C18:2 (%)","17,9",%,match,100.1
+14,Viviparus Shellfish,Aquatic animal,pct_C18_3,8.8,REF-0001,"S3 row 17, Yielding C18:3 (%)","8,8",%,match,100.1
+15,Perch,Aquatic animal,pct_C18_1,90.4,REF-0001,"S3 row 18, Yielding C18:1 (%)","90,4",%,match,99.9
+15,Perch,Aquatic animal,pct_C18_2,6.8,REF-0001,"S3 row 18, Yielding C18:2 (%)","6,8",%,match,99.9
+15,Perch,Aquatic animal,pct_C18_3,2.7,REF-0001,"S3 row 18, Yielding C18:3 (%)","2,7",%,match,99.9
+16,Chestnut Flour,Terrestrial plant,pct_C18_1,49.1,REF-0001,"S3 row 20, Yielding C18:1 (%)","49,1",%,match,100.0
+16,Chestnut Flour,Terrestrial plant,pct_C18_2,48.5,REF-0001,"S3 row 20, Yielding C18:2 (%)","48,5",%,match,100.0
+16,Chestnut Flour,Terrestrial plant,pct_C18_3,2.4,REF-0001,"S3 row 20, Yielding C18:3 (%)","2,4",%,match,100.0
+17,Hazelnut Oil,Terrestrial plant,pct_C18_1,12.4,REF-0001,"S3 row 21, Yielding C18:1 (%)","12,4",%,match,98.4
+17,Hazelnut Oil,Terrestrial plant,pct_C18_2,60.5,REF-0001,"S3 row 21, Yielding C18:2 (%)","60,5",%,match,98.4
+17,Hazelnut Oil,Terrestrial plant,pct_C18_3,25.5,REF-0001,"S3 row 21, Yielding C18:3 (%)","25,5",%,match,98.4
+18,Hemp Oil,Terrestrial plant,pct_C18_1,86.2,REF-0001,"S3 row 22, Yielding C18:1 (%)","86,2",%,match,100.0
+18,Hemp Oil,Terrestrial plant,pct_C18_2,13.7,REF-0001,"S3 row 22, Yielding C18:2 (%)","13,7",%,match,100.0
+18,Hemp Oil,Terrestrial plant,pct_C18_3,0.1,REF-0001,"S3 row 22, Yielding C18:3 (%)","0,1",%,match,100.0
+19,Rice Bran Oil,Terrestrial plant,pct_C18_1,48.4,REF-0001,"S3 row 23, Yielding C18:1 (%)","48,4",%,match,100.0
+19,Rice Bran Oil,Terrestrial plant,pct_C18_2,50.0,REF-0001,"S3 row 23, Yielding C18:2 (%)","50,0",%,match,100.0
+19,Rice Bran Oil,Terrestrial plant,pct_C18_3,1.6,REF-0001,"S3 row 23, Yielding C18:3 (%)","1,6",%,match,100.0
+20,Walnut Oil,Terrestrial plant,pct_C18_1,18.7,REF-0001,"S3 row 24, Yielding C18:1 (%)","18,7",%,match,99.9
+20,Walnut Oil,Terrestrial plant,pct_C18_2,67.8,REF-0001,"S3 row 24, Yielding C18:2 (%)","67,8",%,match,99.9
+20,Walnut Oil,Terrestrial plant,pct_C18_3,13.4,REF-0001,"S3 row 24, Yielding C18:3 (%)","13,4",%,match,99.9
+21,Leek leave,Terrestrial plant,pct_C18_1,1.0,REF-0001,"S3 row 25, Yielding C18:1 (%)","1,0",%,match,100.0
+21,Leek leave,Terrestrial plant,pct_C18_2,18.5,REF-0001,"S3 row 25, Yielding C18:2 (%)","18,5",%,match,100.0
+21,Leek leave,Terrestrial plant,pct_C18_3,80.5,REF-0001,"S3 row 25, Yielding C18:3 (%)","80,5",%,match,100.0
+22,Leek white part,Terrestrial plant,pct_C18_1,3.1,REF-0001,"S3 row 26, Yielding C18:1 (%)","3,1",%,match,100.0
+22,Leek white part,Terrestrial plant,pct_C18_2,80.8,REF-0001,"S3 row 26, Yielding C18:2 (%)","80,8",%,match,100.0
+22,Leek white part,Terrestrial plant,pct_C18_3,16.1,REF-0001,"S3 row 26, Yielding C18:3 (%)","16,1",%,match,100.0
+23,Onion,Terrestrial plant,pct_C18_1,55.3,REF-0001,"S3 row 27, Yielding C18:1 (%)","55,3",%,match,100.0
+23,Onion,Terrestrial plant,pct_C18_2,1.0,REF-0001,"S3 row 27, Yielding C18:2 (%)","1,0",%,match,100.0
+23,Onion,Terrestrial plant,pct_C18_3,43.7,REF-0001,"S3 row 27, Yielding C18:3 (%)","43,7",%,match,100.0
+24,Cabbage,Terrestrial plant,pct_C18_1,12.3,REF-0001,"S3 row 28, Yielding C18:1 (%)","12,3",%,match,100.0
+24,Cabbage,Terrestrial plant,pct_C18_2,34.7,REF-0001,"S3 row 28, Yielding C18:2 (%)","34,7",%,match,100.0
+24,Cabbage,Terrestrial plant,pct_C18_3,53.0,REF-0001,"S3 row 28, Yielding C18:3 (%)","53,0",%,match,100.0
+25,Almond,Terrestrial plant,pct_C18_1,76.1,REF-0001,"S3 row 29, Yielding C18:1 (%)","76,1",%,match,100.1
+25,Almond,Terrestrial plant,pct_C18_2,23.9,REF-0001,"S3 row 29, Yielding C18:2 (%)","23,9",%,match,100.1
+25,Almond,Terrestrial plant,pct_C18_3,0.1,REF-0001,"S3 row 29, Yielding C18:3 (%)","0,1",%,match,100.1
+26,Walnut,Terrestrial plant,pct_C18_1,24.3,REF-0001,"S3 row 30, Yielding C18:1 (%)","24,3",%,match,100.0
+26,Walnut,Terrestrial plant,pct_C18_2,58.2,REF-0001,"S3 row 30, Yielding C18:2 (%)","58,2",%,match,100.0
+26,Walnut,Terrestrial plant,pct_C18_3,17.5,REF-0001,"S3 row 30, Yielding C18:3 (%)","17,5",%,match,100.0
+27,Wheat,Terrestrial plant,pct_C18_1,20.9,REF-0001,"S3 row 31, Yielding C18:1 (%)","20,9",%,match,100.0
+27,Wheat,Terrestrial plant,pct_C18_2,74.0,REF-0001,"S3 row 31, Yielding C18:2 (%)","74,0",%,match,100.0
+27,Wheat,Terrestrial plant,pct_C18_3,5.1,REF-0001,"S3 row 31, Yielding C18:3 (%)","5,1",%,match,100.0
+28,Barley,Terrestrial plant,pct_C18_1,19.1,REF-0001,"S3 row 32, Yielding C18:1 (%)","19,1",%,match,100.0
+28,Barley,Terrestrial plant,pct_C18_2,74.3,REF-0001,"S3 row 32, Yielding C18:2 (%)","74,3",%,match,100.0
+28,Barley,Terrestrial plant,pct_C18_3,6.6,REF-0001,"S3 row 32, Yielding C18:3 (%)","6,6",%,match,100.0
+29,Carrot leave,Terrestrial plant,pct_C18_1,1.8,REF-0001,"S3 row 33, Yielding C18:1 (%)","1,8",%,match,100.0
+29,Carrot leave,Terrestrial plant,pct_C18_2,42.9,REF-0001,"S3 row 33, Yielding C18:2 (%)","42,9",%,match,100.0
+29,Carrot leave,Terrestrial plant,pct_C18_3,55.3,REF-0001,"S3 row 33, Yielding C18:3 (%)","55,3",%,match,100.0
+30,Carrot,Terrestrial plant,pct_C18_1,2.8,REF-0001,"S3 row 34, Yielding C18:1 (%)","2,8",%,match,100.0
+30,Carrot,Terrestrial plant,pct_C18_2,87.1,REF-0001,"S3 row 34, Yielding C18:2 (%)","87,1",%,match,100.0
+30,Carrot,Terrestrial plant,pct_C18_3,10.1,REF-0001,"S3 row 34, Yielding C18:3 (%)","10,1",%,match,100.0
+31,Olive oil,Terrestrial plant,pct_C18_1,91.7,REF-0001,"S3 row 35, Yielding C18:1 (%)","91,7",%,match,100.0
+31,Olive oil,Terrestrial plant,pct_C18_2,8.3,REF-0001,"S3 row 35, Yielding C18:2 (%)","8,3",%,match,100.0
+31,Olive oil,Terrestrial plant,pct_C18_3,0.0,REF-0001,"S3 row 35, Yielding C18:3 (%)","0,0",%,match,100.0
+32,Pistachio,Terrestrial plant,pct_C18_1,86.5,REF-0001,"S3 row 36, Yielding C18:1 (%)","86,5",%,match,99.9
+32,Pistachio,Terrestrial plant,pct_C18_2,13.0,REF-0001,"S3 row 36, Yielding C18:2 (%)","13,0",%,match,99.9
+32,Pistachio,Terrestrial plant,pct_C18_3,0.4,REF-0001,"S3 row 36, Yielding C18:3 (%)","0,4",%,match,99.9
+33,Viburnum,Terrestrial plant,pct_C18_1,95.1,REF-0001,"S3 row 37, Yielding C18:1 (%)","95,1",%,match,100.0
+33,Viburnum,Terrestrial plant,pct_C18_2,4.9,REF-0001,"S3 row 37, Yielding C18:2 (%)","4,9",%,match,100.0
+33,Viburnum,Terrestrial plant,pct_C18_3,0.0,REF-0001,"S3 row 37, Yielding C18:3 (%)","0,0",%,match,100.0
+34,Spinach,Terrestrial plant,pct_C18_1,6.4,REF-0001,"S3 row 38, Yielding C18:1 (%)","6,4",%,match,100.0
+34,Spinach,Terrestrial plant,pct_C18_2,15.8,REF-0001,"S3 row 38, Yielding C18:2 (%)","15,8",%,match,100.0
+34,Spinach,Terrestrial plant,pct_C18_3,77.8,REF-0001,"S3 row 38, Yielding C18:3 (%)","77,8",%,match,100.0
+35,Millet seed,Terrestrial plant,pct_C18_1,27.9,REF-0001,"S3 row 39, Yielding C18:1 (%)","27,9",%,match,100.0
+35,Millet seed,Terrestrial plant,pct_C18_2,70.4,REF-0001,"S3 row 39, Yielding C18:2 (%)","70,4",%,match,100.0
+35,Millet seed,Terrestrial plant,pct_C18_3,1.7,REF-0001,"S3 row 39, Yielding C18:3 (%)","1,7",%,match,100.0
+36,Quinoa seed,Terrestrial plant,pct_C18_1,27.0,REF-0001,"S3 row 40, Yielding C18:1 (%)","27,0",%,match,100.0
+36,Quinoa seed,Terrestrial plant,pct_C18_2,64.8,REF-0001,"S3 row 40, Yielding C18:2 (%)","64,8",%,match,100.0
+36,Quinoa seed,Terrestrial plant,pct_C18_3,8.2,REF-0001,"S3 row 40, Yielding C18:3 (%)","8,2",%,match,100.0
+37,Rice grain,Terrestrial plant,pct_C18_1,48.4,REF-0001,"S3 row 41, Yielding C18:1 (%)","48,4",%,match,100.0
+37,Rice grain,Terrestrial plant,pct_C18_2,50.0,REF-0001,"S3 row 41, Yielding C18:2 (%)","50,0",%,match,100.0
+37,Rice grain,Terrestrial plant,pct_C18_3,1.6,REF-0001,"S3 row 41, Yielding C18:3 (%)","1,6",%,match,100.0
+38,Sesame seed,Terrestrial plant,pct_C18_1,46.4,REF-0001,"S3 row 42, Yielding C18:1 (%)","46,4",%,match,100.0
+38,Sesame seed,Terrestrial plant,pct_C18_2,53.1,REF-0001,"S3 row 42, Yielding C18:2 (%)","53,1",%,match,100.0
+38,Sesame seed,Terrestrial plant,pct_C18_3,0.5,REF-0001,"S3 row 42, Yielding C18:3 (%)","0,5",%,match,100.0
+39,Acorn seed,Terrestrial plant,pct_C18_1,53.6,REF-0001,"S3 row 43, Yielding C18:1 (%)","53,6",%,match,100.0
+39,Acorn seed,Terrestrial plant,pct_C18_2,41.1,REF-0001,"S3 row 43, Yielding C18:2 (%)","41,1",%,match,100.0
+39,Acorn seed,Terrestrial plant,pct_C18_3,5.3,REF-0001,"S3 row 43, Yielding C18:3 (%)","5,3",%,match,100.0
