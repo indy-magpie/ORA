@@ -120,8 +120,8 @@
         "ORA-02"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -137,7 +137,8 @@
           "id": "ORA-05-C3",
           "description": "Isomer equivalences are established from source evidence or remain unresolved; matching letters alone never justify a structural assignment."
         }
-      ]
+      ],
+      "base_commit": "d3c5100f93eeb0bbfa436658e2c698571071469b"
     },
     {
       "id": "ORA-06",

@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-04 attempt 1 complete. Artifact commit `8a181f35dba54503dee4b9cf633b86f3594c0d69`. Checks and reviewed hashes are in workflow/reports/ORA-04-attempt-1.json. Run `python scripts/check_workflow.py next` to select the next eligible card.
+ORA-05 · attempt 1 · in_progress
+
+Base commit `d3c5100f93eeb0bbfa436658e2c698571071469b`. First check laboratory isomer rows 1–477, then field rows 478–657 against S1 and S2. Source hashes in data/raw/source_manifest.csv.
