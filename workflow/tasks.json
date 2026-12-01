@@ -232,8 +232,8 @@
         "ORA-08"
       ],
       "validation": "analysis",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -249,7 +249,8 @@
           "id": "ORA-09-C3",
           "description": "The memo separates robust observations, method-dependent results and unsupported inferences, including limits on absolute yield and archaeological source attribution."
         }
-      ]
+      ],
+      "base_commit": "8eb3feb6694b92b311b0e543fde814a986f5a28c"
     },
     {
       "id": "ORA-10",

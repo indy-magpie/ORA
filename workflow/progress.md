@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-08 attempt 1 complete. Artifact commit `a7d9ed4069c638b0dc6b11444b37be609913bb54`. Checks and reviewed hashes are in workflow/reports/ORA-08-attempt-1.json. Run `python scripts/check_workflow.py next` to select the next eligible card.
+ORA-09 · attempt 1 · in_progress
+
+Base commit `8eb3feb6694b92b311b0e543fde814a986f5a28c`. Regenerate robustness tables and paired-error figure from accepted ORA-08 results. Keep prediction separate from in-sample reconstruction and document conditional uncertainty.
