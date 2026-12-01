@@ -259,10 +259,13 @@
         "ORA-01"
       ],
       "validation": "source",
-      "status": "review",
+      "status": "blocked",
       "attempts": 2,
-      "report": null,
-      "blocker": null,
+      "report": "workflow/reports/ORA-10-attempt-2.json",
+      "blocker": {
+        "reason": "Both citations and the review abstract were verified. The Dobson experimental and assignment pages and the corresponding Destaillats and Angers scheme remain unavailable. Product assignments, temperature and an APAA intermediate cannot be accepted from these records.",
+        "resume_when": "Supply readable Dobson et al. (1996) heating, workup and product-assignment pages plus the Destaillats and Angers (2005) oleic-acid scheme, caption and discussion. Reassess the recorded claims against those locators before advancing the network."
+      },
       "acceptance": [
         {
           "id": "ORA-10-C1",
