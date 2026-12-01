@@ -1,0 +1,17 @@
+# Bondetti C18 isomer profiles
+
+All 657 values match the corresponding printed cell and the frozen wide record at the reported precision. This covers 477 laboratory entries in 53 profiles and 180 field entries in 20 profiles. The reference is Bondetti et al., REF-0001. The audit CSV uses original long-table data-row ordinals and keys by record type, record ID and letter. Its Word table and row numbers count headers. The ORA-04 arm mapping identifies the S1 cells for BON21 identifiers. S2 supplies field sample names directly. Each complete profile has one value for each of A–I. The three key sets agree without duplicates or unmatched values.
+
+## Measurement and missingness
+
+The article's “Lipid analysis” section describes DB23 GC-MS in selected ion monitoring mode. In “Distinguishing different foodstuffs based on the APAA-C18 isomeric distribution”, first paragraph, the authors describe integrating the m/z 290 signal to calculate each isomer's percentage contribution to the C18 total. Fig. 2 illustrates peak labels on a partial m/z 105 chromatogram. The tabulated C18 profile is a within-sample relative distribution. C20/C18 and E/H have separate denominators.
+
+The audit reads the numeric Word table cells directly. Agreement establishes a route to reproduce the long values; how the historical worker originally transcribed them is undocumented. No figure digitisation or renormalisation was needed. The nine printed values sum to 99.8–100.2%, consistent with their display precision. Fourteen displayed zeros (nine laboratory and five field) remain numeric zero at that precision. This comparison supplies no compound-specific detection or quantification limit.
+
+Of the 75 laboratory records, 14 powder-free records report C18 formation without a tabulated distribution, and eight records report no C18 formation. Of the 51 S2 field records, 31 have no numeric distribution: 12 with C18 marked yes, 13 marked “?” and six marked no. The S2 note says low abundance could prevent distribution measurement. These categories remain separate. No missing profile contributes nine artificial zeros.
+
+## Dependence and assignments
+
+Each nine-entry group reuses one measured profile. Each long entry also reuses its wide cell. Among the laboratory profiles, 14 are from the S1A powder arm and 39 from the S1B foods. Pure unsaturated acid heatings were duplicated. S2 before/after burial halves, ceramic and crust samples from related vessels and starred skimmed samples have linked histories (article “Laboratory and field experiments”, paragraph 3, and S2 caption). A count of 73 profiles cannot supply the number of independent biological replicates. Group by the actual vessel or preparation when that unit is identifiable.
+
+The crosswalk retains both historical assignment-status columns verbatim as leads. Its reviewed mapping is limited to Bondetti peak labels A–I in Fig. 2 and the S1/S2 columns. Neither the chromatogram caption nor these tables assigns a unique structure to each letter. The archived tables condition A and B on shared lettering, differ in their claims for F, and the suffixed table cites co-elution for other studies. The cited standards and their correspondence to Bondetti retention times have not been checked here. All nine cross-study structural equivalences remain unresolved. E/H can still be computed within this method from reported E and H when H is quantifiable.

@@ -1,0 +1,8 @@
+$ python analysis/audits/isomer_cells.py
+source/wide/long key counts: 657 657 657
+assessments: {'match': 657}
+complete profiles: {'laboratory_treatment': 53, 'field_sample': 20}
+printed zeros: {'laboratory_treatment': 9, 'field_sample': 5}
+nine-isomer percentage sums: 99.8 through 100.2
+
+exit_code=0

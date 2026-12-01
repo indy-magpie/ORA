@@ -1,5 +1,5 @@
 # Research checkpoint
 
-ORA-05 · attempt 1 · in_progress
+ORA-05 · attempt 1 · review
 
-Base commit `d3c5100f93eeb0bbfa436658e2c698571071469b`. Laboratory rows 1–477 checked against direct S1 cells and frozen wide values. Remaining rows 478–657 map to S2. Next verify the field rows and assignment limits.
+Base commit `d3c5100f93eeb0bbfa436658e2c698571071469b`. All 657 rows mapped to primary cell and wide value. Separate review of the completed profile and assignment audits is next.
