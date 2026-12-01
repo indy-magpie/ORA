@@ -286,8 +286,8 @@
         "ORA-10"
       ],
       "validation": "source",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -303,7 +303,8 @@
           "id": "ORA-11-C3",
           "description": "Legacy provenance, version boundaries, diagram generation and scope omissions are documented; graph connectivity is never presented as proof of a mechanism."
         }
-      ]
+      ],
+      "base_commit": "a5a91440e39de0543c2f47af92ac9527243b34c1"
     },
     {
       "id": "ORA-12",
