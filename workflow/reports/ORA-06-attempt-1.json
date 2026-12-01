@@ -1,0 +1,109 @@
+{
+  "task_id": "ORA-06",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "1cf9bb4d862ac839f3ca4e042e79017df4353a48",
+  "artifact_commit": "d4c800efc877de3c9a1274d742a514c70bcaa7a0",
+  "summary": "Checked 51 primary-source field records and identified nine skimming flags and one conflicting blank label.",
+  "outputs": [
+    {
+      "path": "analysis/audits/field_cells.py",
+      "sha256": "4475274bed58875ca746412ebebee59bde0326303654c345df66e50e69812472"
+    },
+    {
+      "path": "data/audit/ORA-06-field-cells.csv",
+      "sha256": "3d19bf71158b9779210cd52d1f43c37c9446fbad888de572487853bf876ab7a3"
+    },
+    {
+      "path": "docs/audits/ORA-06-field-samples.md",
+      "sha256": "6c3def782ce208c5edc475188cbc1316a64dcb8f14d7891a4cddf1276003d33f"
+    },
+    {
+      "path": "workflow/logs/ORA-06-1.txt",
+      "sha256": "0c95d21123916c9fe27fdb479b009171c55261746bf1f01feeaf255ae15d2899"
+    },
+    {
+      "path": "workflow/logs/ORA-06-2.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-06-3.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/reviews/ORA-06-attempt-1.md",
+      "sha256": "cb0159143741d81262e486d0276d3e2c98e527218ecb8c08e95d211cc46ea1e7"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python analysis/audits/field_cells.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-06-1.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-06-2.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-06-3.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-06-C1",
+      "result": "pass",
+      "evidence": [
+        "analysis/audits/field_cells.py",
+        "data/audit/ORA-06-field-cells.csv",
+        "docs/audits/ORA-06-field-samples.md",
+        "workflow/reviews/ORA-06-attempt-1.md#ORA-06-C1"
+      ]
+    },
+    {
+      "id": "ORA-06-C2",
+      "result": "pass",
+      "evidence": [
+        "analysis/audits/field_cells.py",
+        "data/audit/ORA-06-field-cells.csv",
+        "docs/audits/ORA-06-field-samples.md",
+        "workflow/reviews/ORA-06-attempt-1.md#ORA-06-C2"
+      ]
+    },
+    {
+      "id": "ORA-06-C3",
+      "result": "pass",
+      "evidence": [
+        "analysis/audits/field_cells.py",
+        "data/audit/ORA-06-field-cells.csv",
+        "docs/audits/ORA-06-field-samples.md",
+        "workflow/reviews/ORA-06-attempt-1.md#ORA-06-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Field sample readouts and identity",
+      "source": "REF-0001",
+      "locator": "Table S2 before and after six-month burial, 51 named rows and 969 field-specific locators in ORA-06-field-cells.csv",
+      "assessment": "Checked detection tokens, 180 numerical isomer cells, three chain ratios and 20 derived E/H ratios. The after-burial blank ID conflicts with its stated food."
+    },
+    {
+      "claim": "Skimming and shared vessel context",
+      "source": "REF-0001",
+      "locator": "S2 caption and starred EFFA1/EFDC1 samples; Laboratory and field experiments paragraph 3",
+      "assessment": "Nine rows have an incorrect legacy no-skimming flag. Split pots, multiple matrices and transferred material require grouping; exact donor relationships remain unknown."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-06-attempt-1.md"
+  },
+  "limitations": [
+    "Donor vessels and numerical detection limits are unavailable."
+  ]
+}
