@@ -342,8 +342,8 @@
         "ORA-12"
       ],
       "validation": "synthesis",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -359,7 +359,8 @@
           "id": "ORA-13-C3",
           "description": "The package distinguishes a reviewed draft from author-approved publication; outstanding scientific, licensing and dissemination decisions are listed, with no automatic public release."
         }
-      ]
+      ],
+      "base_commit": "665b9289a5eaaf8d64c8362890bde0abc7eded9b"
     }
   ]
 }
