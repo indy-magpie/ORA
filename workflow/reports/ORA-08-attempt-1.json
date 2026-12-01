@@ -1,0 +1,306 @@
+{
+  "task_id": "ORA-08",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "bec4e2a9732c97822b9e41862e2348930c7621ed",
+  "artifact_commit": "a7d9ed4069c638b0dc6b11444b37be609913bb54",
+  "summary": "Clean checkouts reproduced 16 analysis tables. Independent primary-source recalculation confirmed per-food prediction and in-sample reconstruction errors.",
+  "outputs": [
+    {
+      "path": "analysis/reviewed/check_numerics.py",
+      "sha256": "8290071a34d5113fe1ff5d1faa0e611e9a3ba45226148034749a482b8c94df5d"
+    },
+    {
+      "path": "analysis/reviewed/compare_archive.py",
+      "sha256": "4bb3df884d1079d5e7e8ccdd5852f913791b57661b0e5603d1c2fb44c8bee47c"
+    },
+    {
+      "path": "analysis/reviewed/inputs.py",
+      "sha256": "13cd06adf71cddf0c1c66e769de59f80a14e5adddf6664b8a4472b3cfd9511b4"
+    },
+    {
+      "path": "analysis/reviewed/models.py",
+      "sha256": "28012b37d3450b8bfa96bfe657dcf6a149a5a515fdaa0b4e7ff2047eeee2de40"
+    },
+    {
+      "path": "analysis/reviewed/run.py",
+      "sha256": "feb49588fa096cf58785f98166567ace6e2e6b3d7338337a3b38ef534cd1a62a"
+    },
+    {
+      "path": "analysis/reviewed/README.md",
+      "sha256": "29cd852bcaf592b18daa91764cf696e11b4e284593bc123bd2c9b848f1bcddd1"
+    },
+    {
+      "path": "analysis/reviewed/requirements.lock",
+      "sha256": "44f8cdc4120de71278a5b2225c46d2feb6a0d519a5e7d0fefbdd70b1f959aded"
+    },
+    {
+      "path": "analysis/reviewed/inputs.sha256",
+      "sha256": "f7da3a39b19af07bc40bc01576ee172db018be4fa11668357df61ed693ca2c9f"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/README.md",
+      "sha256": "f8933a2db330daa15b283ead62614f474b82eccf185d62bf09c10a9d736a28bb"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/S3_closure.csv",
+      "sha256": "d75159962934ed75addf77dca69bf7366de65f0f2da43835ee339ec4a978d223"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/fits.csv",
+      "sha256": "e5d6d778fd313b11908f9645dde225875994832b526a8dca7f1f1df7a363041f"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/food_errors.csv",
+      "sha256": "8a9835d4e54a1148534a4d00c60192e9804901c4c47998acffcc1197f8ecccf2"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/food_profiles.csv",
+      "sha256": "aea847a7cf43d5d362849c851283599f56093f475289a5f6cc422963ac8e3508"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/identifiability.csv",
+      "sha256": "ee5b718e058132641f4cd5dca3818daa5fc973a569748548130f7e3f01157639"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/laboratory_inclusion.csv",
+      "sha256": "0def4c7969948eac36e8952187bae1d8b27720e940e85662a959a1a10d4b3ba6"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/metrics.csv",
+      "sha256": "f5c9e1e09774b690d50bc6ec42a33e3b0537af843b44bd7047fb6c13370313ca"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/outputs.sha256",
+      "sha256": "6a9b77c01bcc30e75885b5592f5b8eb1146613d9e764e6ad57ac52f3f84de044"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/rapeseed.csv",
+      "sha256": "8e67d6af26618898fdec53dd375696858132d07b983472ced4e8da9851ae9b6b"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/rapeseed_contrasts.csv",
+      "sha256": "c4a74be20ec8a31bab6cf3dc54fed4442ac3dde9a53cb4516fd2ed8a227409d2"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/reference.csv",
+      "sha256": "e183dc570faa8250f33cff5d3db36c2527a4c3564dc645732014c77c17fa3141"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/reference_distances.csv",
+      "sha256": "415c8af66816b2701a694898410c8dd1e604a066576052d689ff6a737f75562b"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/reference_weight_ranges.csv",
+      "sha256": "27b17be70682a37b8c668d75af4611e6b81da79fcb652684d39419559b179be9"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/rounding.csv",
+      "sha256": "bb35b4360686162dd571e74ab6e3a88eb3355a92e058eb1c93210c3b0bff184c"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/scenarios.csv",
+      "sha256": "d829693f22e8d779516ef79359facfc4de14d526d60376c7f1b568be30e96bbe"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/subset_comparisons.csv",
+      "sha256": "7c7c16ab8e9c9413bb248fbcfbc9c96476a8e72e7251fc504463c2e821f3a24e"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-reviewed/weights.csv",
+      "sha256": "8dd123afea44dc568e1347fb9b242388541dc2543370c892724e978412934339"
+    },
+    {
+      "path": "workflow/logs/ORA-08-1.txt",
+      "sha256": "c7d58950ebb5437dbfb82bc4312ad89f2c5a44aeb937bca960f13d867ba414b9"
+    },
+    {
+      "path": "workflow/logs/ORA-08-2.txt",
+      "sha256": "df44a8aaeee47bd2d73d37ac4818ac4b81b269071ed458017f07eee3ac472c68"
+    },
+    {
+      "path": "workflow/logs/ORA-08-3.txt",
+      "sha256": "0b83860299ca0b351c7681bd55b2f671f28645d2ffaf7d09801b920da67bc642"
+    },
+    {
+      "path": "workflow/logs/ORA-08-4.txt",
+      "sha256": "f4509300282d47a17a83e8c247bfa89881f2977f183650c2e2e5e918987610a4"
+    },
+    {
+      "path": "workflow/logs/ORA-08-5.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-08-6.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/logs/ORA-08-archive-1.txt",
+      "sha256": "c54ed78e76bf4c81f5c786502ee4c155fe2b515595212f495e3816038f8cf0d4"
+    },
+    {
+      "path": "workflow/reviews/ORA-08-attempt-1.md",
+      "sha256": "00876d62e10c10ae01f4fadc05c8c2af96dbf280854ae799ac1d3f5e46f364d0"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cd /tmp/ora08-clean-first && /tmp/ora08-frozen-env/bin/python -m pip install --only-binary=:all: -r analysis/reviewed/requirements.lock && /tmp/ora08-frozen-env/bin/python -m pip check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-1.txt"
+    },
+    {
+      "command": "cd /tmp/ora08-clean-first && git rev-parse HEAD && /tmp/ora08-frozen-env/bin/python -VV && uname -srmo && /tmp/ora08-frozen-env/bin/python -m pip freeze && /tmp/ora08-frozen-env/bin/python analysis/reviewed/check_numerics.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-2.txt"
+    },
+    {
+      "command": "cd /tmp/ora08-clean-first && /tmp/ora08-frozen-env/bin/python analysis/reviewed/run.py --root . --out /tmp/ora08-output-first",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-3.txt"
+    },
+    {
+      "command": "cd /tmp/ora08-clean-second && /workspace/ORA/work/reviewed-env/bin/python analysis/reviewed/run.py --root . --out /tmp/ora08-output-second && diff -qr /tmp/ora08-output-first /tmp/ora08-output-second",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-4.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-5.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-6.txt"
+    },
+    {
+      "command": "python analysis/reviewed/compare_archive.py results/2026-12-01-bondetti-reviewed",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-08-archive-1.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-08-C1",
+      "result": "pass",
+      "evidence": [
+        "analysis/reviewed/check_numerics.py",
+        "analysis/reviewed/compare_archive.py",
+        "analysis/reviewed/inputs.py",
+        "analysis/reviewed/models.py",
+        "analysis/reviewed/run.py",
+        "analysis/reviewed/README.md",
+        "analysis/reviewed/requirements.lock",
+        "analysis/reviewed/inputs.sha256",
+        "results/2026-12-01-bondetti-reviewed/README.md",
+        "results/2026-12-01-bondetti-reviewed/S3_closure.csv",
+        "results/2026-12-01-bondetti-reviewed/fits.csv",
+        "results/2026-12-01-bondetti-reviewed/food_errors.csv",
+        "results/2026-12-01-bondetti-reviewed/food_profiles.csv",
+        "results/2026-12-01-bondetti-reviewed/identifiability.csv",
+        "results/2026-12-01-bondetti-reviewed/laboratory_inclusion.csv",
+        "results/2026-12-01-bondetti-reviewed/metrics.csv",
+        "results/2026-12-01-bondetti-reviewed/outputs.sha256",
+        "results/2026-12-01-bondetti-reviewed/rapeseed.csv",
+        "results/2026-12-01-bondetti-reviewed/rapeseed_contrasts.csv",
+        "results/2026-12-01-bondetti-reviewed/reference.csv",
+        "results/2026-12-01-bondetti-reviewed/reference_distances.csv",
+        "results/2026-12-01-bondetti-reviewed/reference_weight_ranges.csv",
+        "results/2026-12-01-bondetti-reviewed/rounding.csv",
+        "results/2026-12-01-bondetti-reviewed/scenarios.csv",
+        "results/2026-12-01-bondetti-reviewed/subset_comparisons.csv",
+        "results/2026-12-01-bondetti-reviewed/weights.csv",
+        "workflow/reviews/ORA-08-attempt-1.md#ORA-08-C1"
+      ]
+    },
+    {
+      "id": "ORA-08-C2",
+      "result": "pass",
+      "evidence": [
+        "analysis/reviewed/check_numerics.py",
+        "analysis/reviewed/compare_archive.py",
+        "analysis/reviewed/inputs.py",
+        "analysis/reviewed/models.py",
+        "analysis/reviewed/run.py",
+        "analysis/reviewed/README.md",
+        "analysis/reviewed/requirements.lock",
+        "analysis/reviewed/inputs.sha256",
+        "results/2026-12-01-bondetti-reviewed/README.md",
+        "results/2026-12-01-bondetti-reviewed/S3_closure.csv",
+        "results/2026-12-01-bondetti-reviewed/fits.csv",
+        "results/2026-12-01-bondetti-reviewed/food_errors.csv",
+        "results/2026-12-01-bondetti-reviewed/food_profiles.csv",
+        "results/2026-12-01-bondetti-reviewed/identifiability.csv",
+        "results/2026-12-01-bondetti-reviewed/laboratory_inclusion.csv",
+        "results/2026-12-01-bondetti-reviewed/metrics.csv",
+        "results/2026-12-01-bondetti-reviewed/outputs.sha256",
+        "results/2026-12-01-bondetti-reviewed/rapeseed.csv",
+        "results/2026-12-01-bondetti-reviewed/rapeseed_contrasts.csv",
+        "results/2026-12-01-bondetti-reviewed/reference.csv",
+        "results/2026-12-01-bondetti-reviewed/reference_distances.csv",
+        "results/2026-12-01-bondetti-reviewed/reference_weight_ranges.csv",
+        "results/2026-12-01-bondetti-reviewed/rounding.csv",
+        "results/2026-12-01-bondetti-reviewed/scenarios.csv",
+        "results/2026-12-01-bondetti-reviewed/subset_comparisons.csv",
+        "results/2026-12-01-bondetti-reviewed/weights.csv",
+        "workflow/reviews/ORA-08-attempt-1.md#ORA-08-C2"
+      ]
+    },
+    {
+      "id": "ORA-08-C3",
+      "result": "pass",
+      "evidence": [
+        "analysis/reviewed/check_numerics.py",
+        "analysis/reviewed/compare_archive.py",
+        "analysis/reviewed/inputs.py",
+        "analysis/reviewed/models.py",
+        "analysis/reviewed/run.py",
+        "analysis/reviewed/README.md",
+        "analysis/reviewed/requirements.lock",
+        "analysis/reviewed/inputs.sha256",
+        "results/2026-12-01-bondetti-reviewed/README.md",
+        "results/2026-12-01-bondetti-reviewed/S3_closure.csv",
+        "results/2026-12-01-bondetti-reviewed/fits.csv",
+        "results/2026-12-01-bondetti-reviewed/food_errors.csv",
+        "results/2026-12-01-bondetti-reviewed/food_profiles.csv",
+        "results/2026-12-01-bondetti-reviewed/identifiability.csv",
+        "results/2026-12-01-bondetti-reviewed/laboratory_inclusion.csv",
+        "results/2026-12-01-bondetti-reviewed/metrics.csv",
+        "results/2026-12-01-bondetti-reviewed/outputs.sha256",
+        "results/2026-12-01-bondetti-reviewed/rapeseed.csv",
+        "results/2026-12-01-bondetti-reviewed/rapeseed_contrasts.csv",
+        "results/2026-12-01-bondetti-reviewed/reference.csv",
+        "results/2026-12-01-bondetti-reviewed/reference_distances.csv",
+        "results/2026-12-01-bondetti-reviewed/reference_weight_ranges.csv",
+        "results/2026-12-01-bondetti-reviewed/rounding.csv",
+        "results/2026-12-01-bondetti-reviewed/scenarios.csv",
+        "results/2026-12-01-bondetti-reviewed/subset_comparisons.csv",
+        "results/2026-12-01-bondetti-reviewed/weights.csv",
+        "workflow/reviews/ORA-08-attempt-1.md#ORA-08-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Reference profiles, rapeseed contrast and 39 joined food rows",
+      "source": "REF-0001",
+      "locator": "S1A printed rows 5 and 9 (open/sealed rapeseed, 1 h at 270 C), S1A rows 17\u201322 (pure references), S1B Red Deer1 through Acorn seed and S3 named food rows",
+      "assessment": "S1A exact-fraction TVD and Red Deer1 S1B and S3 entries have independent controls. Digest checks link the full reviewed input arrays to the accepted audits. No-powder and missing profiles are excluded."
+    },
+    {
+      "claim": "Food-level predictive and in-sample errors",
+      "source": "results/2026-12-01-bondetti-reviewed/food_errors.csv",
+      "locator": "39 keyed food records, M0, row_mean, group_mean, M1_heldout and simplex_in_sample columns; fits.csv names held-out folds",
+      "assessment": "Clean runs reproduce all tables. M0, row mean and normalized NNLS agree with rerun archived code to <1e-9 per food. Grouped estimates and LP fits are new conditional comparisons."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-08-attempt-1.md"
+  },
+  "limitations": [
+    "Population independence, unknown S3 coverage and mechanism or yield identification remain unresolved."
+  ]
+}

@@ -205,9 +205,9 @@
         "ORA-07"
       ],
       "validation": "analysis",
-      "status": "review",
+      "status": "done",
       "attempts": 1,
-      "report": null,
+      "report": "workflow/reports/ORA-08-attempt-1.json",
       "blocker": null,
       "acceptance": [
         {
