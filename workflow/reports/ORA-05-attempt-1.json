@@ -1,0 +1,125 @@
+{
+  "task_id": "ORA-05",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "d3c5100f93eeb0bbfa436658e2c698571071469b",
+  "artifact_commit": "ec60dfdb9f362d060a00be4a32cb6deebba45313",
+  "summary": "All 657 long values matched primary and wide values. Cross-study peak identities remain unresolved.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-05-isomers.md",
+      "sha256": "0176fdc9dafce89c8741309f1c2c41d617664af3ff017c4d3ec962012545475a"
+    },
+    {
+      "path": "data/audit/ORA-05-isomer-cells.csv",
+      "sha256": "c95159e8f045484545b9137728023007291907d7153d6c94e2d3804d02efbaf0"
+    },
+    {
+      "path": "data/audit/ORA-05-assignment-crosswalk.csv",
+      "sha256": "c765ad89a6194c47c455301949fd4fa7e6a807015c9bfaf255fd2c73aafdf070"
+    },
+    {
+      "path": "analysis/audits/isomer_cells.py",
+      "sha256": "761bedb9071870beb9755174b301a385d0729b1ac1b324db299b1eb7d178b3b6"
+    },
+    {
+      "path": "workflow/logs/ORA-05-1.txt",
+      "sha256": "8937da29be1a423a6718460a18608e8e01a188ea2a9a896330e0bf5625d4e72a"
+    },
+    {
+      "path": "workflow/logs/ORA-05-2.txt",
+      "sha256": "209f6ccc0d2f8dc45508acf592ce144867e4c5518a62e8ab3d9b0f23c0596c59"
+    },
+    {
+      "path": "workflow/logs/ORA-05-3.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-05-4.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/reviews/ORA-05-attempt-1.md",
+      "sha256": "17f1b2849ebd242cf82fa6daecb360b89bbe71131d6d1cdb32bcd9b9d3ca0239"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python analysis/audits/isomer_cells.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-05-1.txt"
+    },
+    {
+      "command": "sha256sum recovered/bondetti/bondetti2021_isomers_long.csv recovered/network/isomer_assignments*.csv work/primary/PMC8247306/*",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-05-2.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-05-3.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-05-4.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-05-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-05-isomers.md",
+        "data/audit/ORA-05-isomer-cells.csv",
+        "data/audit/ORA-05-assignment-crosswalk.csv",
+        "analysis/audits/isomer_cells.py",
+        "workflow/reviews/ORA-05-attempt-1.md#ORA-05-C1"
+      ]
+    },
+    {
+      "id": "ORA-05-C2",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-05-isomers.md",
+        "data/audit/ORA-05-isomer-cells.csv",
+        "data/audit/ORA-05-assignment-crosswalk.csv",
+        "analysis/audits/isomer_cells.py",
+        "workflow/reviews/ORA-05-attempt-1.md#ORA-05-C2"
+      ]
+    },
+    {
+      "id": "ORA-05-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-05-isomers.md",
+        "data/audit/ORA-05-isomer-cells.csv",
+        "data/audit/ORA-05-assignment-crosswalk.csv",
+        "analysis/audits/isomer_cells.py",
+        "workflow/reviews/ORA-05-attempt-1.md#ORA-05-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Traceable isomer percentages",
+      "source": "REF-0001",
+      "locator": "S1A/S1B and S2 A\u2013I columns, individual DOCX rows in ORA-05-isomer-cells.csv",
+      "assessment": "Direct table extraction and keyed joins verified 657 values in 73 complete profiles, including printed zeros; no digitisation or forced closure."
+    },
+    {
+      "claim": "Normalization and identities",
+      "source": "REF-0001",
+      "locator": "Results, Distinguishing different foodstuffs based on the APAA-C18 distribution, first paragraph; Fig. 2 caption; S2 low abundance note",
+      "assessment": "m/z 290 integration gives relative C18 contributions. Fig. 2 illustrates method-specific peak labels at m/z 105. No cross-study structural mapping accepted."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-05-attempt-1.md"
+  },
+  "limitations": [
+    "Printed values only; no raw-signal integration or authentication of cross-study structural assignments."
+  ]
+}
