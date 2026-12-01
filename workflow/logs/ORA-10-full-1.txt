@@ -1,7 +1,7 @@
-$ sha256sum work/primary/ORA-10/*.pdf && for f in work/primary/ORA-10/*.pdf; do pdfinfo "$f" | rg "^Pages:"; done
+$ sha256sum work/primary/ORA-10/*.pdf && for f in work/primary/ORA-10/*.pdf; do pdfinfo "$f" | rg -a "^Pages:"; done
 5d68679d3db11544c559805bde8feda06c353e0c4cda8edfc5eade48f80c77a2  work/primary/ORA-10/Destaillats-Angers-2005.pdf
 221434c2890e5474b2c507989ecbb04fe1a2b5fd7cb65d7a7be48a49698b2266  work/primary/ORA-10/Dobson-1996.pdf
 Pages:           6
-binary file matches (found "\0" byte around offset 88)
+Pages:           10
 
 exit_code=0
