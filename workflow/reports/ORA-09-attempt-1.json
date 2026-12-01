@@ -1,0 +1,176 @@
+{
+  "task_id": "ORA-09",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "8eb3feb6694b92b311b0e543fde814a986f5a28c",
+  "artifact_commit": "a6b6c8ee3f8db55837cc350ce09a572a776af4d6",
+  "summary": "Published-input laboratory error comparisons, prespecified sensitivities and a reproducible figure are separately reviewed.",
+  "outputs": [
+    {
+      "path": "analysis/reviewed/findings.py",
+      "sha256": "75675ed8b6526135a8277f182421c126b4d294123acd0efc6b2cbb55be615c25"
+    },
+    {
+      "path": "docs/findings-bondetti.md",
+      "sha256": "7144a377438d396813bb71925000542b4878a286f01c823ff195885c189d7cda"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/README.md",
+      "sha256": "159e41cbcdb3627449475d5efe73a80d902a1c916f15ce331655edce1fa0d185"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/outputs.sha256",
+      "sha256": "83a0d6047056022bfb4abf0f599b8f6dd2b59d27c590b921d1ca4a4a7bd50b80"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/paired_food_errors.csv",
+      "sha256": "486b2ac90d5d3119924b0e969e07b952d1069b7871d5887c78abab1817a36437"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/prediction-errors.png",
+      "sha256": "aa110dca4cdeab11078111a1810c5126a5475e6e50f1992205a293548bbb8d01"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/rounding_summary.csv",
+      "sha256": "c34d02096c42ce45fc15bfb13f701152da132bcb91e887a8a878a0b0bd97a7fa"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/scenario_ranges.csv",
+      "sha256": "1617e9c2a29acc05891a6df6cf4c99750e1147fbbcd39e91c2cd6dab45b9858e"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/subset_errors.csv",
+      "sha256": "698dc2e2a6579e197d61c6419ab0c49bc6199820e1112068d3e2a5a8dcdd3d3d"
+    },
+    {
+      "path": "results/2026-12-01-bondetti-robustness/weighting.csv",
+      "sha256": "1b2bbb4565a40d1547930921b2f39f82cc5edb8f51f648a38bbae53c8a86463f"
+    },
+    {
+      "path": "workflow/logs/ORA-09-1.txt",
+      "sha256": "a41f525b8f69c56dc14fa57475d8a4325770c1aabce626ad3a18341dcb6da1be"
+    },
+    {
+      "path": "workflow/logs/ORA-09-2.txt",
+      "sha256": "033a8d321c8cf0f3b2289b6b1142f0b3348e9cd125afb5c73bd6b1bc91c1143d"
+    },
+    {
+      "path": "workflow/logs/ORA-09-3.txt",
+      "sha256": "740418f3880e8b122cfa11ebead63d742afa2d2c8ea7dfdb9003773bf9975e77"
+    },
+    {
+      "path": "workflow/logs/ORA-09-4.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-09-5.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/reviews/ORA-09-attempt-1.md",
+      "sha256": "e9fbf5cb354d08ff97e54aac1d0494507d7f6285c79ede16f6ebdf9d695ae949"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cd /tmp/ora09-clean-a && git rev-parse HEAD && /tmp/ora08-frozen-env/bin/python analysis/reviewed/run.py --root . --out /tmp/ora09-regenerated && cd /tmp/ora09-regenerated && sha256sum -c /tmp/ora09-clean-a/results/2026-12-01-bondetti-reviewed/outputs.sha256",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-09-1.txt"
+    },
+    {
+      "command": "cd /tmp/ora09-clean-a && MPLCONFIGDIR=/tmp/ora09-mpl-a /tmp/ora08-frozen-env/bin/python analysis/reviewed/findings.py --run results/2026-12-01-bondetti-reviewed --out /tmp/ora09-fig-a",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-09-2.txt"
+    },
+    {
+      "command": "cd /tmp/ora09-clean-b && MPLCONFIGDIR=/tmp/ora09-mpl-b /workspace/ORA/work/reviewed-env/bin/python analysis/reviewed/findings.py --run results/2026-12-01-bondetti-reviewed --out /tmp/ora09-fig-b && diff -qr /tmp/ora09-fig-a /tmp/ora09-fig-b",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-09-3.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-09-4.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-09-5.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-09-C1",
+      "result": "pass",
+      "evidence": [
+        "analysis/reviewed/findings.py",
+        "docs/findings-bondetti.md",
+        "results/2026-12-01-bondetti-robustness/README.md",
+        "results/2026-12-01-bondetti-robustness/outputs.sha256",
+        "results/2026-12-01-bondetti-robustness/paired_food_errors.csv",
+        "results/2026-12-01-bondetti-robustness/prediction-errors.png",
+        "results/2026-12-01-bondetti-robustness/rounding_summary.csv",
+        "results/2026-12-01-bondetti-robustness/scenario_ranges.csv",
+        "results/2026-12-01-bondetti-robustness/subset_errors.csv",
+        "results/2026-12-01-bondetti-robustness/weighting.csv",
+        "workflow/reviews/ORA-09-attempt-1.md#ORA-09-C1"
+      ]
+    },
+    {
+      "id": "ORA-09-C2",
+      "result": "pass",
+      "evidence": [
+        "analysis/reviewed/findings.py",
+        "docs/findings-bondetti.md",
+        "results/2026-12-01-bondetti-robustness/README.md",
+        "results/2026-12-01-bondetti-robustness/outputs.sha256",
+        "results/2026-12-01-bondetti-robustness/paired_food_errors.csv",
+        "results/2026-12-01-bondetti-robustness/prediction-errors.png",
+        "results/2026-12-01-bondetti-robustness/rounding_summary.csv",
+        "results/2026-12-01-bondetti-robustness/scenario_ranges.csv",
+        "results/2026-12-01-bondetti-robustness/subset_errors.csv",
+        "results/2026-12-01-bondetti-robustness/weighting.csv",
+        "workflow/reviews/ORA-09-attempt-1.md#ORA-09-C2"
+      ]
+    },
+    {
+      "id": "ORA-09-C3",
+      "result": "pass",
+      "evidence": [
+        "analysis/reviewed/findings.py",
+        "docs/findings-bondetti.md",
+        "results/2026-12-01-bondetti-robustness/README.md",
+        "results/2026-12-01-bondetti-robustness/outputs.sha256",
+        "results/2026-12-01-bondetti-robustness/paired_food_errors.csv",
+        "results/2026-12-01-bondetti-robustness/prediction-errors.png",
+        "results/2026-12-01-bondetti-robustness/rounding_summary.csv",
+        "results/2026-12-01-bondetti-robustness/scenario_ranges.csv",
+        "results/2026-12-01-bondetti-robustness/subset_errors.csv",
+        "results/2026-12-01-bondetti-robustness/weighting.csv",
+        "workflow/reviews/ORA-09-attempt-1.md#ORA-09-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Ordering of mean held-out errors and effect of subset selection",
+      "source": "results/2026-12-01-bondetti-reviewed/subset_comparisons.csv",
+      "locator": "all, non_aquatic, within_1pp and deficit_at_most_0.15pp rows; paired food_errors.csv and sensitivity inputs scenarios.csv, metrics.csv and rounding.csv",
+      "assessment": "Recomputed from the accepted source implementation in a clean checkout. Four subset fits preserve the ordering of average errors. Calibration beats the comparator on 20 of 39 individual foods, which limits generalization."
+    },
+    {
+      "claim": "Measurement basis and uncertainty",
+      "source": "REF-0001",
+      "locator": "DOCX S1A pure references, S1B foods, S3 initial-product percentages; main article Lipid analysis and foodstuff distribution paragraphs",
+      "assessment": "Three reference pairs and 39 laboratory foods. Response is relative to total C18 profile; uncertainty scenarios are conditional. Unknown S3 coverage, independence and absolute yields preclude mechanistic or archaeological classification."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-09-attempt-1.md"
+  },
+  "limitations": [
+    "Conditional scenarios and a convenience set of foods do not establish population error, conversion efficiency or archaeological source attribution."
+  ]
+}
