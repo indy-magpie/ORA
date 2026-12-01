@@ -1,0 +1,6 @@
+$ sha256sum recovered/bondetti/bondetti2021_treatments*.csv
+2fd91e94a791eaec15c47b8099d74b0976e6e475ac9169b8a26a4548e622af84  recovered/bondetti/bondetti2021_treatments(1).csv
+c3b31230c57922f9016323ea11fb9c2307a0195e1f907064215433c9a2966b00  recovered/bondetti/bondetti2021_treatments-1.csv
+17acfd35f75786222d36b3563bff71944a4a3c83dbb04cc2dbdc8b2e1fe193bb  recovered/bondetti/bondetti2021_treatments.csv
+
+exit_code=0

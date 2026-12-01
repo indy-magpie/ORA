@@ -1,0 +1,1726 @@
+treatment_id,field,legacy_value,source_locator,source_representation,assessment
+BON21-001,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r5 Product,Rape seed oil,match
+BON21-001,duration_h,1,REF-0001 S1A tbl1 r5 Cooking time (h),1,match
+BON21-001,temperature_C,270,REF-0001 S1A tbl1 r5 Cooking temperature (°C),270,match
+BON21-001,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r5 Sealed + laboratory methods,yes,condition mapped
+BON21-001,ceramic,yes,REF-0001 S1A tbl1 r5 Pottery amount (mg),100,arm mapped
+BON21-001,ceramic_powder_mg,100,REF-0001 S1A tbl1 r5 arm / Pottery amount (mg),100,match
+BON21-001,feedstock_mg,65,REF-0001 S1A tbl1 r5 approximate product amount (mg),65,match
+BON21-001,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r5 group heading / product,Rape seed oil,project category
+BON21-001,APAA_C18_detected,yes,REF-0001 S1A tbl1 r5 C18 formed,yes,match
+BON21-001,APAA_C20_detected,no,REF-0001 S1A tbl1 r5 C20 formed (powder arm only),no,match
+BON21-001,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r5 table headings; no total yield,,unreported
+BON21-001,A,0.4,REF-0001 S1A tbl1 r5 column A,0.4,match
+BON21-001,B,1.1,REF-0001 S1A tbl1 r5 column B,1.1,match
+BON21-001,C,2.2,REF-0001 S1A tbl1 r5 column C,2.2,match
+BON21-001,D,5.1,REF-0001 S1A tbl1 r5 column D,5.1,match
+BON21-001,E,13.1,REF-0001 S1A tbl1 r5 column E,13.1,match
+BON21-001,F,17.8,REF-0001 S1A tbl1 r5 column F,17.8,match
+BON21-001,G,30.1,REF-0001 S1A tbl1 r5 column G,30.1,match
+BON21-001,H,16.4,REF-0001 S1A tbl1 r5 column H,16.4,match
+BON21-001,I,13.9,REF-0001 S1A tbl1 r5 column I,13.9,match
+BON21-001,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r5 column APAA_C20_over_C18,-,dash in source
+BON21-001,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r5 column UFA_C20_over_C18,-,dash in source
+BON21-001,E_over_H,0.799,REF-0001 S1A tbl1 r5 E (%) / H (%),13.1 / 16.4,derived within 0.0005
+BON21-002,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r5 Product,Rape seed oil,match
+BON21-002,duration_h,1,REF-0001 S1A tbl1 r5 Cooking time (h),1,match
+BON21-002,temperature_C,270,REF-0001 S1A tbl1 r5 Cooking temperature (°C),270,match
+BON21-002,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r5 Sealed + laboratory methods,yes,condition mapped
+BON21-002,ceramic,no,REF-0001 S1A tbl1 r5 without-powder column,without pottery powder,arm mapped
+BON21-002,ceramic_powder_mg,0,REF-0001 S1A tbl1 r5 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-002,feedstock_mg,65,REF-0001 S1A tbl1 r5 approximate product amount (mg),65,match
+BON21-002,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r5 group heading / product,Rape seed oil,project category
+BON21-002,APAA_C18_detected,yes,REF-0001 S1A tbl1 r5 C18 formed without pottery powder,yes,match
+BON21-002,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r5 C20 formed (powder arm only),,unreported for arm
+BON21-002,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r5 table headings; no total yield,,unreported
+BON21-002,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column A,,unreported for arm
+BON21-002,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column B,,unreported for arm
+BON21-002,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column C,,unreported for arm
+BON21-002,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column D,,unreported for arm
+BON21-002,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column E,,unreported for arm
+BON21-002,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column F,,unreported for arm
+BON21-002,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column G,,unreported for arm
+BON21-002,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column H,,unreported for arm
+BON21-002,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 column I,,unreported for arm
+BON21-002,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r5 column APAA_C20_over_C18,,unreported for arm
+BON21-002,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r5 column UFA_C20_over_C18,,unreported for arm
+BON21-002,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 E/H missing components,,unavailable
+BON21-003,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r6 Product,Rape seed oil,match
+BON21-003,duration_h,5,REF-0001 S1A tbl1 r6 Cooking time (h),5,match
+BON21-003,temperature_C,270,REF-0001 S1A tbl1 r6 Cooking temperature (°C),270,match
+BON21-003,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r6 Sealed + laboratory methods,yes,condition mapped
+BON21-003,ceramic,yes,REF-0001 S1A tbl1 r6 Pottery amount (mg),100,arm mapped
+BON21-003,ceramic_powder_mg,100,REF-0001 S1A tbl1 r6 arm / Pottery amount (mg),100,match
+BON21-003,feedstock_mg,65,REF-0001 S1A tbl1 r6 approximate product amount (mg),65,match
+BON21-003,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r6 group heading / product,Rape seed oil,project category
+BON21-003,APAA_C18_detected,yes,REF-0001 S1A tbl1 r6 C18 formed,yes,match
+BON21-003,APAA_C20_detected,no,REF-0001 S1A tbl1 r6 C20 formed (powder arm only),no,match
+BON21-003,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r6 table headings; no total yield,,unreported
+BON21-003,A,0.4,REF-0001 S1A tbl1 r6 column A,0.4,match
+BON21-003,B,1.1,REF-0001 S1A tbl1 r6 column B,1.1,match
+BON21-003,C,2.5,REF-0001 S1A tbl1 r6 column C,2.5,match
+BON21-003,D,5.1,REF-0001 S1A tbl1 r6 column D,5.1,match
+BON21-003,E,14.6,REF-0001 S1A tbl1 r6 column E,14.6,match
+BON21-003,F,18.2,REF-0001 S1A tbl1 r6 column F,18.2,match
+BON21-003,G,27.1,REF-0001 S1A tbl1 r6 column G,27.1,match
+BON21-003,H,16.9,REF-0001 S1A tbl1 r6 column H,16.9,match
+BON21-003,I,14.1,REF-0001 S1A tbl1 r6 column I,14.1,match
+BON21-003,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r6 column APAA_C20_over_C18,-,dash in source
+BON21-003,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r6 column UFA_C20_over_C18,-,dash in source
+BON21-003,E_over_H,0.864,REF-0001 S1A tbl1 r6 E (%) / H (%),14.6 / 16.9,derived within 0.0005
+BON21-004,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r6 Product,Rape seed oil,match
+BON21-004,duration_h,5,REF-0001 S1A tbl1 r6 Cooking time (h),5,match
+BON21-004,temperature_C,270,REF-0001 S1A tbl1 r6 Cooking temperature (°C),270,match
+BON21-004,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r6 Sealed + laboratory methods,yes,condition mapped
+BON21-004,ceramic,no,REF-0001 S1A tbl1 r6 without-powder column,without pottery powder,arm mapped
+BON21-004,ceramic_powder_mg,0,REF-0001 S1A tbl1 r6 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-004,feedstock_mg,65,REF-0001 S1A tbl1 r6 approximate product amount (mg),65,match
+BON21-004,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r6 group heading / product,Rape seed oil,project category
+BON21-004,APAA_C18_detected,yes,REF-0001 S1A tbl1 r6 C18 formed without pottery powder,yes,match
+BON21-004,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r6 C20 formed (powder arm only),,unreported for arm
+BON21-004,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r6 table headings; no total yield,,unreported
+BON21-004,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column A,,unreported for arm
+BON21-004,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column B,,unreported for arm
+BON21-004,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column C,,unreported for arm
+BON21-004,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column D,,unreported for arm
+BON21-004,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column E,,unreported for arm
+BON21-004,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column F,,unreported for arm
+BON21-004,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column G,,unreported for arm
+BON21-004,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column H,,unreported for arm
+BON21-004,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 column I,,unreported for arm
+BON21-004,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r6 column APAA_C20_over_C18,,unreported for arm
+BON21-004,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r6 column UFA_C20_over_C18,,unreported for arm
+BON21-004,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 E/H missing components,,unavailable
+BON21-005,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r7 Product,Rape seed oil,match
+BON21-005,duration_h,10,REF-0001 S1A tbl1 r7 Cooking time (h),10,match
+BON21-005,temperature_C,270,REF-0001 S1A tbl1 r7 Cooking temperature (°C),270,match
+BON21-005,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r7 Sealed + laboratory methods,yes,condition mapped
+BON21-005,ceramic,yes,REF-0001 S1A tbl1 r7 Pottery amount (mg),100,arm mapped
+BON21-005,ceramic_powder_mg,100,REF-0001 S1A tbl1 r7 arm / Pottery amount (mg),100,match
+BON21-005,feedstock_mg,65,REF-0001 S1A tbl1 r7 approximate product amount (mg),65,match
+BON21-005,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r7 group heading / product,Rape seed oil,project category
+BON21-005,APAA_C18_detected,yes,REF-0001 S1A tbl1 r7 C18 formed,yes,match
+BON21-005,APAA_C20_detected,no,REF-0001 S1A tbl1 r7 C20 formed (powder arm only),no,match
+BON21-005,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r7 table headings; no total yield,,unreported
+BON21-005,A,0.4,REF-0001 S1A tbl1 r7 column A,0.4,match
+BON21-005,B,1.1,REF-0001 S1A tbl1 r7 column B,1.1,match
+BON21-005,C,2.8,REF-0001 S1A tbl1 r7 column C,2.8,match
+BON21-005,D,5.3,REF-0001 S1A tbl1 r7 column D,5.3,match
+BON21-005,E,17.0,REF-0001 S1A tbl1 r7 column E,17.0,match
+BON21-005,F,18.5,REF-0001 S1A tbl1 r7 column F,18.5,match
+BON21-005,G,25.7,REF-0001 S1A tbl1 r7 column G,25.7,match
+BON21-005,H,15.7,REF-0001 S1A tbl1 r7 column H,15.7,match
+BON21-005,I,13.5,REF-0001 S1A tbl1 r7 column I,13.5,match
+BON21-005,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r7 column APAA_C20_over_C18,-,dash in source
+BON21-005,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r7 column UFA_C20_over_C18,-,dash in source
+BON21-005,E_over_H,1.083,REF-0001 S1A tbl1 r7 E (%) / H (%),17.0 / 15.7,derived within 0.0005
+BON21-006,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r7 Product,Rape seed oil,match
+BON21-006,duration_h,10,REF-0001 S1A tbl1 r7 Cooking time (h),10,match
+BON21-006,temperature_C,270,REF-0001 S1A tbl1 r7 Cooking temperature (°C),270,match
+BON21-006,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r7 Sealed + laboratory methods,yes,condition mapped
+BON21-006,ceramic,no,REF-0001 S1A tbl1 r7 without-powder column,without pottery powder,arm mapped
+BON21-006,ceramic_powder_mg,0,REF-0001 S1A tbl1 r7 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-006,feedstock_mg,65,REF-0001 S1A tbl1 r7 approximate product amount (mg),65,match
+BON21-006,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r7 group heading / product,Rape seed oil,project category
+BON21-006,APAA_C18_detected,yes,REF-0001 S1A tbl1 r7 C18 formed without pottery powder,yes,match
+BON21-006,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r7 C20 formed (powder arm only),,unreported for arm
+BON21-006,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r7 table headings; no total yield,,unreported
+BON21-006,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column A,,unreported for arm
+BON21-006,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column B,,unreported for arm
+BON21-006,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column C,,unreported for arm
+BON21-006,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column D,,unreported for arm
+BON21-006,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column E,,unreported for arm
+BON21-006,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column F,,unreported for arm
+BON21-006,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column G,,unreported for arm
+BON21-006,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column H,,unreported for arm
+BON21-006,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 column I,,unreported for arm
+BON21-006,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r7 column APAA_C20_over_C18,,unreported for arm
+BON21-006,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r7 column UFA_C20_over_C18,,unreported for arm
+BON21-006,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 E/H missing components,,unavailable
+BON21-007,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r8 Product,Rape seed oil,match
+BON21-007,duration_h,17,REF-0001 S1A tbl1 r8 Cooking time (h),17,match
+BON21-007,temperature_C,270,REF-0001 S1A tbl1 r8 Cooking temperature (°C),270,match
+BON21-007,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r8 Sealed + laboratory methods,yes,condition mapped
+BON21-007,ceramic,yes,REF-0001 S1A tbl1 r8 Pottery amount (mg),100,arm mapped
+BON21-007,ceramic_powder_mg,100,REF-0001 S1A tbl1 r8 arm / Pottery amount (mg),100,match
+BON21-007,feedstock_mg,65,REF-0001 S1A tbl1 r8 approximate product amount (mg),65,match
+BON21-007,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r8 group heading / product,Rape seed oil,project category
+BON21-007,APAA_C18_detected,yes,REF-0001 S1A tbl1 r8 C18 formed,yes,match
+BON21-007,APAA_C20_detected,no,REF-0001 S1A tbl1 r8 C20 formed (powder arm only),no,match
+BON21-007,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r8 table headings; no total yield,,unreported
+BON21-007,A,0.4,REF-0001 S1A tbl1 r8 column A,0.4,match
+BON21-007,B,1.1,REF-0001 S1A tbl1 r8 column B,1.1,match
+BON21-007,C,2.8,REF-0001 S1A tbl1 r8 column C,2.8,match
+BON21-007,D,5.1,REF-0001 S1A tbl1 r8 column D,5.1,match
+BON21-007,E,16.2,REF-0001 S1A tbl1 r8 column E,16.2,match
+BON21-007,F,18.6,REF-0001 S1A tbl1 r8 column F,18.6,match
+BON21-007,G,26.5,REF-0001 S1A tbl1 r8 column G,26.5,match
+BON21-007,H,16.2,REF-0001 S1A tbl1 r8 column H,16.2,match
+BON21-007,I,13.2,REF-0001 S1A tbl1 r8 column I,13.2,match
+BON21-007,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r8 column APAA_C20_over_C18,-,dash in source
+BON21-007,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r8 column UFA_C20_over_C18,-,dash in source
+BON21-007,E_over_H,1.0,REF-0001 S1A tbl1 r8 E (%) / H (%),16.2 / 16.2,derived within 0.0005
+BON21-008,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r8 Product,Rape seed oil,match
+BON21-008,duration_h,17,REF-0001 S1A tbl1 r8 Cooking time (h),17,match
+BON21-008,temperature_C,270,REF-0001 S1A tbl1 r8 Cooking temperature (°C),270,match
+BON21-008,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r8 Sealed + laboratory methods,yes,condition mapped
+BON21-008,ceramic,no,REF-0001 S1A tbl1 r8 without-powder column,without pottery powder,arm mapped
+BON21-008,ceramic_powder_mg,0,REF-0001 S1A tbl1 r8 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-008,feedstock_mg,65,REF-0001 S1A tbl1 r8 approximate product amount (mg),65,match
+BON21-008,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r8 group heading / product,Rape seed oil,project category
+BON21-008,APAA_C18_detected,yes,REF-0001 S1A tbl1 r8 C18 formed without pottery powder,yes,match
+BON21-008,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r8 C20 formed (powder arm only),,unreported for arm
+BON21-008,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r8 table headings; no total yield,,unreported
+BON21-008,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column A,,unreported for arm
+BON21-008,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column B,,unreported for arm
+BON21-008,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column C,,unreported for arm
+BON21-008,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column D,,unreported for arm
+BON21-008,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column E,,unreported for arm
+BON21-008,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column F,,unreported for arm
+BON21-008,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column G,,unreported for arm
+BON21-008,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column H,,unreported for arm
+BON21-008,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 column I,,unreported for arm
+BON21-008,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r8 column APAA_C20_over_C18,,unreported for arm
+BON21-008,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r8 column UFA_C20_over_C18,,unreported for arm
+BON21-008,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r8 E/H missing components,,unavailable
+BON21-009,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r9 Product,Rape seed oil,match
+BON21-009,duration_h,1,REF-0001 S1A tbl1 r9 Cooking time (h),1,match
+BON21-009,temperature_C,270,REF-0001 S1A tbl1 r9 Cooking temperature (°C),270,match
+BON21-009,atmosphere,air (open tube),REF-0001 S1A tbl1 r9 Sealed + laboratory methods,no,condition mapped
+BON21-009,ceramic,yes,REF-0001 S1A tbl1 r9 Pottery amount (mg),100,arm mapped
+BON21-009,ceramic_powder_mg,100,REF-0001 S1A tbl1 r9 arm / Pottery amount (mg),100,match
+BON21-009,feedstock_mg,65,REF-0001 S1A tbl1 r9 approximate product amount (mg),65,match
+BON21-009,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r9 group heading / product,Rape seed oil,project category
+BON21-009,APAA_C18_detected,yes,REF-0001 S1A tbl1 r9 C18 formed,yes,match
+BON21-009,APAA_C20_detected,no,REF-0001 S1A tbl1 r9 C20 formed (powder arm only),no,match
+BON21-009,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r9 table headings; no total yield,,unreported
+BON21-009,A,0.7,REF-0001 S1A tbl1 r9 column A,0.7,match
+BON21-009,B,1.7,REF-0001 S1A tbl1 r9 column B,1.7,match
+BON21-009,C,3.9,REF-0001 S1A tbl1 r9 column C,3.9,match
+BON21-009,D,5.2,REF-0001 S1A tbl1 r9 column D,5.2,match
+BON21-009,E,20.7,REF-0001 S1A tbl1 r9 column E,20.7,match
+BON21-009,F,27.7,REF-0001 S1A tbl1 r9 column F,27.7,match
+BON21-009,G,19.5,REF-0001 S1A tbl1 r9 column G,19.5,match
+BON21-009,H,12.8,REF-0001 S1A tbl1 r9 column H,12.8,match
+BON21-009,I,7.9,REF-0001 S1A tbl1 r9 column I,7.9,match
+BON21-009,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r9 column APAA_C20_over_C18,,blank in source
+BON21-009,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r9 column UFA_C20_over_C18,,blank in source
+BON21-009,E_over_H,1.617,REF-0001 S1A tbl1 r9 E (%) / H (%),20.7 / 12.8,derived within 0.0005
+BON21-010,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r9 Product,Rape seed oil,match
+BON21-010,duration_h,1,REF-0001 S1A tbl1 r9 Cooking time (h),1,match
+BON21-010,temperature_C,270,REF-0001 S1A tbl1 r9 Cooking temperature (°C),270,match
+BON21-010,atmosphere,air (open tube),REF-0001 S1A tbl1 r9 Sealed + laboratory methods,no,condition mapped
+BON21-010,ceramic,no,REF-0001 S1A tbl1 r9 without-powder column,without pottery powder,arm mapped
+BON21-010,ceramic_powder_mg,0,REF-0001 S1A tbl1 r9 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-010,feedstock_mg,65,REF-0001 S1A tbl1 r9 approximate product amount (mg),65,match
+BON21-010,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r9 group heading / product,Rape seed oil,project category
+BON21-010,APAA_C18_detected,yes,REF-0001 S1A tbl1 r9 C18 formed without pottery powder,yes,match
+BON21-010,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r9 C20 formed (powder arm only),,unreported for arm
+BON21-010,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r9 table headings; no total yield,,unreported
+BON21-010,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column A,,unreported for arm
+BON21-010,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column B,,unreported for arm
+BON21-010,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column C,,unreported for arm
+BON21-010,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column D,,unreported for arm
+BON21-010,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column E,,unreported for arm
+BON21-010,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column F,,unreported for arm
+BON21-010,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column G,,unreported for arm
+BON21-010,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column H,,unreported for arm
+BON21-010,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 column I,,unreported for arm
+BON21-010,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r9 column APAA_C20_over_C18,,unreported for arm
+BON21-010,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r9 column UFA_C20_over_C18,,unreported for arm
+BON21-010,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r9 E/H missing components,,unavailable
+BON21-011,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r10 Product,Rape seed oil,match
+BON21-011,duration_h,5,REF-0001 S1A tbl1 r10 Cooking time (h),5,match
+BON21-011,temperature_C,270,REF-0001 S1A tbl1 r10 Cooking temperature (°C),270,match
+BON21-011,atmosphere,air (open tube),REF-0001 S1A tbl1 r10 Sealed + laboratory methods,no,condition mapped
+BON21-011,ceramic,yes,REF-0001 S1A tbl1 r10 Pottery amount (mg),100,arm mapped
+BON21-011,ceramic_powder_mg,100,REF-0001 S1A tbl1 r10 arm / Pottery amount (mg),100,match
+BON21-011,feedstock_mg,65,REF-0001 S1A tbl1 r10 approximate product amount (mg),65,match
+BON21-011,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r10 group heading / product,Rape seed oil,project category
+BON21-011,APAA_C18_detected,yes,REF-0001 S1A tbl1 r10 C18 formed,yes,match
+BON21-011,APAA_C20_detected,no,REF-0001 S1A tbl1 r10 C20 formed (powder arm only),no,match
+BON21-011,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r10 table headings; no total yield,,unreported
+BON21-011,A,1.2,REF-0001 S1A tbl1 r10 column A,1.2,match
+BON21-011,B,2.8,REF-0001 S1A tbl1 r10 column B,2.8,match
+BON21-011,C,4.4,REF-0001 S1A tbl1 r10 column C,4.4,match
+BON21-011,D,8.4,REF-0001 S1A tbl1 r10 column D,8.4,match
+BON21-011,E,22.2,REF-0001 S1A tbl1 r10 column E,22.2,match
+BON21-011,F,25.6,REF-0001 S1A tbl1 r10 column F,25.6,match
+BON21-011,G,16.5,REF-0001 S1A tbl1 r10 column G,16.5,match
+BON21-011,H,10.5,REF-0001 S1A tbl1 r10 column H,10.5,match
+BON21-011,I,8.4,REF-0001 S1A tbl1 r10 column I,8.4,match
+BON21-011,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r10 column APAA_C20_over_C18,-,dash in source
+BON21-011,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r10 column UFA_C20_over_C18,-,dash in source
+BON21-011,E_over_H,2.114,REF-0001 S1A tbl1 r10 E (%) / H (%),22.2 / 10.5,derived within 0.0005
+BON21-012,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r10 Product,Rape seed oil,match
+BON21-012,duration_h,5,REF-0001 S1A tbl1 r10 Cooking time (h),5,match
+BON21-012,temperature_C,270,REF-0001 S1A tbl1 r10 Cooking temperature (°C),270,match
+BON21-012,atmosphere,air (open tube),REF-0001 S1A tbl1 r10 Sealed + laboratory methods,no,condition mapped
+BON21-012,ceramic,no,REF-0001 S1A tbl1 r10 without-powder column,without pottery powder,arm mapped
+BON21-012,ceramic_powder_mg,0,REF-0001 S1A tbl1 r10 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-012,feedstock_mg,65,REF-0001 S1A tbl1 r10 approximate product amount (mg),65,match
+BON21-012,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r10 group heading / product,Rape seed oil,project category
+BON21-012,APAA_C18_detected,yes,REF-0001 S1A tbl1 r10 C18 formed without pottery powder,yes,match
+BON21-012,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r10 C20 formed (powder arm only),,unreported for arm
+BON21-012,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r10 table headings; no total yield,,unreported
+BON21-012,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column A,,unreported for arm
+BON21-012,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column B,,unreported for arm
+BON21-012,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column C,,unreported for arm
+BON21-012,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column D,,unreported for arm
+BON21-012,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column E,,unreported for arm
+BON21-012,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column F,,unreported for arm
+BON21-012,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column G,,unreported for arm
+BON21-012,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column H,,unreported for arm
+BON21-012,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 column I,,unreported for arm
+BON21-012,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r10 column APAA_C20_over_C18,,unreported for arm
+BON21-012,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r10 column UFA_C20_over_C18,,unreported for arm
+BON21-012,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r10 E/H missing components,,unavailable
+BON21-013,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r11 Product,Rape seed oil,match
+BON21-013,duration_h,5,REF-0001 S1A tbl1 r11 Cooking time (h),5,match
+BON21-013,temperature_C,250,REF-0001 S1A tbl1 r11 Cooking temperature (°C),250,match
+BON21-013,atmosphere,air (open tube),REF-0001 S1A tbl1 r11 Sealed + laboratory methods,no,condition mapped
+BON21-013,ceramic,yes,REF-0001 S1A tbl1 r11 Pottery amount (mg),100,arm mapped
+BON21-013,ceramic_powder_mg,100,REF-0001 S1A tbl1 r11 arm / Pottery amount (mg),100,match
+BON21-013,feedstock_mg,65,REF-0001 S1A tbl1 r11 approximate product amount (mg),65,match
+BON21-013,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r11 group heading / product,Rape seed oil,project category
+BON21-013,APAA_C18_detected,yes,REF-0001 S1A tbl1 r11 C18 formed,yes,match
+BON21-013,APAA_C20_detected,no,REF-0001 S1A tbl1 r11 C20 formed (powder arm only),no,match
+BON21-013,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r11 table headings; no total yield,,unreported
+BON21-013,A,0.8,REF-0001 S1A tbl1 r11 column A,0.8,match
+BON21-013,B,2.4,REF-0001 S1A tbl1 r11 column B,2.4,match
+BON21-013,C,3.5,REF-0001 S1A tbl1 r11 column C,3.5,match
+BON21-013,D,6.3,REF-0001 S1A tbl1 r11 column D,6.3,match
+BON21-013,E,26.0,REF-0001 S1A tbl1 r11 column E,26.0,match
+BON21-013,F,31.3,REF-0001 S1A tbl1 r11 column F,31.3,match
+BON21-013,G,12.8,REF-0001 S1A tbl1 r11 column G,12.8,match
+BON21-013,H,10.1,REF-0001 S1A tbl1 r11 column H,10.1,match
+BON21-013,I,6.9,REF-0001 S1A tbl1 r11 column I,6.9,match
+BON21-013,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r11 column APAA_C20_over_C18,-,dash in source
+BON21-013,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r11 column UFA_C20_over_C18,-,dash in source
+BON21-013,E_over_H,2.574,REF-0001 S1A tbl1 r11 E (%) / H (%),26.0 / 10.1,derived within 0.0005
+BON21-014,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r11 Product,Rape seed oil,match
+BON21-014,duration_h,5,REF-0001 S1A tbl1 r11 Cooking time (h),5,match
+BON21-014,temperature_C,250,REF-0001 S1A tbl1 r11 Cooking temperature (°C),250,match
+BON21-014,atmosphere,air (open tube),REF-0001 S1A tbl1 r11 Sealed + laboratory methods,no,condition mapped
+BON21-014,ceramic,no,REF-0001 S1A tbl1 r11 without-powder column,without pottery powder,arm mapped
+BON21-014,ceramic_powder_mg,0,REF-0001 S1A tbl1 r11 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-014,feedstock_mg,65,REF-0001 S1A tbl1 r11 approximate product amount (mg),65,match
+BON21-014,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r11 group heading / product,Rape seed oil,project category
+BON21-014,APAA_C18_detected,yes,REF-0001 S1A tbl1 r11 C18 formed without pottery powder,yes,match
+BON21-014,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r11 C20 formed (powder arm only),,unreported for arm
+BON21-014,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r11 table headings; no total yield,,unreported
+BON21-014,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column A,,unreported for arm
+BON21-014,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column B,,unreported for arm
+BON21-014,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column C,,unreported for arm
+BON21-014,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column D,,unreported for arm
+BON21-014,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column E,,unreported for arm
+BON21-014,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column F,,unreported for arm
+BON21-014,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column G,,unreported for arm
+BON21-014,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column H,,unreported for arm
+BON21-014,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 column I,,unreported for arm
+BON21-014,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r11 column APAA_C20_over_C18,,unreported for arm
+BON21-014,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r11 column UFA_C20_over_C18,,unreported for arm
+BON21-014,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r11 E/H missing components,,unavailable
+BON21-015,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r12 Product,Rape seed oil,match
+BON21-015,duration_h,5,REF-0001 S1A tbl1 r12 Cooking time (h),5,match
+BON21-015,temperature_C,200,REF-0001 S1A tbl1 r12 Cooking temperature (°C),200,match
+BON21-015,atmosphere,air (open tube),REF-0001 S1A tbl1 r12 Sealed + laboratory methods,no,condition mapped
+BON21-015,ceramic,yes,REF-0001 S1A tbl1 r12 Pottery amount (mg),100,arm mapped
+BON21-015,ceramic_powder_mg,100,REF-0001 S1A tbl1 r12 arm / Pottery amount (mg),100,match
+BON21-015,feedstock_mg,65,REF-0001 S1A tbl1 r12 approximate product amount (mg),65,match
+BON21-015,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r12 group heading / product,Rape seed oil,project category
+BON21-015,APAA_C18_detected,yes,REF-0001 S1A tbl1 r12 C18 formed,yes,match
+BON21-015,APAA_C20_detected,no,REF-0001 S1A tbl1 r12 C20 formed (powder arm only),no,match
+BON21-015,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r12 table headings; no total yield,,unreported
+BON21-015,A,0.0,REF-0001 S1A tbl1 r12 column A,0.0,match
+BON21-015,B,0.9,REF-0001 S1A tbl1 r12 column B,0.9,match
+BON21-015,C,3.2,REF-0001 S1A tbl1 r12 column C,3.2,match
+BON21-015,D,5.1,REF-0001 S1A tbl1 r12 column D,5.1,match
+BON21-015,E,34.6,REF-0001 S1A tbl1 r12 column E,34.6,match
+BON21-015,F,37.4,REF-0001 S1A tbl1 r12 column F,37.4,match
+BON21-015,G,10.2,REF-0001 S1A tbl1 r12 column G,10.2,match
+BON21-015,H,5.1,REF-0001 S1A tbl1 r12 column H,5.1,match
+BON21-015,I,3.5,REF-0001 S1A tbl1 r12 column I,3.5,match
+BON21-015,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r12 column APAA_C20_over_C18,-,dash in source
+BON21-015,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r12 column UFA_C20_over_C18,-,dash in source
+BON21-015,E_over_H,6.784,REF-0001 S1A tbl1 r12 E (%) / H (%),34.6 / 5.1,derived within 0.0005
+BON21-016,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r12 Product,Rape seed oil,match
+BON21-016,duration_h,5,REF-0001 S1A tbl1 r12 Cooking time (h),5,match
+BON21-016,temperature_C,200,REF-0001 S1A tbl1 r12 Cooking temperature (°C),200,match
+BON21-016,atmosphere,air (open tube),REF-0001 S1A tbl1 r12 Sealed + laboratory methods,no,condition mapped
+BON21-016,ceramic,no,REF-0001 S1A tbl1 r12 without-powder column,without pottery powder,arm mapped
+BON21-016,ceramic_powder_mg,0,REF-0001 S1A tbl1 r12 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-016,feedstock_mg,65,REF-0001 S1A tbl1 r12 approximate product amount (mg),65,match
+BON21-016,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r12 group heading / product,Rape seed oil,project category
+BON21-016,APAA_C18_detected,yes,REF-0001 S1A tbl1 r12 C18 formed without pottery powder,yes,match
+BON21-016,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r12 C20 formed (powder arm only),,unreported for arm
+BON21-016,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r12 table headings; no total yield,,unreported
+BON21-016,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column A,,unreported for arm
+BON21-016,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column B,,unreported for arm
+BON21-016,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column C,,unreported for arm
+BON21-016,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column D,,unreported for arm
+BON21-016,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column E,,unreported for arm
+BON21-016,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column F,,unreported for arm
+BON21-016,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column G,,unreported for arm
+BON21-016,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column H,,unreported for arm
+BON21-016,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 column I,,unreported for arm
+BON21-016,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r12 column APAA_C20_over_C18,,unreported for arm
+BON21-016,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r12 column UFA_C20_over_C18,,unreported for arm
+BON21-016,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r12 E/H missing components,,unavailable
+BON21-017,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r13 Product,Rape seed oil,match
+BON21-017,duration_h,5,REF-0001 S1A tbl1 r13 Cooking time (h),5,match
+BON21-017,temperature_C,150,REF-0001 S1A tbl1 r13 Cooking temperature (°C),150,match
+BON21-017,atmosphere,air (open tube),REF-0001 S1A tbl1 r13 Sealed + laboratory methods,no,condition mapped
+BON21-017,ceramic,yes,REF-0001 S1A tbl1 r13 Pottery amount (mg),100,arm mapped
+BON21-017,ceramic_powder_mg,100,REF-0001 S1A tbl1 r13 arm / Pottery amount (mg),100,match
+BON21-017,feedstock_mg,65,REF-0001 S1A tbl1 r13 approximate product amount (mg),65,match
+BON21-017,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r13 group heading / product,Rape seed oil,project category
+BON21-017,APAA_C18_detected,no,REF-0001 S1A tbl1 r13 C18 formed,no,match
+BON21-017,APAA_C20_detected,no,REF-0001 S1A tbl1 r13 C20 formed (powder arm only),no,match
+BON21-017,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r13 table headings; no total yield,,unreported
+BON21-017,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column A,-,dash in source
+BON21-017,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column B,-,dash in source
+BON21-017,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column C,-,dash in source
+BON21-017,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column D,-,dash in source
+BON21-017,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column E,-,dash in source
+BON21-017,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column F,-,dash in source
+BON21-017,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column G,-,dash in source
+BON21-017,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column H,-,dash in source
+BON21-017,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column I,-,dash in source
+BON21-017,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column APAA_C20_over_C18,-,dash in source
+BON21-017,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column UFA_C20_over_C18,-,dash in source
+BON21-017,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 E/H missing components,,unavailable
+BON21-018,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r13 Product,Rape seed oil,match
+BON21-018,duration_h,5,REF-0001 S1A tbl1 r13 Cooking time (h),5,match
+BON21-018,temperature_C,150,REF-0001 S1A tbl1 r13 Cooking temperature (°C),150,match
+BON21-018,atmosphere,air (open tube),REF-0001 S1A tbl1 r13 Sealed + laboratory methods,no,condition mapped
+BON21-018,ceramic,no,REF-0001 S1A tbl1 r13 without-powder column,without pottery powder,arm mapped
+BON21-018,ceramic_powder_mg,0,REF-0001 S1A tbl1 r13 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-018,feedstock_mg,65,REF-0001 S1A tbl1 r13 approximate product amount (mg),65,match
+BON21-018,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r13 group heading / product,Rape seed oil,project category
+BON21-018,APAA_C18_detected,no,REF-0001 S1A tbl1 r13 C18 formed without pottery powder,no,match
+BON21-018,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r13 C20 formed (powder arm only),,unreported for arm
+BON21-018,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r13 table headings; no total yield,,unreported
+BON21-018,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column A,,unreported for arm
+BON21-018,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column B,,unreported for arm
+BON21-018,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column C,,unreported for arm
+BON21-018,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column D,,unreported for arm
+BON21-018,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column E,,unreported for arm
+BON21-018,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column F,,unreported for arm
+BON21-018,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column G,,unreported for arm
+BON21-018,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column H,,unreported for arm
+BON21-018,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column I,,unreported for arm
+BON21-018,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column APAA_C20_over_C18,,unreported for arm
+BON21-018,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 column UFA_C20_over_C18,,unreported for arm
+BON21-018,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r13 E/H missing components,,unavailable
+BON21-019,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r14 Product,Rape seed oil,match
+BON21-019,duration_h,5,REF-0001 S1A tbl1 r14 Cooking time (h),5,match
+BON21-019,temperature_C,100,REF-0001 S1A tbl1 r14 Cooking temperature (°C),100,match
+BON21-019,atmosphere,air (open tube),REF-0001 S1A tbl1 r14 Sealed + laboratory methods,no,condition mapped
+BON21-019,ceramic,yes,REF-0001 S1A tbl1 r14 Pottery amount (mg),100,arm mapped
+BON21-019,ceramic_powder_mg,100,REF-0001 S1A tbl1 r14 arm / Pottery amount (mg),100,match
+BON21-019,feedstock_mg,65,REF-0001 S1A tbl1 r14 approximate product amount (mg),65,match
+BON21-019,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r14 group heading / product,Rape seed oil,project category
+BON21-019,APAA_C18_detected,no,REF-0001 S1A tbl1 r14 C18 formed,no,match
+BON21-019,APAA_C20_detected,no,REF-0001 S1A tbl1 r14 C20 formed (powder arm only),no,match
+BON21-019,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r14 table headings; no total yield,,unreported
+BON21-019,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column A,-,dash in source
+BON21-019,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column B,-,dash in source
+BON21-019,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column C,-,dash in source
+BON21-019,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column D,-,dash in source
+BON21-019,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column E,-,dash in source
+BON21-019,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column F,-,dash in source
+BON21-019,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column G,-,dash in source
+BON21-019,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column H,-,dash in source
+BON21-019,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column I,-,dash in source
+BON21-019,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column APAA_C20_over_C18,-,dash in source
+BON21-019,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column UFA_C20_over_C18,-,dash in source
+BON21-019,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 E/H missing components,,unavailable
+BON21-020,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r14 Product,Rape seed oil,match
+BON21-020,duration_h,5,REF-0001 S1A tbl1 r14 Cooking time (h),5,match
+BON21-020,temperature_C,100,REF-0001 S1A tbl1 r14 Cooking temperature (°C),100,match
+BON21-020,atmosphere,air (open tube),REF-0001 S1A tbl1 r14 Sealed + laboratory methods,no,condition mapped
+BON21-020,ceramic,no,REF-0001 S1A tbl1 r14 without-powder column,without pottery powder,arm mapped
+BON21-020,ceramic_powder_mg,0,REF-0001 S1A tbl1 r14 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-020,feedstock_mg,65,REF-0001 S1A tbl1 r14 approximate product amount (mg),65,match
+BON21-020,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r14 group heading / product,Rape seed oil,project category
+BON21-020,APAA_C18_detected,no,REF-0001 S1A tbl1 r14 C18 formed without pottery powder,no,match
+BON21-020,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r14 C20 formed (powder arm only),,unreported for arm
+BON21-020,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r14 table headings; no total yield,,unreported
+BON21-020,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column A,,unreported for arm
+BON21-020,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column B,,unreported for arm
+BON21-020,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column C,,unreported for arm
+BON21-020,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column D,,unreported for arm
+BON21-020,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column E,,unreported for arm
+BON21-020,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column F,,unreported for arm
+BON21-020,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column G,,unreported for arm
+BON21-020,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column H,,unreported for arm
+BON21-020,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column I,,unreported for arm
+BON21-020,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column APAA_C20_over_C18,,unreported for arm
+BON21-020,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 column UFA_C20_over_C18,,unreported for arm
+BON21-020,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r14 E/H missing components,,unavailable
+BON21-021,precursor_feedstock,C18:0,REF-0001 S1A tbl1 r15 Product,C18:0,match
+BON21-021,duration_h,5,REF-0001 S1A tbl1 r15 Cooking time (h),5,match
+BON21-021,temperature_C,270,REF-0001 S1A tbl1 r15 Cooking temperature (°C),270,match
+BON21-021,atmosphere,air (open tube),REF-0001 S1A tbl1 r15 Sealed + laboratory methods,no,condition mapped
+BON21-021,ceramic,yes,REF-0001 S1A tbl1 r15 Pottery amount (mg),100,arm mapped
+BON21-021,ceramic_powder_mg,100,REF-0001 S1A tbl1 r15 arm / Pottery amount (mg),100,match
+BON21-021,feedstock_mg,65,REF-0001 S1A tbl1 r15 approximate product amount; main Table 1 data row 11,S1A 65 mg | Table 1 20 mg,source conflict
+BON21-021,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r15 group heading / product,C18:0,project category
+BON21-021,APAA_C18_detected,no,REF-0001 S1A tbl1 r15 C18 formed,no,match
+BON21-021,APAA_C20_detected,no,REF-0001 S1A tbl1 r15 C20 formed (powder arm only),no,match
+BON21-021,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r15 table headings; no total yield,,unreported
+BON21-021,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column A,-,dash in source
+BON21-021,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column B,-,dash in source
+BON21-021,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column C,-,dash in source
+BON21-021,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column D,-,dash in source
+BON21-021,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column E,-,dash in source
+BON21-021,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column F,-,dash in source
+BON21-021,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column G,-,dash in source
+BON21-021,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column H,-,dash in source
+BON21-021,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column I,-,dash in source
+BON21-021,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column APAA_C20_over_C18,-,dash in source
+BON21-021,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column UFA_C20_over_C18,-,dash in source
+BON21-021,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 E/H missing components,,unavailable
+BON21-022,precursor_feedstock,C18:0,REF-0001 S1A tbl1 r15 Product,C18:0,match
+BON21-022,duration_h,5,REF-0001 S1A tbl1 r15 Cooking time (h),5,match
+BON21-022,temperature_C,270,REF-0001 S1A tbl1 r15 Cooking temperature (°C),270,match
+BON21-022,atmosphere,air (open tube),REF-0001 S1A tbl1 r15 Sealed + laboratory methods,no,condition mapped
+BON21-022,ceramic,no,REF-0001 S1A tbl1 r15 without-powder column,without pottery powder,arm mapped
+BON21-022,ceramic_powder_mg,0,REF-0001 S1A tbl1 r15 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-022,feedstock_mg,65,REF-0001 S1A tbl1 r15 approximate product amount; main Table 1 data row 11,S1A 65 mg | Table 1 20 mg,source conflict
+BON21-022,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r15 group heading / product,C18:0,project category
+BON21-022,APAA_C18_detected,no,REF-0001 S1A tbl1 r15 C18 formed without pottery powder,no,match
+BON21-022,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r15 C20 formed (powder arm only),,unreported for arm
+BON21-022,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r15 table headings; no total yield,,unreported
+BON21-022,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column A,,unreported for arm
+BON21-022,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column B,,unreported for arm
+BON21-022,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column C,,unreported for arm
+BON21-022,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column D,,unreported for arm
+BON21-022,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column E,,unreported for arm
+BON21-022,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column F,,unreported for arm
+BON21-022,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column G,,unreported for arm
+BON21-022,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column H,,unreported for arm
+BON21-022,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column I,,unreported for arm
+BON21-022,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column APAA_C20_over_C18,,unreported for arm
+BON21-022,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 column UFA_C20_over_C18,,unreported for arm
+BON21-022,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r15 E/H missing components,,unavailable
+BON21-023,precursor_feedstock,C18:0,REF-0001 S1A tbl1 r16 Product,C18:0,match
+BON21-023,duration_h,5,REF-0001 S1A tbl1 r16 Cooking time (h),5,match
+BON21-023,temperature_C,270,REF-0001 S1A tbl1 r16 Cooking temperature (°C),270,match
+BON21-023,atmosphere,air (open tube),REF-0001 S1A tbl1 r16 Sealed + laboratory methods,no,condition mapped
+BON21-023,ceramic,yes,REF-0001 S1A tbl1 r16 Pottery amount (mg),100,arm mapped
+BON21-023,ceramic_powder_mg,100,REF-0001 S1A tbl1 r16 arm / Pottery amount (mg),100,match
+BON21-023,feedstock_mg,65,REF-0001 S1A tbl1 r16 approximate product amount; main Table 1 data row 12,S1A 65 mg | Table 1 20 mg,source conflict
+BON21-023,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r16 group heading / product,C18:0,project category
+BON21-023,APAA_C18_detected,no,REF-0001 S1A tbl1 r16 C18 formed,no,match
+BON21-023,APAA_C20_detected,no,REF-0001 S1A tbl1 r16 C20 formed (powder arm only),no,match
+BON21-023,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r16 table headings; no total yield,,unreported
+BON21-023,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column A,-,dash in source
+BON21-023,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column B,-,dash in source
+BON21-023,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column C,-,dash in source
+BON21-023,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column D,-,dash in source
+BON21-023,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column E,-,dash in source
+BON21-023,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column F,-,dash in source
+BON21-023,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column G,-,dash in source
+BON21-023,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column H,-,dash in source
+BON21-023,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column I,-,dash in source
+BON21-023,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column APAA_C20_over_C18,-,dash in source
+BON21-023,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column UFA_C20_over_C18,-,dash in source
+BON21-023,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 E/H missing components,,unavailable
+BON21-024,precursor_feedstock,C18:0,REF-0001 S1A tbl1 r16 Product,C18:0,match
+BON21-024,duration_h,5,REF-0001 S1A tbl1 r16 Cooking time (h),5,match
+BON21-024,temperature_C,270,REF-0001 S1A tbl1 r16 Cooking temperature (°C),270,match
+BON21-024,atmosphere,air (open tube),REF-0001 S1A tbl1 r16 Sealed + laboratory methods,no,condition mapped
+BON21-024,ceramic,no,REF-0001 S1A tbl1 r16 without-powder column,without pottery powder,arm mapped
+BON21-024,ceramic_powder_mg,0,REF-0001 S1A tbl1 r16 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-024,feedstock_mg,65,REF-0001 S1A tbl1 r16 approximate product amount; main Table 1 data row 12,S1A 65 mg | Table 1 20 mg,source conflict
+BON21-024,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r16 group heading / product,C18:0,project category
+BON21-024,APAA_C18_detected,no,REF-0001 S1A tbl1 r16 C18 formed without pottery powder,no,match
+BON21-024,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r16 C20 formed (powder arm only),,unreported for arm
+BON21-024,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r16 table headings; no total yield,,unreported
+BON21-024,A,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column A,,unreported for arm
+BON21-024,B,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column B,,unreported for arm
+BON21-024,C,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column C,,unreported for arm
+BON21-024,D,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column D,,unreported for arm
+BON21-024,E,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column E,,unreported for arm
+BON21-024,F,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column F,,unreported for arm
+BON21-024,G,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column G,,unreported for arm
+BON21-024,H,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column H,,unreported for arm
+BON21-024,I,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column I,,unreported for arm
+BON21-024,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column APAA_C20_over_C18,,unreported for arm
+BON21-024,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 column UFA_C20_over_C18,,unreported for arm
+BON21-024,E_over_H,NOT_APPLICABLE,REF-0001 S1A tbl1 r16 E/H missing components,,unavailable
+BON21-025,precursor_feedstock,C18:1,REF-0001 S1A tbl1 r17 Product,C18:1 ,match
+BON21-025,duration_h,5,REF-0001 S1A tbl1 r17 Cooking time (h),5,match
+BON21-025,temperature_C,270,REF-0001 S1A tbl1 r17 Cooking temperature (°C),270,match
+BON21-025,atmosphere,air (open tube),REF-0001 S1A tbl1 r17 Sealed + laboratory methods,no,condition mapped
+BON21-025,ceramic,yes,REF-0001 S1A tbl1 r17 Pottery amount (mg),100,arm mapped
+BON21-025,ceramic_powder_mg,100,REF-0001 S1A tbl1 r17 arm / Pottery amount (mg),100,match
+BON21-025,feedstock_mg,20,REF-0001 S1A tbl1 r17 approximate product amount (mg),20,match
+BON21-025,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r17 group heading / product,C18:1 ,project category
+BON21-025,APAA_C18_detected,yes,REF-0001 S1A tbl1 r17 C18 formed,yes,match
+BON21-025,APAA_C20_detected,no,REF-0001 S1A tbl1 r17 C20 formed (powder arm only),no,match
+BON21-025,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r17 table headings; no total yield,,unreported
+BON21-025,A,2.3,REF-0001 S1A tbl1 r17 column A,2.3,match
+BON21-025,B,7.1,REF-0001 S1A tbl1 r17 column B,7.1,match
+BON21-025,C,14.2,REF-0001 S1A tbl1 r17 column C,14.2,match
+BON21-025,D,21.6,REF-0001 S1A tbl1 r17 column D,21.6,match
+BON21-025,E,22.0,REF-0001 S1A tbl1 r17 column E,22.0,match
+BON21-025,F,14.1,REF-0001 S1A tbl1 r17 column F,14.1,match
+BON21-025,G,8.5,REF-0001 S1A tbl1 r17 column G,8.5,match
+BON21-025,H,4.9,REF-0001 S1A tbl1 r17 column H,4.9,match
+BON21-025,I,5.3,REF-0001 S1A tbl1 r17 column I,5.3,match
+BON21-025,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r17 column APAA_C20_over_C18,-,dash in source
+BON21-025,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r17 column UFA_C20_over_C18,-,dash in source
+BON21-025,E_over_H,4.49,REF-0001 S1A tbl1 r17 E (%) / H (%),22.0 / 4.9,derived within 0.0005
+BON21-026,precursor_feedstock,C18:1,REF-0001 S1A tbl1 r17 Product,C18:1 ,match
+BON21-026,duration_h,5,REF-0001 S1A tbl1 r17 Cooking time (h),5,match
+BON21-026,temperature_C,270,REF-0001 S1A tbl1 r17 Cooking temperature (°C),270,match
+BON21-026,atmosphere,air (open tube),REF-0001 S1A tbl1 r17 Sealed + laboratory methods,no,condition mapped
+BON21-026,ceramic,no,REF-0001 S1A tbl1 r17 without-powder column,without pottery powder,arm mapped
+BON21-026,ceramic_powder_mg,0,REF-0001 S1A tbl1 r17 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-026,feedstock_mg,20,REF-0001 S1A tbl1 r17 approximate product amount (mg),20,match
+BON21-026,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r17 group heading / product,C18:1 ,project category
+BON21-026,APAA_C18_detected,yes,REF-0001 S1A tbl1 r17 C18 formed without pottery powder,yes,match
+BON21-026,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r17 C20 formed (powder arm only),,unreported for arm
+BON21-026,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r17 table headings; no total yield,,unreported
+BON21-026,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column A,,unreported for arm
+BON21-026,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column B,,unreported for arm
+BON21-026,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column C,,unreported for arm
+BON21-026,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column D,,unreported for arm
+BON21-026,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column E,,unreported for arm
+BON21-026,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column F,,unreported for arm
+BON21-026,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column G,,unreported for arm
+BON21-026,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column H,,unreported for arm
+BON21-026,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 column I,,unreported for arm
+BON21-026,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r17 column APAA_C20_over_C18,,unreported for arm
+BON21-026,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r17 column UFA_C20_over_C18,,unreported for arm
+BON21-026,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r17 E/H missing components,,unavailable
+BON21-027,precursor_feedstock,C18:1,REF-0001 S1A tbl1 r18 Product,C18:1 ,match
+BON21-027,duration_h,5,REF-0001 S1A tbl1 r18 Cooking time (h),5,match
+BON21-027,temperature_C,270,REF-0001 S1A tbl1 r18 Cooking temperature (°C),270,match
+BON21-027,atmosphere,air (open tube),REF-0001 S1A tbl1 r18 Sealed + laboratory methods,no,condition mapped
+BON21-027,ceramic,yes,REF-0001 S1A tbl1 r18 Pottery amount (mg),100,arm mapped
+BON21-027,ceramic_powder_mg,100,REF-0001 S1A tbl1 r18 arm / Pottery amount (mg),100,match
+BON21-027,feedstock_mg,20,REF-0001 S1A tbl1 r18 approximate product amount (mg),20,match
+BON21-027,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r18 group heading / product,C18:1 ,project category
+BON21-027,APAA_C18_detected,yes,REF-0001 S1A tbl1 r18 C18 formed,yes,match
+BON21-027,APAA_C20_detected,no,REF-0001 S1A tbl1 r18 C20 formed (powder arm only),no,match
+BON21-027,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r18 table headings; no total yield,,unreported
+BON21-027,A,2.9,REF-0001 S1A tbl1 r18 column A,2.9,match
+BON21-027,B,7.8,REF-0001 S1A tbl1 r18 column B,7.8,match
+BON21-027,C,14.2,REF-0001 S1A tbl1 r18 column C,14.2,match
+BON21-027,D,20.9,REF-0001 S1A tbl1 r18 column D,20.9,match
+BON21-027,E,21.9,REF-0001 S1A tbl1 r18 column E,21.9,match
+BON21-027,F,13.7,REF-0001 S1A tbl1 r18 column F,13.7,match
+BON21-027,G,9.2,REF-0001 S1A tbl1 r18 column G,9.2,match
+BON21-027,H,4.2,REF-0001 S1A tbl1 r18 column H,4.2,match
+BON21-027,I,5.2,REF-0001 S1A tbl1 r18 column I,5.2,match
+BON21-027,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r18 column APAA_C20_over_C18,-,dash in source
+BON21-027,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r18 column UFA_C20_over_C18,-,dash in source
+BON21-027,E_over_H,5.214,REF-0001 S1A tbl1 r18 E (%) / H (%),21.9 / 4.2,derived within 0.0005
+BON21-028,precursor_feedstock,C18:1,REF-0001 S1A tbl1 r18 Product,C18:1 ,match
+BON21-028,duration_h,5,REF-0001 S1A tbl1 r18 Cooking time (h),5,match
+BON21-028,temperature_C,270,REF-0001 S1A tbl1 r18 Cooking temperature (°C),270,match
+BON21-028,atmosphere,air (open tube),REF-0001 S1A tbl1 r18 Sealed + laboratory methods,no,condition mapped
+BON21-028,ceramic,no,REF-0001 S1A tbl1 r18 without-powder column,without pottery powder,arm mapped
+BON21-028,ceramic_powder_mg,0,REF-0001 S1A tbl1 r18 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-028,feedstock_mg,20,REF-0001 S1A tbl1 r18 approximate product amount (mg),20,match
+BON21-028,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r18 group heading / product,C18:1 ,project category
+BON21-028,APAA_C18_detected,yes,REF-0001 S1A tbl1 r18 C18 formed without pottery powder,yes,match
+BON21-028,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r18 C20 formed (powder arm only),,unreported for arm
+BON21-028,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r18 table headings; no total yield,,unreported
+BON21-028,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column A,,unreported for arm
+BON21-028,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column B,,unreported for arm
+BON21-028,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column C,,unreported for arm
+BON21-028,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column D,,unreported for arm
+BON21-028,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column E,,unreported for arm
+BON21-028,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column F,,unreported for arm
+BON21-028,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column G,,unreported for arm
+BON21-028,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column H,,unreported for arm
+BON21-028,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 column I,,unreported for arm
+BON21-028,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r18 column APAA_C20_over_C18,,unreported for arm
+BON21-028,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r18 column UFA_C20_over_C18,,unreported for arm
+BON21-028,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r18 E/H missing components,,unavailable
+BON21-029,precursor_feedstock,C18:2,REF-0001 S1A tbl1 r19 Product,C18:2,match
+BON21-029,duration_h,5,REF-0001 S1A tbl1 r19 Cooking time (h),5,match
+BON21-029,temperature_C,270,REF-0001 S1A tbl1 r19 Cooking temperature (°C),270,match
+BON21-029,atmosphere,air (open tube),REF-0001 S1A tbl1 r19 Sealed + laboratory methods,no,condition mapped
+BON21-029,ceramic,yes,REF-0001 S1A tbl1 r19 Pottery amount (mg),100,arm mapped
+BON21-029,ceramic_powder_mg,100,REF-0001 S1A tbl1 r19 arm / Pottery amount (mg),100,match
+BON21-029,feedstock_mg,20,REF-0001 S1A tbl1 r19 approximate product amount (mg),20,match
+BON21-029,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r19 group heading / product,C18:2,project category
+BON21-029,APAA_C18_detected,yes,REF-0001 S1A tbl1 r19 C18 formed,yes,match
+BON21-029,APAA_C20_detected,no,REF-0001 S1A tbl1 r19 C20 formed (powder arm only),no,match
+BON21-029,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r19 table headings; no total yield,,unreported
+BON21-029,A,0.5,REF-0001 S1A tbl1 r19 column A,0.5,match
+BON21-029,B,1.3,REF-0001 S1A tbl1 r19 column B,1.3,match
+BON21-029,C,2.3,REF-0001 S1A tbl1 r19 column C,2.3,match
+BON21-029,D,6.5,REF-0001 S1A tbl1 r19 column D,6.5,match
+BON21-029,E,34.8,REF-0001 S1A tbl1 r19 column E,34.8,match
+BON21-029,F,37.7,REF-0001 S1A tbl1 r19 column F,37.7,match
+BON21-029,G,9.0,REF-0001 S1A tbl1 r19 column G,9.0,match
+BON21-029,H,3.6,REF-0001 S1A tbl1 r19 column H,3.6,match
+BON21-029,I,4.3,REF-0001 S1A tbl1 r19 column I,4.3,match
+BON21-029,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r19 column APAA_C20_over_C18,-,dash in source
+BON21-029,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r19 column UFA_C20_over_C18,-,dash in source
+BON21-029,E_over_H,9.667,REF-0001 S1A tbl1 r19 E (%) / H (%),34.8 / 3.6,derived within 0.0005
+BON21-030,precursor_feedstock,C18:2,REF-0001 S1A tbl1 r19 Product,C18:2,match
+BON21-030,duration_h,5,REF-0001 S1A tbl1 r19 Cooking time (h),5,match
+BON21-030,temperature_C,270,REF-0001 S1A tbl1 r19 Cooking temperature (°C),270,match
+BON21-030,atmosphere,air (open tube),REF-0001 S1A tbl1 r19 Sealed + laboratory methods,no,condition mapped
+BON21-030,ceramic,no,REF-0001 S1A tbl1 r19 without-powder column,without pottery powder,arm mapped
+BON21-030,ceramic_powder_mg,0,REF-0001 S1A tbl1 r19 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-030,feedstock_mg,20,REF-0001 S1A tbl1 r19 approximate product amount (mg),20,match
+BON21-030,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r19 group heading / product,C18:2,project category
+BON21-030,APAA_C18_detected,yes,REF-0001 S1A tbl1 r19 C18 formed without pottery powder,yes,match
+BON21-030,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r19 C20 formed (powder arm only),,unreported for arm
+BON21-030,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r19 table headings; no total yield,,unreported
+BON21-030,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column A,,unreported for arm
+BON21-030,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column B,,unreported for arm
+BON21-030,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column C,,unreported for arm
+BON21-030,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column D,,unreported for arm
+BON21-030,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column E,,unreported for arm
+BON21-030,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column F,,unreported for arm
+BON21-030,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column G,,unreported for arm
+BON21-030,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column H,,unreported for arm
+BON21-030,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 column I,,unreported for arm
+BON21-030,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r19 column APAA_C20_over_C18,,unreported for arm
+BON21-030,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r19 column UFA_C20_over_C18,,unreported for arm
+BON21-030,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r19 E/H missing components,,unavailable
+BON21-031,precursor_feedstock,C18:2,REF-0001 S1A tbl1 r20 Product,C18:2,match
+BON21-031,duration_h,5,REF-0001 S1A tbl1 r20 Cooking time (h),5,match
+BON21-031,temperature_C,270,REF-0001 S1A tbl1 r20 Cooking temperature (°C),270,match
+BON21-031,atmosphere,air (open tube),REF-0001 S1A tbl1 r20 Sealed + laboratory methods,no,condition mapped
+BON21-031,ceramic,yes,REF-0001 S1A tbl1 r20 Pottery amount (mg),100,arm mapped
+BON21-031,ceramic_powder_mg,100,REF-0001 S1A tbl1 r20 arm / Pottery amount (mg),100,match
+BON21-031,feedstock_mg,20,REF-0001 S1A tbl1 r20 approximate product amount (mg),20,match
+BON21-031,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r20 group heading / product,C18:2,project category
+BON21-031,APAA_C18_detected,yes,REF-0001 S1A tbl1 r20 C18 formed,yes,match
+BON21-031,APAA_C20_detected,no,REF-0001 S1A tbl1 r20 C20 formed (powder arm only),no,match
+BON21-031,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r20 table headings; no total yield,,unreported
+BON21-031,A,0.6,REF-0001 S1A tbl1 r20 column A,0.6,match
+BON21-031,B,1.2,REF-0001 S1A tbl1 r20 column B,1.2,match
+BON21-031,C,2.3,REF-0001 S1A tbl1 r20 column C,2.3,match
+BON21-031,D,6.1,REF-0001 S1A tbl1 r20 column D,6.1,match
+BON21-031,E,35.2,REF-0001 S1A tbl1 r20 column E,35.2,match
+BON21-031,F,38.4,REF-0001 S1A tbl1 r20 column F,38.4,match
+BON21-031,G,8.7,REF-0001 S1A tbl1 r20 column G,8.7,match
+BON21-031,H,3.5,REF-0001 S1A tbl1 r20 column H,3.5,match
+BON21-031,I,4.0,REF-0001 S1A tbl1 r20 column I,4.0,match
+BON21-031,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r20 column APAA_C20_over_C18,-,dash in source
+BON21-031,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r20 column UFA_C20_over_C18,-,dash in source
+BON21-031,E_over_H,10.057,REF-0001 S1A tbl1 r20 E (%) / H (%),35.2 / 3.5,derived within 0.0005
+BON21-032,precursor_feedstock,C18:2,REF-0001 S1A tbl1 r20 Product,C18:2,match
+BON21-032,duration_h,5,REF-0001 S1A tbl1 r20 Cooking time (h),5,match
+BON21-032,temperature_C,270,REF-0001 S1A tbl1 r20 Cooking temperature (°C),270,match
+BON21-032,atmosphere,air (open tube),REF-0001 S1A tbl1 r20 Sealed + laboratory methods,no,condition mapped
+BON21-032,ceramic,no,REF-0001 S1A tbl1 r20 without-powder column,without pottery powder,arm mapped
+BON21-032,ceramic_powder_mg,0,REF-0001 S1A tbl1 r20 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-032,feedstock_mg,20,REF-0001 S1A tbl1 r20 approximate product amount (mg),20,match
+BON21-032,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r20 group heading / product,C18:2,project category
+BON21-032,APAA_C18_detected,yes,REF-0001 S1A tbl1 r20 C18 formed without pottery powder,yes,match
+BON21-032,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r20 C20 formed (powder arm only),,unreported for arm
+BON21-032,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r20 table headings; no total yield,,unreported
+BON21-032,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column A,,unreported for arm
+BON21-032,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column B,,unreported for arm
+BON21-032,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column C,,unreported for arm
+BON21-032,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column D,,unreported for arm
+BON21-032,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column E,,unreported for arm
+BON21-032,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column F,,unreported for arm
+BON21-032,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column G,,unreported for arm
+BON21-032,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column H,,unreported for arm
+BON21-032,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 column I,,unreported for arm
+BON21-032,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r20 column APAA_C20_over_C18,,unreported for arm
+BON21-032,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r20 column UFA_C20_over_C18,,unreported for arm
+BON21-032,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r20 E/H missing components,,unavailable
+BON21-033,precursor_feedstock,α-C18:3,REF-0001 S1A tbl1 r21 Product,α-C18:3,match
+BON21-033,duration_h,5,REF-0001 S1A tbl1 r21 Cooking time (h),5,match
+BON21-033,temperature_C,270,REF-0001 S1A tbl1 r21 Cooking temperature (°C),270,match
+BON21-033,atmosphere,air (open tube),REF-0001 S1A tbl1 r21 Sealed + laboratory methods,no,condition mapped
+BON21-033,ceramic,yes,REF-0001 S1A tbl1 r21 Pottery amount (mg),100,arm mapped
+BON21-033,ceramic_powder_mg,100,REF-0001 S1A tbl1 r21 arm / Pottery amount (mg),100,match
+BON21-033,feedstock_mg,20,REF-0001 S1A tbl1 r21 approximate product amount (mg),20,match
+BON21-033,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r21 group heading / product,α-C18:3,project category
+BON21-033,APAA_C18_detected,yes,REF-0001 S1A tbl1 r21 C18 formed,yes,match
+BON21-033,APAA_C20_detected,no,REF-0001 S1A tbl1 r21 C20 formed (powder arm only),no,match
+BON21-033,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r21 table headings; no total yield,,unreported
+BON21-033,A,0.2,REF-0001 S1A tbl1 r21 column A,0.2,match
+BON21-033,B,0.6,REF-0001 S1A tbl1 r21 column B,0.6,match
+BON21-033,C,0.7,REF-0001 S1A tbl1 r21 column C,0.7,match
+BON21-033,D,2.3,REF-0001 S1A tbl1 r21 column D,2.3,match
+BON21-033,E,9.9,REF-0001 S1A tbl1 r21 column E,9.9,match
+BON21-033,F,25.9,REF-0001 S1A tbl1 r21 column F,25.9,match
+BON21-033,G,25.6,REF-0001 S1A tbl1 r21 column G,25.6,match
+BON21-033,H,23.6,REF-0001 S1A tbl1 r21 column H,23.6,match
+BON21-033,I,11.2,REF-0001 S1A tbl1 r21 column I,11.2,match
+BON21-033,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r21 column APAA_C20_over_C18,-,dash in source
+BON21-033,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r21 column UFA_C20_over_C18,-,dash in source
+BON21-033,E_over_H,0.419,REF-0001 S1A tbl1 r21 E (%) / H (%),9.9 / 23.6,derived within 0.0005
+BON21-034,precursor_feedstock,α-C18:3,REF-0001 S1A tbl1 r21 Product,α-C18:3,match
+BON21-034,duration_h,5,REF-0001 S1A tbl1 r21 Cooking time (h),5,match
+BON21-034,temperature_C,270,REF-0001 S1A tbl1 r21 Cooking temperature (°C),270,match
+BON21-034,atmosphere,air (open tube),REF-0001 S1A tbl1 r21 Sealed + laboratory methods,no,condition mapped
+BON21-034,ceramic,no,REF-0001 S1A tbl1 r21 without-powder column,without pottery powder,arm mapped
+BON21-034,ceramic_powder_mg,0,REF-0001 S1A tbl1 r21 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-034,feedstock_mg,20,REF-0001 S1A tbl1 r21 approximate product amount (mg),20,match
+BON21-034,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r21 group heading / product,α-C18:3,project category
+BON21-034,APAA_C18_detected,yes,REF-0001 S1A tbl1 r21 C18 formed without pottery powder,yes,match
+BON21-034,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r21 C20 formed (powder arm only),,unreported for arm
+BON21-034,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r21 table headings; no total yield,,unreported
+BON21-034,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column A,,unreported for arm
+BON21-034,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column B,,unreported for arm
+BON21-034,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column C,,unreported for arm
+BON21-034,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column D,,unreported for arm
+BON21-034,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column E,,unreported for arm
+BON21-034,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column F,,unreported for arm
+BON21-034,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column G,,unreported for arm
+BON21-034,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column H,,unreported for arm
+BON21-034,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 column I,,unreported for arm
+BON21-034,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r21 column APAA_C20_over_C18,,unreported for arm
+BON21-034,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r21 column UFA_C20_over_C18,,unreported for arm
+BON21-034,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r21 E/H missing components,,unavailable
+BON21-035,precursor_feedstock,α-C18:3,REF-0001 S1A tbl1 r22 Product,α-C18:3,match
+BON21-035,duration_h,5,REF-0001 S1A tbl1 r22 Cooking time (h),5,match
+BON21-035,temperature_C,270,REF-0001 S1A tbl1 r22 Cooking temperature (°C),270,match
+BON21-035,atmosphere,air (open tube),REF-0001 S1A tbl1 r22 Sealed + laboratory methods,no,condition mapped
+BON21-035,ceramic,yes,REF-0001 S1A tbl1 r22 Pottery amount (mg),100,arm mapped
+BON21-035,ceramic_powder_mg,100,REF-0001 S1A tbl1 r22 arm / Pottery amount (mg),100,match
+BON21-035,feedstock_mg,20,REF-0001 S1A tbl1 r22 approximate product amount (mg),20,match
+BON21-035,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r22 group heading / product,α-C18:3,project category
+BON21-035,APAA_C18_detected,yes,REF-0001 S1A tbl1 r22 C18 formed,yes,match
+BON21-035,APAA_C20_detected,no,REF-0001 S1A tbl1 r22 C20 formed (powder arm only),no,match
+BON21-035,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r22 table headings; no total yield,,unreported
+BON21-035,A,0.0,REF-0001 S1A tbl1 r22 column A,0.0,match
+BON21-035,B,0.0,REF-0001 S1A tbl1 r22 column B,0.0,match
+BON21-035,C,1.2,REF-0001 S1A tbl1 r22 column C,1.2,match
+BON21-035,D,2.6,REF-0001 S1A tbl1 r22 column D,2.6,match
+BON21-035,E,8.4,REF-0001 S1A tbl1 r22 column E,8.4,match
+BON21-035,F,27.6,REF-0001 S1A tbl1 r22 column F,27.6,match
+BON21-035,G,23.3,REF-0001 S1A tbl1 r22 column G,23.3,match
+BON21-035,H,27.6,REF-0001 S1A tbl1 r22 column H,27.6,match
+BON21-035,I,9.2,REF-0001 S1A tbl1 r22 column I,9.2,match
+BON21-035,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r22 column APAA_C20_over_C18,-,dash in source
+BON21-035,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r22 column UFA_C20_over_C18,-,dash in source
+BON21-035,E_over_H,0.304,REF-0001 S1A tbl1 r22 E (%) / H (%),8.4 / 27.6,derived within 0.0005
+BON21-036,precursor_feedstock,α-C18:3,REF-0001 S1A tbl1 r22 Product,α-C18:3,match
+BON21-036,duration_h,5,REF-0001 S1A tbl1 r22 Cooking time (h),5,match
+BON21-036,temperature_C,270,REF-0001 S1A tbl1 r22 Cooking temperature (°C),270,match
+BON21-036,atmosphere,air (open tube),REF-0001 S1A tbl1 r22 Sealed + laboratory methods,no,condition mapped
+BON21-036,ceramic,no,REF-0001 S1A tbl1 r22 without-powder column,without pottery powder,arm mapped
+BON21-036,ceramic_powder_mg,0,REF-0001 S1A tbl1 r22 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
+BON21-036,feedstock_mg,20,REF-0001 S1A tbl1 r22 approximate product amount (mg),20,match
+BON21-036,commodity_group,reference oil / pure fatty acid,REF-0001 S1A tbl1 r22 group heading / product,α-C18:3,project category
+BON21-036,APAA_C18_detected,yes,REF-0001 S1A tbl1 r22 C18 formed without pottery powder,yes,match
+BON21-036,APAA_C20_detected,NOT_REPORTED,REF-0001 S1A tbl1 r22 C20 formed (powder arm only),,unreported for arm
+BON21-036,total_APAA_yield,NOT_REPORTED,REF-0001 S1A tbl1 r22 table headings; no total yield,,unreported
+BON21-036,A,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column A,,unreported for arm
+BON21-036,B,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column B,,unreported for arm
+BON21-036,C,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column C,,unreported for arm
+BON21-036,D,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column D,,unreported for arm
+BON21-036,E,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column E,,unreported for arm
+BON21-036,F,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column F,,unreported for arm
+BON21-036,G,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column G,,unreported for arm
+BON21-036,H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column H,,unreported for arm
+BON21-036,I,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 column I,,unreported for arm
+BON21-036,APAA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r22 column APAA_C20_over_C18,,unreported for arm
+BON21-036,UFA_C20_over_C18,NOT_APPLICABLE,REF-0001 S1A tbl1 r22 column UFA_C20_over_C18,,unreported for arm
+BON21-036,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r22 E/H missing components,,unavailable
+BON21-037,precursor_feedstock,Red Deer1,REF-0001 S1B tbl1 r27 Product,Red Deer1,match
+BON21-037,duration_h,5,REF-0001 S1B tbl1 r27 Cooking time (h),5,match
+BON21-037,temperature_C,270,REF-0001 S1B tbl1 r27 Cooking temperature (°C),270,match
+BON21-037,atmosphere,air (open tube),REF-0001 S1B tbl1 r27 Sealed + laboratory methods,no,condition mapped
+BON21-037,ceramic,yes,REF-0001 S1B tbl1 r27 Pottery amount (mg),65,arm mapped
+BON21-037,ceramic_powder_mg,65,REF-0001 S1B tbl1 r27 arm / Pottery amount (mg),65,match
+BON21-037,feedstock_mg,> 65,REF-0001 S1B tbl1 r27 approximate product amount (mg),> 65,match
+BON21-037,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r27 group heading / product,Terrestrial animal,source group with project subclass
+BON21-037,APAA_C18_detected,yes,REF-0001 S1B tbl1 r27 C18 formed,yes,match
+BON21-037,APAA_C20_detected,yes,REF-0001 S1B tbl1 r27 C20 formed (powder arm only),yes,match
+BON21-037,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r27 table headings; no total yield,,unreported
+BON21-037,A,1.4,REF-0001 S1B tbl1 r27 column A,1.4,match
+BON21-037,B,3.7,REF-0001 S1B tbl1 r27 column B,3.7,match
+BON21-037,C,5.2,REF-0001 S1B tbl1 r27 column C,5.2,match
+BON21-037,D,9.3,REF-0001 S1B tbl1 r27 column D,9.3,match
+BON21-037,E,27.8,REF-0001 S1B tbl1 r27 column E,27.8,match
+BON21-037,F,31.4,REF-0001 S1B tbl1 r27 column F,31.4,match
+BON21-037,G,12.1,REF-0001 S1B tbl1 r27 column G,12.1,match
+BON21-037,H,9.3,REF-0001 S1B tbl1 r27 column H,9.3,match
+BON21-037,I,0.0,REF-0001 S1B tbl1 r27 column I,0.0,match
+BON21-037,APAA_C20_over_C18,0.053,REF-0001 S1B tbl1 r27 column APAA_C20_over_C18,0.053,match
+BON21-037,UFA_C20_over_C18,0.033,REF-0001 S1B tbl1 r27 column UFA_C20_over_C18,0.033,match
+BON21-037,E_over_H,2.989,REF-0001 S1B tbl1 r27 E (%) / H (%),27.8 / 9.3,derived within 0.0005
+BON21-038,precursor_feedstock,Organic Butter,REF-0001 S1B tbl1 r28 Product,Organic Butter,match
+BON21-038,duration_h,5,REF-0001 S1B tbl1 r28 Cooking time (h),5,match
+BON21-038,temperature_C,270,REF-0001 S1B tbl1 r28 Cooking temperature (°C),270,match
+BON21-038,atmosphere,air (open tube),REF-0001 S1B tbl1 r28 Sealed + laboratory methods,no,condition mapped
+BON21-038,ceramic,yes,REF-0001 S1B tbl1 r28 Pottery amount (mg),65,arm mapped
+BON21-038,ceramic_powder_mg,65,REF-0001 S1B tbl1 r28 arm / Pottery amount (mg),65,match
+BON21-038,feedstock_mg,> 65,REF-0001 S1B tbl1 r28 approximate product amount (mg),> 65,match
+BON21-038,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r28 group heading / product,Terrestrial animal,source group with project subclass
+BON21-038,APAA_C18_detected,yes,REF-0001 S1B tbl1 r28 C18 formed,yes,match
+BON21-038,APAA_C20_detected,no,REF-0001 S1B tbl1 r28 C20 formed (powder arm only),no,match
+BON21-038,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r28 table headings; no total yield,,unreported
+BON21-038,A,1.8,REF-0001 S1B tbl1 r28 column A,1.8,match
+BON21-038,B,4.8,REF-0001 S1B tbl1 r28 column B,4.8,match
+BON21-038,C,8.5,REF-0001 S1B tbl1 r28 column C,8.5,match
+BON21-038,D,13.9,REF-0001 S1B tbl1 r28 column D,13.9,match
+BON21-038,E,22.6,REF-0001 S1B tbl1 r28 column E,22.6,match
+BON21-038,F,20.8,REF-0001 S1B tbl1 r28 column F,20.8,match
+BON21-038,G,11.2,REF-0001 S1B tbl1 r28 column G,11.2,match
+BON21-038,H,7.5,REF-0001 S1B tbl1 r28 column H,7.5,match
+BON21-038,I,8.8,REF-0001 S1B tbl1 r28 column I,8.8,match
+BON21-038,APAA_C20_over_C18,0.0,REF-0001 S1B tbl1 r28 column APAA_C20_over_C18,0.000,match
+BON21-038,UFA_C20_over_C18,0.005,REF-0001 S1B tbl1 r28 column UFA_C20_over_C18,0.005,match
+BON21-038,E_over_H,3.013,REF-0001 S1B tbl1 r28 E (%) / H (%),22.6 / 7.5,derived within 0.0005
+BON21-039,precursor_feedstock,Elk,REF-0001 S1B tbl1 r29 Product,Elk,match
+BON21-039,duration_h,5,REF-0001 S1B tbl1 r29 Cooking time (h),5,match
+BON21-039,temperature_C,270,REF-0001 S1B tbl1 r29 Cooking temperature (°C),270,match
+BON21-039,atmosphere,air (open tube),REF-0001 S1B tbl1 r29 Sealed + laboratory methods,no,condition mapped
+BON21-039,ceramic,yes,REF-0001 S1B tbl1 r29 Pottery amount (mg),65,arm mapped
+BON21-039,ceramic_powder_mg,65,REF-0001 S1B tbl1 r29 arm / Pottery amount (mg),65,match
+BON21-039,feedstock_mg,> 65,REF-0001 S1B tbl1 r29 approximate product amount (mg),> 65,match
+BON21-039,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r29 group heading / product,Terrestrial animal,source group with project subclass
+BON21-039,APAA_C18_detected,yes,REF-0001 S1B tbl1 r29 C18 formed,yes,match
+BON21-039,APAA_C20_detected,yes,REF-0001 S1B tbl1 r29 C20 formed (powder arm only),yes,match
+BON21-039,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r29 table headings; no total yield,,unreported
+BON21-039,A,2.4,REF-0001 S1B tbl1 r29 column A,2.4,match
+BON21-039,B,4.7,REF-0001 S1B tbl1 r29 column B,4.7,match
+BON21-039,C,7.4,REF-0001 S1B tbl1 r29 column C,7.4,match
+BON21-039,D,11.5,REF-0001 S1B tbl1 r29 column D,11.5,match
+BON21-039,E,22.6,REF-0001 S1B tbl1 r29 column E,22.6,match
+BON21-039,F,24.6,REF-0001 S1B tbl1 r29 column F,24.6,match
+BON21-039,G,10.2,REF-0001 S1B tbl1 r29 column G,10.2,match
+BON21-039,H,8.5,REF-0001 S1B tbl1 r29 column H,8.5,match
+BON21-039,I,8.1,REF-0001 S1B tbl1 r29 column I,8.1,match
+BON21-039,APAA_C20_over_C18,0.028,REF-0001 S1B tbl1 r29 column APAA_C20_over_C18,0.028,match
+BON21-039,UFA_C20_over_C18,0.275,REF-0001 S1B tbl1 r29 column UFA_C20_over_C18,0.275,match
+BON21-039,E_over_H,2.659,REF-0001 S1B tbl1 r29 E (%) / H (%),22.6 / 8.5,derived within 0.0005
+BON21-040,precursor_feedstock,Red Deer2,REF-0001 S1B tbl1 r30 Product,Red Deer2,match
+BON21-040,duration_h,5,REF-0001 S1B tbl1 r30 Cooking time (h),5,match
+BON21-040,temperature_C,270,REF-0001 S1B tbl1 r30 Cooking temperature (°C),270,match
+BON21-040,atmosphere,air (open tube),REF-0001 S1B tbl1 r30 Sealed + laboratory methods,no,condition mapped
+BON21-040,ceramic,yes,REF-0001 S1B tbl1 r30 Pottery amount (mg),65,arm mapped
+BON21-040,ceramic_powder_mg,65,REF-0001 S1B tbl1 r30 arm / Pottery amount (mg),65,match
+BON21-040,feedstock_mg,> 65,REF-0001 S1B tbl1 r30 approximate product amount (mg),> 65,match
+BON21-040,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r30 group heading / product,Terrestrial animal,source group with project subclass
+BON21-040,APAA_C18_detected,yes,REF-0001 S1B tbl1 r30 C18 formed,yes,match
+BON21-040,APAA_C20_detected,yes,REF-0001 S1B tbl1 r30 C20 formed (powder arm only),yes,match
+BON21-040,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r30 table headings; no total yield,,unreported
+BON21-040,A,1.0,REF-0001 S1B tbl1 r30 column A,1.0,match
+BON21-040,B,2.1,REF-0001 S1B tbl1 r30 column B,2.1,match
+BON21-040,C,3.3,REF-0001 S1B tbl1 r30 column C,3.3,match
+BON21-040,D,6.9,REF-0001 S1B tbl1 r30 column D,6.9,match
+BON21-040,E,28.9,REF-0001 S1B tbl1 r30 column E,28.9,match
+BON21-040,F,33.1,REF-0001 S1B tbl1 r30 column F,33.1,match
+BON21-040,G,10.7,REF-0001 S1B tbl1 r30 column G,10.7,match
+BON21-040,H,8.1,REF-0001 S1B tbl1 r30 column H,8.1,match
+BON21-040,I,6.0,REF-0001 S1B tbl1 r30 column I,6.0,match
+BON21-040,APAA_C20_over_C18,0.056,REF-0001 S1B tbl1 r30 column APAA_C20_over_C18,0.056,match
+BON21-040,UFA_C20_over_C18,0.037,REF-0001 S1B tbl1 r30 column UFA_C20_over_C18,0.037,match
+BON21-040,E_over_H,3.568,REF-0001 S1B tbl1 r30 E (%) / H (%),28.9 / 8.1,derived within 0.0005
+BON21-041,precursor_feedstock,Beaver-6,REF-0001 S1B tbl1 r31 Product,Beaver-6,match
+BON21-041,duration_h,5,REF-0001 S1B tbl1 r31 Cooking time (h),5,match
+BON21-041,temperature_C,270,REF-0001 S1B tbl1 r31 Cooking temperature (°C),270,match
+BON21-041,atmosphere,air (open tube),REF-0001 S1B tbl1 r31 Sealed + laboratory methods,no,condition mapped
+BON21-041,ceramic,yes,REF-0001 S1B tbl1 r31 Pottery amount (mg),65,arm mapped
+BON21-041,ceramic_powder_mg,65,REF-0001 S1B tbl1 r31 arm / Pottery amount (mg),65,match
+BON21-041,feedstock_mg,> 65,REF-0001 S1B tbl1 r31 approximate product amount (mg),> 65,match
+BON21-041,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r31 group heading / product,Terrestrial animal,source group with project subclass
+BON21-041,APAA_C18_detected,yes,REF-0001 S1B tbl1 r31 C18 formed,yes,match
+BON21-041,APAA_C20_detected,yes,REF-0001 S1B tbl1 r31 C20 formed (powder arm only),yes,match
+BON21-041,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r31 table headings; no total yield,,unreported
+BON21-041,A,1.8,REF-0001 S1B tbl1 r31 column A,1.8,match
+BON21-041,B,3.7,REF-0001 S1B tbl1 r31 column B,3.7,match
+BON21-041,C,4.1,REF-0001 S1B tbl1 r31 column C,4.1,match
+BON21-041,D,7.2,REF-0001 S1B tbl1 r31 column D,7.2,match
+BON21-041,E,29.6,REF-0001 S1B tbl1 r31 column E,29.6,match
+BON21-041,F,31.8,REF-0001 S1B tbl1 r31 column F,31.8,match
+BON21-041,G,8.7,REF-0001 S1B tbl1 r31 column G,8.7,match
+BON21-041,H,6.4,REF-0001 S1B tbl1 r31 column H,6.4,match
+BON21-041,I,6.7,REF-0001 S1B tbl1 r31 column I,6.7,match
+BON21-041,APAA_C20_over_C18,0.021,REF-0001 S1B tbl1 r31 column APAA_C20_over_C18,0.021,match
+BON21-041,UFA_C20_over_C18,0.032,REF-0001 S1B tbl1 r31 column UFA_C20_over_C18,0.032,match
+BON21-041,E_over_H,4.625,REF-0001 S1B tbl1 r31 E (%) / H (%),29.6 / 6.4,derived within 0.0005
+BON21-042,precursor_feedstock,Pork,REF-0001 S1B tbl1 r32 Product,Pork,match
+BON21-042,duration_h,5,REF-0001 S1B tbl1 r32 Cooking time (h),5,match
+BON21-042,temperature_C,270,REF-0001 S1B tbl1 r32 Cooking temperature (°C),270,match
+BON21-042,atmosphere,air (open tube),REF-0001 S1B tbl1 r32 Sealed + laboratory methods,no,condition mapped
+BON21-042,ceramic,yes,REF-0001 S1B tbl1 r32 Pottery amount (mg),65,arm mapped
+BON21-042,ceramic_powder_mg,65,REF-0001 S1B tbl1 r32 arm / Pottery amount (mg),65,match
+BON21-042,feedstock_mg,> 65,REF-0001 S1B tbl1 r32 approximate product amount (mg),> 65,match
+BON21-042,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r32 group heading / product,Terrestrial animal,source group with project subclass
+BON21-042,APAA_C18_detected,yes,REF-0001 S1B tbl1 r32 C18 formed,yes,match
+BON21-042,APAA_C20_detected,yes,REF-0001 S1B tbl1 r32 C20 formed (powder arm only),yes,match
+BON21-042,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r32 table headings; no total yield,,unreported
+BON21-042,A,2.9,REF-0001 S1B tbl1 r32 column A,2.9,match
+BON21-042,B,5.6,REF-0001 S1B tbl1 r32 column B,5.6,match
+BON21-042,C,12.6,REF-0001 S1B tbl1 r32 column C,12.6,match
+BON21-042,D,12.6,REF-0001 S1B tbl1 r32 column D,12.6,match
+BON21-042,E,25.1,REF-0001 S1B tbl1 r32 column E,25.1,match
+BON21-042,F,22.7,REF-0001 S1B tbl1 r32 column F,22.7,match
+BON21-042,G,8.1,REF-0001 S1B tbl1 r32 column G,8.1,match
+BON21-042,H,4.3,REF-0001 S1B tbl1 r32 column H,4.3,match
+BON21-042,I,6.1,REF-0001 S1B tbl1 r32 column I,6.1,match
+BON21-042,APAA_C20_over_C18,0.037,REF-0001 S1B tbl1 r32 column APAA_C20_over_C18,0.037,match
+BON21-042,UFA_C20_over_C18,0.265,REF-0001 S1B tbl1 r32 column UFA_C20_over_C18,0.265,match
+BON21-042,E_over_H,5.837,REF-0001 S1B tbl1 r32 E (%) / H (%),25.1 / 4.3,derived within 0.0005
+BON21-043,precursor_feedstock,Cod Liver Oil,REF-0001 S1B tbl2 r4 Product,Cod Liver Oil,match
+BON21-043,duration_h,5,REF-0001 S1B tbl2 r4 Cooking time (h),5,match
+BON21-043,temperature_C,270,REF-0001 S1B tbl2 r4 Cooking temperature (°C),270,match
+BON21-043,atmosphere,air (open tube),REF-0001 S1B tbl2 r4 Sealed + laboratory methods,no,condition mapped
+BON21-043,ceramic,yes,REF-0001 S1B tbl2 r4 Pottery amount (mg),65,arm mapped
+BON21-043,ceramic_powder_mg,65,REF-0001 S1B tbl2 r4 arm / Pottery amount (mg),65,match
+BON21-043,feedstock_mg,65,REF-0001 S1B tbl2 r4 approximate product amount (mg),65,match
+BON21-043,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r4 group heading / product,Aquatic animal,source group with project subclass
+BON21-043,APAA_C18_detected,yes,REF-0001 S1B tbl2 r4 C18 formed,yes,match
+BON21-043,APAA_C20_detected,yes,REF-0001 S1B tbl2 r4 C20 formed (powder arm only),yes,match
+BON21-043,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r4 table headings; no total yield,,unreported
+BON21-043,A,0.0,REF-0001 S1B tbl2 r4 column A,0.0,match
+BON21-043,B,0.0,REF-0001 S1B tbl2 r4 column B,0.0,match
+BON21-043,C,3.5,REF-0001 S1B tbl2 r4 column C,3.5,match
+BON21-043,D,16.9,REF-0001 S1B tbl2 r4 column D,16.9,match
+BON21-043,E,22.4,REF-0001 S1B tbl2 r4 column E,22.4,match
+BON21-043,F,22.8,REF-0001 S1B tbl2 r4 column F,22.8,match
+BON21-043,G,17.1,REF-0001 S1B tbl2 r4 column G,17.1,match
+BON21-043,H,9.5,REF-0001 S1B tbl2 r4 column H,9.5,match
+BON21-043,I,7.8,REF-0001 S1B tbl2 r4 column I,7.8,match
+BON21-043,APAA_C20_over_C18,0.271,REF-0001 S1B tbl2 r4 column APAA_C20_over_C18,0.271,match
+BON21-043,UFA_C20_over_C18,0.91,REF-0001 S1B tbl2 r4 column UFA_C20_over_C18,0.910,match
+BON21-043,E_over_H,2.358,REF-0001 S1B tbl2 r4 E (%) / H (%),22.4 / 9.5,derived within 0.0005
+BON21-044,precursor_feedstock,Salmon Fat,REF-0001 S1B tbl2 r5 Product,Salmon Fat,match
+BON21-044,duration_h,5,REF-0001 S1B tbl2 r5 Cooking time (h),5,match
+BON21-044,temperature_C,270,REF-0001 S1B tbl2 r5 Cooking temperature (°C),270,match
+BON21-044,atmosphere,air (open tube),REF-0001 S1B tbl2 r5 Sealed + laboratory methods,no,condition mapped
+BON21-044,ceramic,yes,REF-0001 S1B tbl2 r5 Pottery amount (mg),65,arm mapped
+BON21-044,ceramic_powder_mg,65,REF-0001 S1B tbl2 r5 arm / Pottery amount (mg),65,match
+BON21-044,feedstock_mg,> 65,REF-0001 S1B tbl2 r5 approximate product amount (mg),> 65,match
+BON21-044,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r5 group heading / product,Aquatic animal,source group with project subclass
+BON21-044,APAA_C18_detected,yes,REF-0001 S1B tbl2 r5 C18 formed,yes,match
+BON21-044,APAA_C20_detected,yes,REF-0001 S1B tbl2 r5 C20 formed (powder arm only),yes,match
+BON21-044,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r5 table headings; no total yield,,unreported
+BON21-044,A,0.0,REF-0001 S1B tbl2 r5 column A,0.0,match
+BON21-044,B,0.0,REF-0001 S1B tbl2 r5 column B,0.0,match
+BON21-044,C,4.4,REF-0001 S1B tbl2 r5 column C,4.4,match
+BON21-044,D,6.1,REF-0001 S1B tbl2 r5 column D,6.1,match
+BON21-044,E,26.5,REF-0001 S1B tbl2 r5 column E,26.5,match
+BON21-044,F,31.3,REF-0001 S1B tbl2 r5 column F,31.3,match
+BON21-044,G,9.6,REF-0001 S1B tbl2 r5 column G,9.6,match
+BON21-044,H,13.6,REF-0001 S1B tbl2 r5 column H,13.6,match
+BON21-044,I,8.4,REF-0001 S1B tbl2 r5 column I,8.4,match
+BON21-044,APAA_C20_over_C18,0.128,REF-0001 S1B tbl2 r5 column APAA_C20_over_C18,0.128,match
+BON21-044,UFA_C20_over_C18,0.156,REF-0001 S1B tbl2 r5 column UFA_C20_over_C18,0.156,match
+BON21-044,E_over_H,1.949,REF-0001 S1B tbl2 r5 E (%) / H (%),26.5 / 13.6,derived within 0.0005
+BON21-045,precursor_feedstock,Salmon Oil,REF-0001 S1B tbl2 r6 Product,Salmon Oil,match
+BON21-045,duration_h,5,REF-0001 S1B tbl2 r6 Cooking time (h),5,match
+BON21-045,temperature_C,270,REF-0001 S1B tbl2 r6 Cooking temperature (°C),270,match
+BON21-045,atmosphere,air (open tube),REF-0001 S1B tbl2 r6 Sealed + laboratory methods,no,condition mapped
+BON21-045,ceramic,yes,REF-0001 S1B tbl2 r6 Pottery amount (mg),65,arm mapped
+BON21-045,ceramic_powder_mg,65,REF-0001 S1B tbl2 r6 arm / Pottery amount (mg),65,match
+BON21-045,feedstock_mg,65,REF-0001 S1B tbl2 r6 approximate product amount (mg),65,match
+BON21-045,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r6 group heading / product,Aquatic animal,source group with project subclass
+BON21-045,APAA_C18_detected,yes,REF-0001 S1B tbl2 r6 C18 formed,yes,match
+BON21-045,APAA_C20_detected,yes,REF-0001 S1B tbl2 r6 C20 formed (powder arm only),yes,match
+BON21-045,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r6 table headings; no total yield,,unreported
+BON21-045,A,0.0,REF-0001 S1B tbl2 r6 column A,0.0,match
+BON21-045,B,1.4,REF-0001 S1B tbl2 r6 column B,1.4,match
+BON21-045,C,3.9,REF-0001 S1B tbl2 r6 column C,3.9,match
+BON21-045,D,7.4,REF-0001 S1B tbl2 r6 column D,7.4,match
+BON21-045,E,28.3,REF-0001 S1B tbl2 r6 column E,28.3,match
+BON21-045,F,31.9,REF-0001 S1B tbl2 r6 column F,31.9,match
+BON21-045,G,11.9,REF-0001 S1B tbl2 r6 column G,11.9,match
+BON21-045,H,8.7,REF-0001 S1B tbl2 r6 column H,8.7,match
+BON21-045,I,6.5,REF-0001 S1B tbl2 r6 column I,6.5,match
+BON21-045,APAA_C20_over_C18,0.062,REF-0001 S1B tbl2 r6 column APAA_C20_over_C18,0.062,match
+BON21-045,UFA_C20_over_C18,0.201,REF-0001 S1B tbl2 r6 column UFA_C20_over_C18,0.201,match
+BON21-045,E_over_H,3.253,REF-0001 S1B tbl2 r6 E (%) / H (%),28.3 / 8.7,derived within 0.0005
+BON21-046,precursor_feedstock,Duck,REF-0001 S1B tbl2 r7 Product,Duck,match
+BON21-046,duration_h,5,REF-0001 S1B tbl2 r7 Cooking time (h),5,match
+BON21-046,temperature_C,270,REF-0001 S1B tbl2 r7 Cooking temperature (°C),270,match
+BON21-046,atmosphere,air (open tube),REF-0001 S1B tbl2 r7 Sealed + laboratory methods,no,condition mapped
+BON21-046,ceramic,yes,REF-0001 S1B tbl2 r7 Pottery amount (mg),65,arm mapped
+BON21-046,ceramic_powder_mg,65,REF-0001 S1B tbl2 r7 arm / Pottery amount (mg),65,match
+BON21-046,feedstock_mg,> 65,REF-0001 S1B tbl2 r7 approximate product amount (mg),> 65,match
+BON21-046,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r7 group heading / product,Aquatic animal,source group with project subclass
+BON21-046,APAA_C18_detected,yes,REF-0001 S1B tbl2 r7 C18 formed,yes,match
+BON21-046,APAA_C20_detected,yes,REF-0001 S1B tbl2 r7 C20 formed (powder arm only),yes,match
+BON21-046,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r7 table headings; no total yield,,unreported
+BON21-046,A,1.3,REF-0001 S1B tbl2 r7 column A,1.3,match
+BON21-046,B,2.8,REF-0001 S1B tbl2 r7 column B,2.8,match
+BON21-046,C,4.1,REF-0001 S1B tbl2 r7 column C,4.1,match
+BON21-046,D,7.2,REF-0001 S1B tbl2 r7 column D,7.2,match
+BON21-046,E,24.4,REF-0001 S1B tbl2 r7 column E,24.4,match
+BON21-046,F,30.1,REF-0001 S1B tbl2 r7 column F,30.1,match
+BON21-046,G,11.1,REF-0001 S1B tbl2 r7 column G,11.1,match
+BON21-046,H,12.2,REF-0001 S1B tbl2 r7 column H,12.2,match
+BON21-046,I,6.8,REF-0001 S1B tbl2 r7 column I,6.8,match
+BON21-046,APAA_C20_over_C18,0.136,REF-0001 S1B tbl2 r7 column APAA_C20_over_C18,0.136,match
+BON21-046,UFA_C20_over_C18,6.661,REF-0001 S1B tbl2 r7 column UFA_C20_over_C18,6.661,match
+BON21-046,E_over_H,2.0,REF-0001 S1B tbl2 r7 E (%) / H (%),24.4 / 12.2,derived within 0.0005
+BON21-047,precursor_feedstock,Catfish,REF-0001 S1B tbl2 r8 Product,Catfish,match
+BON21-047,duration_h,5,REF-0001 S1B tbl2 r8 Cooking time (h),5,match
+BON21-047,temperature_C,270,REF-0001 S1B tbl2 r8 Cooking temperature (°C),270,match
+BON21-047,atmosphere,air (open tube),REF-0001 S1B tbl2 r8 Sealed + laboratory methods,no,condition mapped
+BON21-047,ceramic,yes,REF-0001 S1B tbl2 r8 Pottery amount (mg),65,arm mapped
+BON21-047,ceramic_powder_mg,65,REF-0001 S1B tbl2 r8 arm / Pottery amount (mg),65,match
+BON21-047,feedstock_mg,> 65,REF-0001 S1B tbl2 r8 approximate product amount (mg),> 65,match
+BON21-047,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r8 group heading / product,Aquatic animal,source group with project subclass
+BON21-047,APAA_C18_detected,yes,REF-0001 S1B tbl2 r8 C18 formed,yes,match
+BON21-047,APAA_C20_detected,yes,REF-0001 S1B tbl2 r8 C20 formed (powder arm only),yes,match
+BON21-047,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r8 table headings; no total yield,,unreported
+BON21-047,A,2.5,REF-0001 S1B tbl2 r8 column A,2.5,match
+BON21-047,B,5.2,REF-0001 S1B tbl2 r8 column B,5.2,match
+BON21-047,C,6.4,REF-0001 S1B tbl2 r8 column C,6.4,match
+BON21-047,D,12.7,REF-0001 S1B tbl2 r8 column D,12.7,match
+BON21-047,E,29.3,REF-0001 S1B tbl2 r8 column E,29.3,match
+BON21-047,F,21.5,REF-0001 S1B tbl2 r8 column F,21.5,match
+BON21-047,G,8.6,REF-0001 S1B tbl2 r8 column G,8.6,match
+BON21-047,H,7.7,REF-0001 S1B tbl2 r8 column H,7.7,match
+BON21-047,I,6.1,REF-0001 S1B tbl2 r8 column I,6.1,match
+BON21-047,APAA_C20_over_C18,0.212,REF-0001 S1B tbl2 r8 column APAA_C20_over_C18,0.212,match
+BON21-047,UFA_C20_over_C18,0.397,REF-0001 S1B tbl2 r8 column UFA_C20_over_C18,0.397,match
+BON21-047,E_over_H,3.805,REF-0001 S1B tbl2 r8 E (%) / H (%),29.3 / 7.7,derived within 0.0005
+BON21-048,precursor_feedstock,Sturgeon,REF-0001 S1B tbl2 r9 Product,Sturgeon,match
+BON21-048,duration_h,5,REF-0001 S1B tbl2 r9 Cooking time (h),5,match
+BON21-048,temperature_C,270,REF-0001 S1B tbl2 r9 Cooking temperature (°C),270,match
+BON21-048,atmosphere,air (open tube),REF-0001 S1B tbl2 r9 Sealed + laboratory methods,no,condition mapped
+BON21-048,ceramic,yes,REF-0001 S1B tbl2 r9 Pottery amount (mg),65,arm mapped
+BON21-048,ceramic_powder_mg,65,REF-0001 S1B tbl2 r9 arm / Pottery amount (mg),65,match
+BON21-048,feedstock_mg,> 65,REF-0001 S1B tbl2 r9 approximate product amount (mg),> 65,match
+BON21-048,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r9 group heading / product,Aquatic animal,source group with project subclass
+BON21-048,APAA_C18_detected,yes,REF-0001 S1B tbl2 r9 C18 formed,yes,match
+BON21-048,APAA_C20_detected,yes,REF-0001 S1B tbl2 r9 C20 formed (powder arm only),yes,match
+BON21-048,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r9 table headings; no total yield,,unreported
+BON21-048,A,1.8,REF-0001 S1B tbl2 r9 column A,1.8,match
+BON21-048,B,3.7,REF-0001 S1B tbl2 r9 column B,3.7,match
+BON21-048,C,5.1,REF-0001 S1B tbl2 r9 column C,5.1,match
+BON21-048,D,8.4,REF-0001 S1B tbl2 r9 column D,8.4,match
+BON21-048,E,29.4,REF-0001 S1B tbl2 r9 column E,29.4,match
+BON21-048,F,30.8,REF-0001 S1B tbl2 r9 column F,30.8,match
+BON21-048,G,8.9,REF-0001 S1B tbl2 r9 column G,8.9,match
+BON21-048,H,5.8,REF-0001 S1B tbl2 r9 column H,5.8,match
+BON21-048,I,6.3,REF-0001 S1B tbl2 r9 column I,6.3,match
+BON21-048,APAA_C20_over_C18,0.07,REF-0001 S1B tbl2 r9 column APAA_C20_over_C18,0.070,match
+BON21-048,UFA_C20_over_C18,0.156,REF-0001 S1B tbl2 r9 column UFA_C20_over_C18,0.156,match
+BON21-048,E_over_H,5.069,REF-0001 S1B tbl2 r9 E (%) / H (%),29.4 / 5.8,derived within 0.0005
+BON21-049,precursor_feedstock,Unio Shellfish,REF-0001 S1B tbl2 r10 Product,Unio Shellfish,match
+BON21-049,duration_h,5,REF-0001 S1B tbl2 r10 Cooking time (h),5,match
+BON21-049,temperature_C,270,REF-0001 S1B tbl2 r10 Cooking temperature (°C),270,match
+BON21-049,atmosphere,air (open tube),REF-0001 S1B tbl2 r10 Sealed + laboratory methods,no,condition mapped
+BON21-049,ceramic,yes,REF-0001 S1B tbl2 r10 Pottery amount (mg),65,arm mapped
+BON21-049,ceramic_powder_mg,65,REF-0001 S1B tbl2 r10 arm / Pottery amount (mg),65,match
+BON21-049,feedstock_mg,> 65,REF-0001 S1B tbl2 r10 approximate product amount (mg),> 65,match
+BON21-049,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r10 group heading / product,Aquatic animal,source group with project subclass
+BON21-049,APAA_C18_detected,yes,REF-0001 S1B tbl2 r10 C18 formed,yes,match
+BON21-049,APAA_C20_detected,yes,REF-0001 S1B tbl2 r10 C20 formed (powder arm only),yes,match
+BON21-049,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r10 table headings; no total yield,,unreported
+BON21-049,A,1.5,REF-0001 S1B tbl2 r10 column A,1.5,match
+BON21-049,B,2.9,REF-0001 S1B tbl2 r10 column B,2.9,match
+BON21-049,C,5.0,REF-0001 S1B tbl2 r10 column C,5.0,match
+BON21-049,D,8.5,REF-0001 S1B tbl2 r10 column D,8.5,match
+BON21-049,E,24.2,REF-0001 S1B tbl2 r10 column E,24.2,match
+BON21-049,F,28.1,REF-0001 S1B tbl2 r10 column F,28.1,match
+BON21-049,G,12.8,REF-0001 S1B tbl2 r10 column G,12.8,match
+BON21-049,H,10.1,REF-0001 S1B tbl2 r10 column H,10.1,match
+BON21-049,I,6.9,REF-0001 S1B tbl2 r10 column I,6.9,match
+BON21-049,APAA_C20_over_C18,0.154,REF-0001 S1B tbl2 r10 column APAA_C20_over_C18,0.154,match
+BON21-049,UFA_C20_over_C18,1.689,REF-0001 S1B tbl2 r10 column UFA_C20_over_C18,1.689,match
+BON21-049,E_over_H,2.396,REF-0001 S1B tbl2 r10 E (%) / H (%),24.2 / 10.1,derived within 0.0005
+BON21-050,precursor_feedstock,Viviparus Shellfish,REF-0001 S1B tbl2 r11 Product,Viviparus Shellfish,match
+BON21-050,duration_h,5,REF-0001 S1B tbl2 r11 Cooking time (h),5,match
+BON21-050,temperature_C,270,REF-0001 S1B tbl2 r11 Cooking temperature (°C),270,match
+BON21-050,atmosphere,air (open tube),REF-0001 S1B tbl2 r11 Sealed + laboratory methods,no,condition mapped
+BON21-050,ceramic,yes,REF-0001 S1B tbl2 r11 Pottery amount (mg),65,arm mapped
+BON21-050,ceramic_powder_mg,65,REF-0001 S1B tbl2 r11 arm / Pottery amount (mg),65,match
+BON21-050,feedstock_mg,> 65,REF-0001 S1B tbl2 r11 approximate product amount (mg),> 65,match
+BON21-050,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r11 group heading / product,Aquatic animal,source group with project subclass
+BON21-050,APAA_C18_detected,yes,REF-0001 S1B tbl2 r11 C18 formed,yes,match
+BON21-050,APAA_C20_detected,yes,REF-0001 S1B tbl2 r11 C20 formed (powder arm only),yes,match
+BON21-050,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r11 table headings; no total yield,,unreported
+BON21-050,A,1.4,REF-0001 S1B tbl2 r11 column A,1.4,match
+BON21-050,B,2.8,REF-0001 S1B tbl2 r11 column B,2.8,match
+BON21-050,C,3.6,REF-0001 S1B tbl2 r11 column C,3.6,match
+BON21-050,D,6.6,REF-0001 S1B tbl2 r11 column D,6.6,match
+BON21-050,E,23.2,REF-0001 S1B tbl2 r11 column E,23.2,match
+BON21-050,F,29.2,REF-0001 S1B tbl2 r11 column F,29.2,match
+BON21-050,G,12.7,REF-0001 S1B tbl2 r11 column G,12.7,match
+BON21-050,H,13.0,REF-0001 S1B tbl2 r11 column H,13.0,match
+BON21-050,I,7.5,REF-0001 S1B tbl2 r11 column I,7.5,match
+BON21-050,APAA_C20_over_C18,0.57,REF-0001 S1B tbl2 r11 column APAA_C20_over_C18,0.570,match
+BON21-050,UFA_C20_over_C18,3.454,REF-0001 S1B tbl2 r11 column UFA_C20_over_C18,3.454,match
+BON21-050,E_over_H,1.785,REF-0001 S1B tbl2 r11 E (%) / H (%),23.2 / 13.0,derived within 0.0005
+BON21-051,precursor_feedstock,Perch,REF-0001 S1B tbl2 r12 Product,Perch,match
+BON21-051,duration_h,5,REF-0001 S1B tbl2 r12 Cooking time (h),5,match
+BON21-051,temperature_C,270,REF-0001 S1B tbl2 r12 Cooking temperature (°C),270,match
+BON21-051,atmosphere,air (open tube),REF-0001 S1B tbl2 r12 Sealed + laboratory methods,no,condition mapped
+BON21-051,ceramic,yes,REF-0001 S1B tbl2 r12 Pottery amount (mg),65,arm mapped
+BON21-051,ceramic_powder_mg,65,REF-0001 S1B tbl2 r12 arm / Pottery amount (mg),65,match
+BON21-051,feedstock_mg,> 65,REF-0001 S1B tbl2 r12 approximate product amount (mg),> 65,match
+BON21-051,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r12 group heading / product,Aquatic animal,source group with project subclass
+BON21-051,APAA_C18_detected,yes,REF-0001 S1B tbl2 r12 C18 formed,yes,match
+BON21-051,APAA_C20_detected,yes,REF-0001 S1B tbl2 r12 C20 formed (powder arm only),yes,match
+BON21-051,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r12 table headings; no total yield,,unreported
+BON21-051,A,2.0,REF-0001 S1B tbl2 r12 column A,2.0,match
+BON21-051,B,4.4,REF-0001 S1B tbl2 r12 column B,4.4,match
+BON21-051,C,6.2,REF-0001 S1B tbl2 r12 column C,6.2,match
+BON21-051,D,10.0,REF-0001 S1B tbl2 r12 column D,10.0,match
+BON21-051,E,23.1,REF-0001 S1B tbl2 r12 column E,23.1,match
+BON21-051,F,23.9,REF-0001 S1B tbl2 r12 column F,23.9,match
+BON21-051,G,12.3,REF-0001 S1B tbl2 r12 column G,12.3,match
+BON21-051,H,9.9,REF-0001 S1B tbl2 r12 column H,9.9,match
+BON21-051,I,8.2,REF-0001 S1B tbl2 r12 column I,8.2,match
+BON21-051,APAA_C20_over_C18,0.322,REF-0001 S1B tbl2 r12 column APAA_C20_over_C18,0.322,match
+BON21-051,UFA_C20_over_C18,4.945,REF-0001 S1B tbl2 r12 column UFA_C20_over_C18,4.945,match
+BON21-051,E_over_H,2.333,REF-0001 S1B tbl2 r12 E (%) / H (%),23.1 / 9.9,derived within 0.0005
+BON21-052,precursor_feedstock,Chestnut Flour,REF-0001 S1B tbl2 r14 Product,Chestnut Flour,match
+BON21-052,duration_h,5,REF-0001 S1B tbl2 r14 Cooking time (h),5,match
+BON21-052,temperature_C,270,REF-0001 S1B tbl2 r14 Cooking temperature (°C),270,match
+BON21-052,atmosphere,air (open tube),REF-0001 S1B tbl2 r14 Sealed + laboratory methods,no,condition mapped
+BON21-052,ceramic,yes,REF-0001 S1B tbl2 r14 Pottery amount (mg),65,arm mapped
+BON21-052,ceramic_powder_mg,65,REF-0001 S1B tbl2 r14 arm / Pottery amount (mg),65,match
+BON21-052,feedstock_mg,65,REF-0001 S1B tbl2 r14 approximate product amount (mg),65,match
+BON21-052,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r14 group heading / product,Terrestrial plant,source group with project subclass
+BON21-052,APAA_C18_detected,yes,REF-0001 S1B tbl2 r14 C18 formed,yes,match
+BON21-052,APAA_C20_detected,no,REF-0001 S1B tbl2 r14 C20 formed (powder arm only),no,match
+BON21-052,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r14 table headings; no total yield,,unreported
+BON21-052,A,3.2,REF-0001 S1B tbl2 r14 column A,3.2,match
+BON21-052,B,4.9,REF-0001 S1B tbl2 r14 column B,4.9,match
+BON21-052,C,5.3,REF-0001 S1B tbl2 r14 column C,5.3,match
+BON21-052,D,8.1,REF-0001 S1B tbl2 r14 column D,8.1,match
+BON21-052,E,25.6,REF-0001 S1B tbl2 r14 column E,25.6,match
+BON21-052,F,28.3,REF-0001 S1B tbl2 r14 column F,28.3,match
+BON21-052,G,10.5,REF-0001 S1B tbl2 r14 column G,10.5,match
+BON21-052,H,6.8,REF-0001 S1B tbl2 r14 column H,6.8,match
+BON21-052,I,7.4,REF-0001 S1B tbl2 r14 column I,7.4,match
+BON21-052,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r14 column APAA_C20_over_C18,0.000,match
+BON21-052,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r14 column UFA_C20_over_C18,0.000,match
+BON21-052,E_over_H,3.765,REF-0001 S1B tbl2 r14 E (%) / H (%),25.6 / 6.8,derived within 0.0005
+BON21-053,precursor_feedstock,Hazelnut Oil,REF-0001 S1B tbl2 r15 Product,Hazelnut Oil,match
+BON21-053,duration_h,5,REF-0001 S1B tbl2 r15 Cooking time (h),5,match
+BON21-053,temperature_C,270,REF-0001 S1B tbl2 r15 Cooking temperature (°C),270,match
+BON21-053,atmosphere,air (open tube),REF-0001 S1B tbl2 r15 Sealed + laboratory methods,no,condition mapped
+BON21-053,ceramic,yes,REF-0001 S1B tbl2 r15 Pottery amount (mg),65,arm mapped
+BON21-053,ceramic_powder_mg,65,REF-0001 S1B tbl2 r15 arm / Pottery amount (mg),65,match
+BON21-053,feedstock_mg,65,REF-0001 S1B tbl2 r15 approximate product amount (mg),65,match
+BON21-053,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r15 group heading / product,Terrestrial plant,source group with project subclass
+BON21-053,APAA_C18_detected,yes,REF-0001 S1B tbl2 r15 C18 formed,yes,match
+BON21-053,APAA_C20_detected,no,REF-0001 S1B tbl2 r15 C20 formed (powder arm only),no,match
+BON21-053,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r15 table headings; no total yield,,unreported
+BON21-053,A,1.1,REF-0001 S1B tbl2 r15 column A,1.1,match
+BON21-053,B,2.7,REF-0001 S1B tbl2 r15 column B,2.7,match
+BON21-053,C,4.1,REF-0001 S1B tbl2 r15 column C,4.1,match
+BON21-053,D,7.6,REF-0001 S1B tbl2 r15 column D,7.6,match
+BON21-053,E,25.7,REF-0001 S1B tbl2 r15 column E,25.7,match
+BON21-053,F,29.1,REF-0001 S1B tbl2 r15 column F,29.1,match
+BON21-053,G,13.6,REF-0001 S1B tbl2 r15 column G,13.6,match
+BON21-053,H,9.2,REF-0001 S1B tbl2 r15 column H,9.2,match
+BON21-053,I,6.8,REF-0001 S1B tbl2 r15 column I,6.8,match
+BON21-053,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r15 column APAA_C20_over_C18,0.000,match
+BON21-053,UFA_C20_over_C18,0.004,REF-0001 S1B tbl2 r15 column UFA_C20_over_C18,0.004,match
+BON21-053,E_over_H,2.793,REF-0001 S1B tbl2 r15 E (%) / H (%),25.7 / 9.2,derived within 0.0005
+BON21-054,precursor_feedstock,Hemp Oil,REF-0001 S1B tbl2 r16 Product,Hemp Oil ,match
+BON21-054,duration_h,5,REF-0001 S1B tbl2 r16 Cooking time (h),5,match
+BON21-054,temperature_C,270,REF-0001 S1B tbl2 r16 Cooking temperature (°C),270,match
+BON21-054,atmosphere,air (open tube),REF-0001 S1B tbl2 r16 Sealed + laboratory methods,no,condition mapped
+BON21-054,ceramic,yes,REF-0001 S1B tbl2 r16 Pottery amount (mg),65,arm mapped
+BON21-054,ceramic_powder_mg,65,REF-0001 S1B tbl2 r16 arm / Pottery amount (mg),65,match
+BON21-054,feedstock_mg,65,REF-0001 S1B tbl2 r16 approximate product amount (mg),65,match
+BON21-054,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r16 group heading / product,Terrestrial plant,source group with project subclass
+BON21-054,APAA_C18_detected,yes,REF-0001 S1B tbl2 r16 C18 formed,yes,match
+BON21-054,APAA_C20_detected,no,REF-0001 S1B tbl2 r16 C20 formed (powder arm only),no,match
+BON21-054,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r16 table headings; no total yield,,unreported
+BON21-054,A,1.6,REF-0001 S1B tbl2 r16 column A,1.6,match
+BON21-054,B,3.9,REF-0001 S1B tbl2 r16 column B,3.9,match
+BON21-054,C,6.1,REF-0001 S1B tbl2 r16 column C,6.1,match
+BON21-054,D,11.0,REF-0001 S1B tbl2 r16 column D,11.0,match
+BON21-054,E,28.8,REF-0001 S1B tbl2 r16 column E,28.8,match
+BON21-054,F,28.1,REF-0001 S1B tbl2 r16 column F,28.1,match
+BON21-054,G,9.4,REF-0001 S1B tbl2 r16 column G,9.4,match
+BON21-054,H,5.1,REF-0001 S1B tbl2 r16 column H,5.1,match
+BON21-054,I,6.1,REF-0001 S1B tbl2 r16 column I,6.1,match
+BON21-054,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r16 column APAA_C20_over_C18,0.000,match
+BON21-054,UFA_C20_over_C18,0.001,REF-0001 S1B tbl2 r16 column UFA_C20_over_C18,0.001,match
+BON21-054,E_over_H,5.647,REF-0001 S1B tbl2 r16 E (%) / H (%),28.8 / 5.1,derived within 0.0005
+BON21-055,precursor_feedstock,Rice Bran Oil,REF-0001 S1B tbl2 r17 Product,Rice Bran Oil,match
+BON21-055,duration_h,5,REF-0001 S1B tbl2 r17 Cooking time (h),5,match
+BON21-055,temperature_C,270,REF-0001 S1B tbl2 r17 Cooking temperature (°C),270,match
+BON21-055,atmosphere,air (open tube),REF-0001 S1B tbl2 r17 Sealed + laboratory methods,no,condition mapped
+BON21-055,ceramic,yes,REF-0001 S1B tbl2 r17 Pottery amount (mg),65,arm mapped
+BON21-055,ceramic_powder_mg,65,REF-0001 S1B tbl2 r17 arm / Pottery amount (mg),65,match
+BON21-055,feedstock_mg,65,REF-0001 S1B tbl2 r17 approximate product amount (mg),65,match
+BON21-055,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r17 group heading / product,Terrestrial plant,source group with project subclass
+BON21-055,APAA_C18_detected,yes,REF-0001 S1B tbl2 r17 C18 formed,yes,match
+BON21-055,APAA_C20_detected,no,REF-0001 S1B tbl2 r17 C20 formed (powder arm only),no,match
+BON21-055,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r17 table headings; no total yield,,unreported
+BON21-055,A,1.2,REF-0001 S1B tbl2 r17 column A,1.2,match
+BON21-055,B,2.9,REF-0001 S1B tbl2 r17 column B,2.9,match
+BON21-055,C,3.8,REF-0001 S1B tbl2 r17 column C,3.8,match
+BON21-055,D,8.1,REF-0001 S1B tbl2 r17 column D,8.1,match
+BON21-055,E,31.1,REF-0001 S1B tbl2 r17 column E,31.1,match
+BON21-055,F,32.5,REF-0001 S1B tbl2 r17 column F,32.5,match
+BON21-055,G,9.6,REF-0001 S1B tbl2 r17 column G,9.6,match
+BON21-055,H,5.2,REF-0001 S1B tbl2 r17 column H,5.2,match
+BON21-055,I,5.7,REF-0001 S1B tbl2 r17 column I,5.7,match
+BON21-055,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r17 column APAA_C20_over_C18,0.000,match
+BON21-055,UFA_C20_over_C18,0.006,REF-0001 S1B tbl2 r17 column UFA_C20_over_C18,0.006,match
+BON21-055,E_over_H,5.981,REF-0001 S1B tbl2 r17 E (%) / H (%),31.1 / 5.2,derived within 0.0005
+BON21-056,precursor_feedstock,Walnut Oil,REF-0001 S1B tbl2 r18 Product,Walnut Oil,match
+BON21-056,duration_h,5,REF-0001 S1B tbl2 r18 Cooking time (h),5,match
+BON21-056,temperature_C,270,REF-0001 S1B tbl2 r18 Cooking temperature (°C),270,match
+BON21-056,atmosphere,air (open tube),REF-0001 S1B tbl2 r18 Sealed + laboratory methods,no,condition mapped
+BON21-056,ceramic,yes,REF-0001 S1B tbl2 r18 Pottery amount (mg),65,arm mapped
+BON21-056,ceramic_powder_mg,65,REF-0001 S1B tbl2 r18 arm / Pottery amount (mg),65,match
+BON21-056,feedstock_mg,65,REF-0001 S1B tbl2 r18 approximate product amount (mg),65,match
+BON21-056,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r18 group heading / product,Terrestrial plant,source group with project subclass
+BON21-056,APAA_C18_detected,yes,REF-0001 S1B tbl2 r18 C18 formed,yes,match
+BON21-056,APAA_C20_detected,no,REF-0001 S1B tbl2 r18 C20 formed (powder arm only),no,match
+BON21-056,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r18 table headings; no total yield,,unreported
+BON21-056,A,1.3,REF-0001 S1B tbl2 r18 column A,1.3,match
+BON21-056,B,2.5,REF-0001 S1B tbl2 r18 column B,2.5,match
+BON21-056,C,3.0,REF-0001 S1B tbl2 r18 column C,3.0,match
+BON21-056,D,7.1,REF-0001 S1B tbl2 r18 column D,7.1,match
+BON21-056,E,28.1,REF-0001 S1B tbl2 r18 column E,28.1,match
+BON21-056,F,30.9,REF-0001 S1B tbl2 r18 column F,30.9,match
+BON21-056,G,12.9,REF-0001 S1B tbl2 r18 column G,12.9,match
+BON21-056,H,7.7,REF-0001 S1B tbl2 r18 column H,7.7,match
+BON21-056,I,6.6,REF-0001 S1B tbl2 r18 column I,6.6,match
+BON21-056,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r18 column APAA_C20_over_C18,0.000,match
+BON21-056,UFA_C20_over_C18,0.002,REF-0001 S1B tbl2 r18 column UFA_C20_over_C18,0.002,match
+BON21-056,E_over_H,3.649,REF-0001 S1B tbl2 r18 E (%) / H (%),28.1 / 7.7,derived within 0.0005
+BON21-057,precursor_feedstock,Leek leave,REF-0001 S1B tbl2 r19 Product,Leek leave,match
+BON21-057,duration_h,5,REF-0001 S1B tbl2 r19 Cooking time (h),5,match
+BON21-057,temperature_C,270,REF-0001 S1B tbl2 r19 Cooking temperature (°C),270,match
+BON21-057,atmosphere,air (open tube),REF-0001 S1B tbl2 r19 Sealed + laboratory methods,no,condition mapped
+BON21-057,ceramic,yes,REF-0001 S1B tbl2 r19 Pottery amount (mg),65,arm mapped
+BON21-057,ceramic_powder_mg,65,REF-0001 S1B tbl2 r19 arm / Pottery amount (mg),65,match
+BON21-057,feedstock_mg,300,REF-0001 S1B tbl2 r19 approximate product amount (mg),300,match
+BON21-057,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r19 group heading / product,Terrestrial plant,source group with project subclass
+BON21-057,APAA_C18_detected,yes,REF-0001 S1B tbl2 r19 C18 formed,yes,match
+BON21-057,APAA_C20_detected,no,REF-0001 S1B tbl2 r19 C20 formed (powder arm only),no,match
+BON21-057,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r19 table headings; no total yield,,unreported
+BON21-057,A,0.8,REF-0001 S1B tbl2 r19 column A,0.8,match
+BON21-057,B,2.1,REF-0001 S1B tbl2 r19 column B,2.1,match
+BON21-057,C,2.8,REF-0001 S1B tbl2 r19 column C,2.8,match
+BON21-057,D,5.7,REF-0001 S1B tbl2 r19 column D,5.7,match
+BON21-057,E,20.7,REF-0001 S1B tbl2 r19 column E,20.7,match
+BON21-057,F,30.2,REF-0001 S1B tbl2 r19 column F,30.2,match
+BON21-057,G,14.1,REF-0001 S1B tbl2 r19 column G,14.1,match
+BON21-057,H,14.3,REF-0001 S1B tbl2 r19 column H,14.3,match
+BON21-057,I,9.2,REF-0001 S1B tbl2 r19 column I,9.2,match
+BON21-057,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r19 column APAA_C20_over_C18,0.000,match
+BON21-057,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r19 column UFA_C20_over_C18,0.000,match
+BON21-057,E_over_H,1.448,REF-0001 S1B tbl2 r19 E (%) / H (%),20.7 / 14.3,derived within 0.0005
+BON21-058,precursor_feedstock,Leek white part,REF-0001 S1B tbl2 r20 Product,Leek white part,match
+BON21-058,duration_h,5,REF-0001 S1B tbl2 r20 Cooking time (h),5,match
+BON21-058,temperature_C,270,REF-0001 S1B tbl2 r20 Cooking temperature (°C),270,match
+BON21-058,atmosphere,air (open tube),REF-0001 S1B tbl2 r20 Sealed + laboratory methods,no,condition mapped
+BON21-058,ceramic,yes,REF-0001 S1B tbl2 r20 Pottery amount (mg),65,arm mapped
+BON21-058,ceramic_powder_mg,65,REF-0001 S1B tbl2 r20 arm / Pottery amount (mg),65,match
+BON21-058,feedstock_mg,300,REF-0001 S1B tbl2 r20 approximate product amount (mg),300,match
+BON21-058,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r20 group heading / product,Terrestrial plant,source group with project subclass
+BON21-058,APAA_C18_detected,yes,REF-0001 S1B tbl2 r20 C18 formed,yes,match
+BON21-058,APAA_C20_detected,no,REF-0001 S1B tbl2 r20 C20 formed (powder arm only),no,match
+BON21-058,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r20 table headings; no total yield,,unreported
+BON21-058,A,1.0,REF-0001 S1B tbl2 r20 column A,1.0,match
+BON21-058,B,2.4,REF-0001 S1B tbl2 r20 column B,2.4,match
+BON21-058,C,3.2,REF-0001 S1B tbl2 r20 column C,3.2,match
+BON21-058,D,6.5,REF-0001 S1B tbl2 r20 column D,6.5,match
+BON21-058,E,28.8,REF-0001 S1B tbl2 r20 column E,28.8,match
+BON21-058,F,33.1,REF-0001 S1B tbl2 r20 column F,33.1,match
+BON21-058,G,10.8,REF-0001 S1B tbl2 r20 column G,10.8,match
+BON21-058,H,7.5,REF-0001 S1B tbl2 r20 column H,7.5,match
+BON21-058,I,6.8,REF-0001 S1B tbl2 r20 column I,6.8,match
+BON21-058,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r20 column APAA_C20_over_C18,0.000,match
+BON21-058,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r20 column UFA_C20_over_C18,0.000,match
+BON21-058,E_over_H,3.84,REF-0001 S1B tbl2 r20 E (%) / H (%),28.8 / 7.5,derived within 0.0005
+BON21-059,precursor_feedstock,Onion,REF-0001 S1B tbl2 r21 Product,Onion,match
+BON21-059,duration_h,5,REF-0001 S1B tbl2 r21 Cooking time (h),5,match
+BON21-059,temperature_C,270,REF-0001 S1B tbl2 r21 Cooking temperature (°C),270,match
+BON21-059,atmosphere,air (open tube),REF-0001 S1B tbl2 r21 Sealed + laboratory methods,no,condition mapped
+BON21-059,ceramic,yes,REF-0001 S1B tbl2 r21 Pottery amount (mg),65,arm mapped
+BON21-059,ceramic_powder_mg,65,REF-0001 S1B tbl2 r21 arm / Pottery amount (mg),65,match
+BON21-059,feedstock_mg,300,REF-0001 S1B tbl2 r21 approximate product amount (mg),300,match
+BON21-059,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r21 group heading / product,Terrestrial plant,source group with project subclass
+BON21-059,APAA_C18_detected,yes,REF-0001 S1B tbl2 r21 C18 formed,yes,match
+BON21-059,APAA_C20_detected,no,REF-0001 S1B tbl2 r21 C20 formed (powder arm only),no,match
+BON21-059,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r21 table headings; no total yield,,unreported
+BON21-059,A,1.2,REF-0001 S1B tbl2 r21 column A,1.2,match
+BON21-059,B,2.6,REF-0001 S1B tbl2 r21 column B,2.6,match
+BON21-059,C,4.0,REF-0001 S1B tbl2 r21 column C,4.0,match
+BON21-059,D,8.5,REF-0001 S1B tbl2 r21 column D,8.5,match
+BON21-059,E,28.6,REF-0001 S1B tbl2 r21 column E,28.6,match
+BON21-059,F,30.6,REF-0001 S1B tbl2 r21 column F,30.6,match
+BON21-059,G,10.7,REF-0001 S1B tbl2 r21 column G,10.7,match
+BON21-059,H,6.1,REF-0001 S1B tbl2 r21 column H,6.1,match
+BON21-059,I,7.5,REF-0001 S1B tbl2 r21 column I,7.5,match
+BON21-059,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r21 column APAA_C20_over_C18,0.000,match
+BON21-059,UFA_C20_over_C18,0.019,REF-0001 S1B tbl2 r21 column UFA_C20_over_C18,0.019,match
+BON21-059,E_over_H,4.689,REF-0001 S1B tbl2 r21 E (%) / H (%),28.6 / 6.1,derived within 0.0005
+BON21-060,precursor_feedstock,Cabbage,REF-0001 S1B tbl2 r22 Product,Cabbage,match
+BON21-060,duration_h,5,REF-0001 S1B tbl2 r22 Cooking time (h),5,match
+BON21-060,temperature_C,270,REF-0001 S1B tbl2 r22 Cooking temperature (°C),270,match
+BON21-060,atmosphere,air (open tube),REF-0001 S1B tbl2 r22 Sealed + laboratory methods,no,condition mapped
+BON21-060,ceramic,yes,REF-0001 S1B tbl2 r22 Pottery amount (mg),65,arm mapped
+BON21-060,ceramic_powder_mg,65,REF-0001 S1B tbl2 r22 arm / Pottery amount (mg),65,match
+BON21-060,feedstock_mg,300,REF-0001 S1B tbl2 r22 approximate product amount (mg),300,match
+BON21-060,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r22 group heading / product,Terrestrial plant,source group with project subclass
+BON21-060,APAA_C18_detected,yes,REF-0001 S1B tbl2 r22 C18 formed,yes,match
+BON21-060,APAA_C20_detected,no,REF-0001 S1B tbl2 r22 C20 formed (powder arm only),no,match
+BON21-060,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r22 table headings; no total yield,,unreported
+BON21-060,A,0.9,REF-0001 S1B tbl2 r22 column A,0.9,match
+BON21-060,B,2.4,REF-0001 S1B tbl2 r22 column B,2.4,match
+BON21-060,C,2.4,REF-0001 S1B tbl2 r22 column C,2.4,match
+BON21-060,D,4.1,REF-0001 S1B tbl2 r22 column D,4.1,match
+BON21-060,E,15.0,REF-0001 S1B tbl2 r22 column E,15.0,match
+BON21-060,F,28.6,REF-0001 S1B tbl2 r22 column F,28.6,match
+BON21-060,G,18.1,REF-0001 S1B tbl2 r22 column G,18.1,match
+BON21-060,H,19.0,REF-0001 S1B tbl2 r22 column H,19.0,match
+BON21-060,I,9.5,REF-0001 S1B tbl2 r22 column I,9.5,match
+BON21-060,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r22 column APAA_C20_over_C18,0.000,match
+BON21-060,UFA_C20_over_C18,0.007,REF-0001 S1B tbl2 r22 column UFA_C20_over_C18,0.007,match
+BON21-060,E_over_H,0.789,REF-0001 S1B tbl2 r22 E (%) / H (%),15.0 / 19.0,derived within 0.0005
+BON21-061,precursor_feedstock,Almond,REF-0001 S1B tbl2 r23 Product,Almond,match
+BON21-061,duration_h,5,REF-0001 S1B tbl2 r23 Cooking time (h),5,match
+BON21-061,temperature_C,270,REF-0001 S1B tbl2 r23 Cooking temperature (°C),270,match
+BON21-061,atmosphere,air (open tube),REF-0001 S1B tbl2 r23 Sealed + laboratory methods,no,condition mapped
+BON21-061,ceramic,yes,REF-0001 S1B tbl2 r23 Pottery amount (mg),65,arm mapped
+BON21-061,ceramic_powder_mg,65,REF-0001 S1B tbl2 r23 arm / Pottery amount (mg),65,match
+BON21-061,feedstock_mg,300,REF-0001 S1B tbl2 r23 approximate product amount (mg),300,match
+BON21-061,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r23 group heading / product,Terrestrial plant,source group with project subclass
+BON21-061,APAA_C18_detected,yes,REF-0001 S1B tbl2 r23 C18 formed,yes,match
+BON21-061,APAA_C20_detected,no,REF-0001 S1B tbl2 r23 C20 formed (powder arm only),no,match
+BON21-061,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r23 table headings; no total yield,,unreported
+BON21-061,A,1.5,REF-0001 S1B tbl2 r23 column A,1.5,match
+BON21-061,B,3.1,REF-0001 S1B tbl2 r23 column B,3.1,match
+BON21-061,C,3.7,REF-0001 S1B tbl2 r23 column C,3.7,match
+BON21-061,D,6.4,REF-0001 S1B tbl2 r23 column D,6.4,match
+BON21-061,E,34.9,REF-0001 S1B tbl2 r23 column E,34.9,match
+BON21-061,F,35.2,REF-0001 S1B tbl2 r23 column F,35.2,match
+BON21-061,G,6.1,REF-0001 S1B tbl2 r23 column G,6.1,match
+BON21-061,H,4.0,REF-0001 S1B tbl2 r23 column H,4.0,match
+BON21-061,I,5.2,REF-0001 S1B tbl2 r23 column I,5.2,match
+BON21-061,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r23 column APAA_C20_over_C18,0.000,match
+BON21-061,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r23 column UFA_C20_over_C18,0.000,match
+BON21-061,E_over_H,8.725,REF-0001 S1B tbl2 r23 E (%) / H (%),34.9 / 4.0,derived within 0.0005
+BON21-062,precursor_feedstock,Walnut,REF-0001 S1B tbl2 r24 Product,Walnut,match
+BON21-062,duration_h,5,REF-0001 S1B tbl2 r24 Cooking time (h),5,match
+BON21-062,temperature_C,270,REF-0001 S1B tbl2 r24 Cooking temperature (°C),270,match
+BON21-062,atmosphere,air (open tube),REF-0001 S1B tbl2 r24 Sealed + laboratory methods,no,condition mapped
+BON21-062,ceramic,yes,REF-0001 S1B tbl2 r24 Pottery amount (mg),65,arm mapped
+BON21-062,ceramic_powder_mg,65,REF-0001 S1B tbl2 r24 arm / Pottery amount (mg),65,match
+BON21-062,feedstock_mg,300,REF-0001 S1B tbl2 r24 approximate product amount (mg),300,match
+BON21-062,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r24 group heading / product,Terrestrial plant,source group with project subclass
+BON21-062,APAA_C18_detected,yes,REF-0001 S1B tbl2 r24 C18 formed,yes,match
+BON21-062,APAA_C20_detected,no,REF-0001 S1B tbl2 r24 C20 formed (powder arm only),no,match
+BON21-062,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r24 table headings; no total yield,,unreported
+BON21-062,A,1.6,REF-0001 S1B tbl2 r24 column A,1.6,match
+BON21-062,B,3.0,REF-0001 S1B tbl2 r24 column B,3.0,match
+BON21-062,C,3.5,REF-0001 S1B tbl2 r24 column C,3.5,match
+BON21-062,D,6.3,REF-0001 S1B tbl2 r24 column D,6.3,match
+BON21-062,E,31.6,REF-0001 S1B tbl2 r24 column E,31.6,match
+BON21-062,F,34.0,REF-0001 S1B tbl2 r24 column F,34.0,match
+BON21-062,G,8.2,REF-0001 S1B tbl2 r24 column G,8.2,match
+BON21-062,H,5.4,REF-0001 S1B tbl2 r24 column H,5.4,match
+BON21-062,I,6.5,REF-0001 S1B tbl2 r24 column I,6.5,match
+BON21-062,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r24 column APAA_C20_over_C18,0.000,match
+BON21-062,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r24 column UFA_C20_over_C18,0.000,match
+BON21-062,E_over_H,5.852,REF-0001 S1B tbl2 r24 E (%) / H (%),31.6 / 5.4,derived within 0.0005
+BON21-063,precursor_feedstock,Wheat,REF-0001 S1B tbl2 r25 Product,Wheat,match
+BON21-063,duration_h,5,REF-0001 S1B tbl2 r25 Cooking time (h),5,match
+BON21-063,temperature_C,270,REF-0001 S1B tbl2 r25 Cooking temperature (°C),270,match
+BON21-063,atmosphere,air (open tube),REF-0001 S1B tbl2 r25 Sealed + laboratory methods,no,condition mapped
+BON21-063,ceramic,yes,REF-0001 S1B tbl2 r25 Pottery amount (mg),65,arm mapped
+BON21-063,ceramic_powder_mg,65,REF-0001 S1B tbl2 r25 arm / Pottery amount (mg),65,match
+BON21-063,feedstock_mg,300,REF-0001 S1B tbl2 r25 approximate product amount (mg),300,match
+BON21-063,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r25 group heading / product,Terrestrial plant,source group with project subclass
+BON21-063,APAA_C18_detected,yes,REF-0001 S1B tbl2 r25 C18 formed,yes,match
+BON21-063,APAA_C20_detected,no,REF-0001 S1B tbl2 r25 C20 formed (powder arm only),no,match
+BON21-063,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r25 table headings; no total yield,,unreported
+BON21-063,A,1.5,REF-0001 S1B tbl2 r25 column A,1.5,match
+BON21-063,B,2.9,REF-0001 S1B tbl2 r25 column B,2.9,match
+BON21-063,C,3.5,REF-0001 S1B tbl2 r25 column C,3.5,match
+BON21-063,D,6.1,REF-0001 S1B tbl2 r25 column D,6.1,match
+BON21-063,E,31.9,REF-0001 S1B tbl2 r25 column E,31.9,match
+BON21-063,F,34.6,REF-0001 S1B tbl2 r25 column F,34.6,match
+BON21-063,G,8.1,REF-0001 S1B tbl2 r25 column G,8.1,match
+BON21-063,H,5.1,REF-0001 S1B tbl2 r25 column H,5.1,match
+BON21-063,I,6.4,REF-0001 S1B tbl2 r25 column I,6.4,match
+BON21-063,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r25 column APAA_C20_over_C18,0.000,match
+BON21-063,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r25 column UFA_C20_over_C18,0.000,match
+BON21-063,E_over_H,6.255,REF-0001 S1B tbl2 r25 E (%) / H (%),31.9 / 5.1,derived within 0.0005
+BON21-064,precursor_feedstock,Barley,REF-0001 S1B tbl2 r26 Product,Barley,match
+BON21-064,duration_h,5,REF-0001 S1B tbl2 r26 Cooking time (h),5,match
+BON21-064,temperature_C,270,REF-0001 S1B tbl2 r26 Cooking temperature (°C),270,match
+BON21-064,atmosphere,air (open tube),REF-0001 S1B tbl2 r26 Sealed + laboratory methods,no,condition mapped
+BON21-064,ceramic,yes,REF-0001 S1B tbl2 r26 Pottery amount (mg),65,arm mapped
+BON21-064,ceramic_powder_mg,65,REF-0001 S1B tbl2 r26 arm / Pottery amount (mg),65,match
+BON21-064,feedstock_mg,300,REF-0001 S1B tbl2 r26 approximate product amount (mg),300,match
+BON21-064,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r26 group heading / product,Terrestrial plant,source group with project subclass
+BON21-064,APAA_C18_detected,yes,REF-0001 S1B tbl2 r26 C18 formed,yes,match
+BON21-064,APAA_C20_detected,no,REF-0001 S1B tbl2 r26 C20 formed (powder arm only),no,match
+BON21-064,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r26 table headings; no total yield,,unreported
+BON21-064,A,1.3,REF-0001 S1B tbl2 r26 column A,1.3,match
+BON21-064,B,2.6,REF-0001 S1B tbl2 r26 column B,2.6,match
+BON21-064,C,3.0,REF-0001 S1B tbl2 r26 column C,3.0,match
+BON21-064,D,5.6,REF-0001 S1B tbl2 r26 column D,5.6,match
+BON21-064,E,32.3,REF-0001 S1B tbl2 r26 column E,32.3,match
+BON21-064,F,35.3,REF-0001 S1B tbl2 r26 column F,35.3,match
+BON21-064,G,7.9,REF-0001 S1B tbl2 r26 column G,7.9,match
+BON21-064,H,5.5,REF-0001 S1B tbl2 r26 column H,5.5,match
+BON21-064,I,6.4,REF-0001 S1B tbl2 r26 column I,6.4,match
+BON21-064,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r26 column APAA_C20_over_C18,0.000,match
+BON21-064,UFA_C20_over_C18,0.007,REF-0001 S1B tbl2 r26 column UFA_C20_over_C18,0.007,match
+BON21-064,E_over_H,5.873,REF-0001 S1B tbl2 r26 E (%) / H (%),32.3 / 5.5,derived within 0.0005
+BON21-065,precursor_feedstock,Carrot leave,REF-0001 S1B tbl2 r27 Product,Carrot leave,match
+BON21-065,duration_h,5,REF-0001 S1B tbl2 r27 Cooking time (h),5,match
+BON21-065,temperature_C,270,REF-0001 S1B tbl2 r27 Cooking temperature (°C),270,match
+BON21-065,atmosphere,air (open tube),REF-0001 S1B tbl2 r27 Sealed + laboratory methods,no,condition mapped
+BON21-065,ceramic,yes,REF-0001 S1B tbl2 r27 Pottery amount (mg),65,arm mapped
+BON21-065,ceramic_powder_mg,65,REF-0001 S1B tbl2 r27 arm / Pottery amount (mg),65,match
+BON21-065,feedstock_mg,300,REF-0001 S1B tbl2 r27 approximate product amount (mg),300,match
+BON21-065,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r27 group heading / product,Terrestrial plant,source group with project subclass
+BON21-065,APAA_C18_detected,yes,REF-0001 S1B tbl2 r27 C18 formed,yes,match
+BON21-065,APAA_C20_detected,no,REF-0001 S1B tbl2 r27 C20 formed (powder arm only),no,match
+BON21-065,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r27 table headings; no total yield,,unreported
+BON21-065,A,0.8,REF-0001 S1B tbl2 r27 column A,0.8,match
+BON21-065,B,2.5,REF-0001 S1B tbl2 r27 column B,2.5,match
+BON21-065,C,2.3,REF-0001 S1B tbl2 r27 column C,2.3,match
+BON21-065,D,4.5,REF-0001 S1B tbl2 r27 column D,4.5,match
+BON21-065,E,24.3,REF-0001 S1B tbl2 r27 column E,24.3,match
+BON21-065,F,33.3,REF-0001 S1B tbl2 r27 column F,33.3,match
+BON21-065,G,12.4,REF-0001 S1B tbl2 r27 column G,12.4,match
+BON21-065,H,12.4,REF-0001 S1B tbl2 r27 column H,12.4,match
+BON21-065,I,7.5,REF-0001 S1B tbl2 r27 column I,7.5,match
+BON21-065,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r27 column APAA_C20_over_C18,0.000,match
+BON21-065,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r27 column UFA_C20_over_C18,0.000,match
+BON21-065,E_over_H,1.96,REF-0001 S1B tbl2 r27 E (%) / H (%),24.3 / 12.4,derived within 0.0005
+BON21-066,precursor_feedstock,Carrot,REF-0001 S1B tbl2 r28 Product,Carrot,match
+BON21-066,duration_h,5,REF-0001 S1B tbl2 r28 Cooking time (h),5,match
+BON21-066,temperature_C,270,REF-0001 S1B tbl2 r28 Cooking temperature (°C),270,match
+BON21-066,atmosphere,air (open tube),REF-0001 S1B tbl2 r28 Sealed + laboratory methods,no,condition mapped
+BON21-066,ceramic,yes,REF-0001 S1B tbl2 r28 Pottery amount (mg),65,arm mapped
+BON21-066,ceramic_powder_mg,65,REF-0001 S1B tbl2 r28 arm / Pottery amount (mg),65,match
+BON21-066,feedstock_mg,300,REF-0001 S1B tbl2 r28 approximate product amount (mg),300,match
+BON21-066,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r28 group heading / product,Terrestrial plant,source group with project subclass
+BON21-066,APAA_C18_detected,yes,REF-0001 S1B tbl2 r28 C18 formed,yes,match
+BON21-066,APAA_C20_detected,no,REF-0001 S1B tbl2 r28 C20 formed (powder arm only),no,match
+BON21-066,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r28 table headings; no total yield,,unreported
+BON21-066,A,1.3,REF-0001 S1B tbl2 r28 column A,1.3,match
+BON21-066,B,3.3,REF-0001 S1B tbl2 r28 column B,3.3,match
+BON21-066,C,3.3,REF-0001 S1B tbl2 r28 column C,3.3,match
+BON21-066,D,6.5,REF-0001 S1B tbl2 r28 column D,6.5,match
+BON21-066,E,28.1,REF-0001 S1B tbl2 r28 column E,28.1,match
+BON21-066,F,32.1,REF-0001 S1B tbl2 r28 column F,32.1,match
+BON21-066,G,10.9,REF-0001 S1B tbl2 r28 column G,10.9,match
+BON21-066,H,7.4,REF-0001 S1B tbl2 r28 column H,7.4,match
+BON21-066,I,7.1,REF-0001 S1B tbl2 r28 column I,7.1,match
+BON21-066,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r28 column APAA_C20_over_C18,0.000,match
+BON21-066,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r28 column UFA_C20_over_C18,0.000,match
+BON21-066,E_over_H,3.797,REF-0001 S1B tbl2 r28 E (%) / H (%),28.1 / 7.4,derived within 0.0005
+BON21-067,precursor_feedstock,Olive oil,REF-0001 S1B tbl2 r29 Product,Olive oil,match
+BON21-067,duration_h,5,REF-0001 S1B tbl2 r29 Cooking time (h),5,match
+BON21-067,temperature_C,270,REF-0001 S1B tbl2 r29 Cooking temperature (°C),270,match
+BON21-067,atmosphere,air (open tube),REF-0001 S1B tbl2 r29 Sealed + laboratory methods,no,condition mapped
+BON21-067,ceramic,yes,REF-0001 S1B tbl2 r29 Pottery amount (mg),65,arm mapped
+BON21-067,ceramic_powder_mg,65,REF-0001 S1B tbl2 r29 arm / Pottery amount (mg),65,match
+BON21-067,feedstock_mg,65,REF-0001 S1B tbl2 r29 approximate product amount (mg),65,match
+BON21-067,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r29 group heading / product,Terrestrial plant,source group with project subclass
+BON21-067,APAA_C18_detected,yes,REF-0001 S1B tbl2 r29 C18 formed,yes,match
+BON21-067,APAA_C20_detected,no,REF-0001 S1B tbl2 r29 C20 formed (powder arm only),no,match
+BON21-067,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r29 table headings; no total yield,,unreported
+BON21-067,A,3.4,REF-0001 S1B tbl2 r29 column A,3.4,match
+BON21-067,B,6.4,REF-0001 S1B tbl2 r29 column B,6.4,match
+BON21-067,C,9.0,REF-0001 S1B tbl2 r29 column C,9.0,match
+BON21-067,D,14.0,REF-0001 S1B tbl2 r29 column D,14.0,match
+BON21-067,E,22.1,REF-0001 S1B tbl2 r29 column E,22.1,match
+BON21-067,F,19.3,REF-0001 S1B tbl2 r29 column F,19.3,match
+BON21-067,G,12.9,REF-0001 S1B tbl2 r29 column G,12.9,match
+BON21-067,H,6.2,REF-0001 S1B tbl2 r29 column H,6.2,match
+BON21-067,I,6.7,REF-0001 S1B tbl2 r29 column I,6.7,match
+BON21-067,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r29 column APAA_C20_over_C18,0.000,match
+BON21-067,UFA_C20_over_C18,0.007,REF-0001 S1B tbl2 r29 column UFA_C20_over_C18,0.007,match
+BON21-067,E_over_H,3.565,REF-0001 S1B tbl2 r29 E (%) / H (%),22.1 / 6.2,derived within 0.0005
+BON21-068,precursor_feedstock,Pistachio,REF-0001 S1B tbl2 r30 Product,Pistachio,match
+BON21-068,duration_h,5,REF-0001 S1B tbl2 r30 Cooking time (h),5,match
+BON21-068,temperature_C,270,REF-0001 S1B tbl2 r30 Cooking temperature (°C),270,match
+BON21-068,atmosphere,air (open tube),REF-0001 S1B tbl2 r30 Sealed + laboratory methods,no,condition mapped
+BON21-068,ceramic,yes,REF-0001 S1B tbl2 r30 Pottery amount (mg),65,arm mapped
+BON21-068,ceramic_powder_mg,65,REF-0001 S1B tbl2 r30 arm / Pottery amount (mg),65,match
+BON21-068,feedstock_mg,300,REF-0001 S1B tbl2 r30 approximate product amount (mg),300,match
+BON21-068,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r30 group heading / product,Terrestrial plant,source group with project subclass
+BON21-068,APAA_C18_detected,yes,REF-0001 S1B tbl2 r30 C18 formed,yes,match
+BON21-068,APAA_C20_detected,no,REF-0001 S1B tbl2 r30 C20 formed (powder arm only),no,match
+BON21-068,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r30 table headings; no total yield,,unreported
+BON21-068,A,1.7,REF-0001 S1B tbl2 r30 column A,1.7,match
+BON21-068,B,4.2,REF-0001 S1B tbl2 r30 column B,4.2,match
+BON21-068,C,6.7,REF-0001 S1B tbl2 r30 column C,6.7,match
+BON21-068,D,10.8,REF-0001 S1B tbl2 r30 column D,10.8,match
+BON21-068,E,31.6,REF-0001 S1B tbl2 r30 column E,31.6,match
+BON21-068,F,29.5,REF-0001 S1B tbl2 r30 column F,29.5,match
+BON21-068,G,6.3,REF-0001 S1B tbl2 r30 column G,6.3,match
+BON21-068,H,4.0,REF-0001 S1B tbl2 r30 column H,4.0,match
+BON21-068,I,5.2,REF-0001 S1B tbl2 r30 column I,5.2,match
+BON21-068,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r30 column APAA_C20_over_C18,0.000,match
+BON21-068,UFA_C20_over_C18,0.005,REF-0001 S1B tbl2 r30 column UFA_C20_over_C18,0.005,match
+BON21-068,E_over_H,7.9,REF-0001 S1B tbl2 r30 E (%) / H (%),31.6 / 4.0,derived within 0.0005
+BON21-069,precursor_feedstock,Viburnum,REF-0001 S1B tbl2 r31 Product,Viburnum,match
+BON21-069,duration_h,5,REF-0001 S1B tbl2 r31 Cooking time (h),5,match
+BON21-069,temperature_C,270,REF-0001 S1B tbl2 r31 Cooking temperature (°C),270,match
+BON21-069,atmosphere,air (open tube),REF-0001 S1B tbl2 r31 Sealed + laboratory methods,no,condition mapped
+BON21-069,ceramic,yes,REF-0001 S1B tbl2 r31 Pottery amount (mg),65,arm mapped
+BON21-069,ceramic_powder_mg,65,REF-0001 S1B tbl2 r31 arm / Pottery amount (mg),65,match
+BON21-069,feedstock_mg,300,REF-0001 S1B tbl2 r31 approximate product amount (mg),300,match
+BON21-069,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r31 group heading / product,Terrestrial plant,source group with project subclass
+BON21-069,APAA_C18_detected,yes,REF-0001 S1B tbl2 r31 C18 formed,yes,match
+BON21-069,APAA_C20_detected,no,REF-0001 S1B tbl2 r31 C20 formed (powder arm only),no,match
+BON21-069,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r31 table headings; no total yield,,unreported
+BON21-069,A,1.9,REF-0001 S1B tbl2 r31 column A,1.9,match
+BON21-069,B,3.8,REF-0001 S1B tbl2 r31 column B,3.8,match
+BON21-069,C,5.2,REF-0001 S1B tbl2 r31 column C,5.2,match
+BON21-069,D,8.9,REF-0001 S1B tbl2 r31 column D,8.9,match
+BON21-069,E,29.3,REF-0001 S1B tbl2 r31 column E,29.3,match
+BON21-069,F,29.7,REF-0001 S1B tbl2 r31 column F,29.7,match
+BON21-069,G,8.8,REF-0001 S1B tbl2 r31 column G,8.8,match
+BON21-069,H,5.6,REF-0001 S1B tbl2 r31 column H,5.6,match
+BON21-069,I,6.9,REF-0001 S1B tbl2 r31 column I,6.9,match
+BON21-069,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r31 column APAA_C20_over_C18,0.000,match
+BON21-069,UFA_C20_over_C18,0.03,REF-0001 S1B tbl2 r31 column UFA_C20_over_C18,0.030,match
+BON21-069,E_over_H,5.232,REF-0001 S1B tbl2 r31 E (%) / H (%),29.3 / 5.6,derived within 0.0005
+BON21-070,precursor_feedstock,Spinach,REF-0001 S1B tbl2 r32 Product,Spinach,match
+BON21-070,duration_h,5,REF-0001 S1B tbl2 r32 Cooking time (h),5,match
+BON21-070,temperature_C,270,REF-0001 S1B tbl2 r32 Cooking temperature (°C),270,match
+BON21-070,atmosphere,air (open tube),REF-0001 S1B tbl2 r32 Sealed + laboratory methods,no,condition mapped
+BON21-070,ceramic,yes,REF-0001 S1B tbl2 r32 Pottery amount (mg),65,arm mapped
+BON21-070,ceramic_powder_mg,65,REF-0001 S1B tbl2 r32 arm / Pottery amount (mg),65,match
+BON21-070,feedstock_mg,300,REF-0001 S1B tbl2 r32 approximate product amount (mg),300,match
+BON21-070,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r32 group heading / product,Terrestrial plant,source group with project subclass
+BON21-070,APAA_C18_detected,yes,REF-0001 S1B tbl2 r32 C18 formed,yes,match
+BON21-070,APAA_C20_detected,no,REF-0001 S1B tbl2 r32 C20 formed (powder arm only),no,match
+BON21-070,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r32 table headings; no total yield,,unreported
+BON21-070,A,0.8,REF-0001 S1B tbl2 r32 column A,0.8,match
+BON21-070,B,2.4,REF-0001 S1B tbl2 r32 column B,2.4,match
+BON21-070,C,3.5,REF-0001 S1B tbl2 r32 column C,3.5,match
+BON21-070,D,3.4,REF-0001 S1B tbl2 r32 column D,3.4,match
+BON21-070,E,11.8,REF-0001 S1B tbl2 r32 column E,11.8,match
+BON21-070,F,29.0,REF-0001 S1B tbl2 r32 column F,29.0,match
+BON21-070,G,16.4,REF-0001 S1B tbl2 r32 column G,16.4,match
+BON21-070,H,23.5,REF-0001 S1B tbl2 r32 column H,23.5,match
+BON21-070,I,9.3,REF-0001 S1B tbl2 r32 column I,9.3,match
+BON21-070,APAA_C20_over_C18,0.0,REF-0001 S1B tbl2 r32 column APAA_C20_over_C18,0.000,match
+BON21-070,UFA_C20_over_C18,0.006,REF-0001 S1B tbl2 r32 column UFA_C20_over_C18,0.006,match
+BON21-070,E_over_H,0.502,REF-0001 S1B tbl2 r32 E (%) / H (%),11.8 / 23.5,derived within 0.0005
+BON21-071,precursor_feedstock,Millet seed,REF-0001 S1B tbl2 r33 Product,Millet seed,match
+BON21-071,duration_h,5,REF-0001 S1B tbl2 r33 Cooking time (h),5,match
+BON21-071,temperature_C,270,REF-0001 S1B tbl2 r33 Cooking temperature (°C),270,match
+BON21-071,atmosphere,air (open tube),REF-0001 S1B tbl2 r33 Sealed + laboratory methods,no,condition mapped
+BON21-071,ceramic,yes,REF-0001 S1B tbl2 r33 Pottery amount (mg),65,arm mapped
+BON21-071,ceramic_powder_mg,65,REF-0001 S1B tbl2 r33 arm / Pottery amount (mg),65,match
+BON21-071,feedstock_mg,300,REF-0001 S1B tbl2 r33 approximate product amount (mg),300,match
+BON21-071,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r33 group heading / product,Terrestrial plant,source group with project subclass
+BON21-071,APAA_C18_detected,yes,REF-0001 S1B tbl2 r33 C18 formed,yes,match
+BON21-071,APAA_C20_detected,yes,REF-0001 S1B tbl2 r33 C20 formed (powder arm only),yes,match
+BON21-071,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r33 table headings; no total yield,,unreported
+BON21-071,A,1.5,REF-0001 S1B tbl2 r33 column A,1.5,match
+BON21-071,B,3.0,REF-0001 S1B tbl2 r33 column B,3.0,match
+BON21-071,C,7.1,REF-0001 S1B tbl2 r33 column C,7.1,match
+BON21-071,D,7.1,REF-0001 S1B tbl2 r33 column D,7.1,match
+BON21-071,E,29.9,REF-0001 S1B tbl2 r33 column E,29.9,match
+BON21-071,F,31.5,REF-0001 S1B tbl2 r33 column F,31.5,match
+BON21-071,G,8.6,REF-0001 S1B tbl2 r33 column G,8.6,match
+BON21-071,H,5.1,REF-0001 S1B tbl2 r33 column H,5.1,match
+BON21-071,I,6.4,REF-0001 S1B tbl2 r33 column I,6.4,match
+BON21-071,APAA_C20_over_C18,0.051,REF-0001 S1B tbl2 r33 column APAA_C20_over_C18,0.051,match
+BON21-071,UFA_C20_over_C18,0.007,REF-0001 S1B tbl2 r33 column UFA_C20_over_C18,0.007,match
+BON21-071,E_over_H,5.863,REF-0001 S1B tbl2 r33 E (%) / H (%),29.9 / 5.1,derived within 0.0005
+BON21-072,precursor_feedstock,Quinoa seed,REF-0001 S1B tbl2 r34 Product,Quinoa seed,match
+BON21-072,duration_h,5,REF-0001 S1B tbl2 r34 Cooking time (h),5,match
+BON21-072,temperature_C,270,REF-0001 S1B tbl2 r34 Cooking temperature (°C),270,match
+BON21-072,atmosphere,air (open tube),REF-0001 S1B tbl2 r34 Sealed + laboratory methods,no,condition mapped
+BON21-072,ceramic,yes,REF-0001 S1B tbl2 r34 Pottery amount (mg),65,arm mapped
+BON21-072,ceramic_powder_mg,65,REF-0001 S1B tbl2 r34 arm / Pottery amount (mg),65,match
+BON21-072,feedstock_mg,300,REF-0001 S1B tbl2 r34 approximate product amount (mg),300,match
+BON21-072,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r34 group heading / product,Terrestrial plant,source group with project subclass
+BON21-072,APAA_C18_detected,yes,REF-0001 S1B tbl2 r34 C18 formed,yes,match
+BON21-072,APAA_C20_detected,yes,REF-0001 S1B tbl2 r34 C20 formed (powder arm only),yes,match
+BON21-072,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r34 table headings; no total yield,,unreported
+BON21-072,A,1.4,REF-0001 S1B tbl2 r34 column A,1.4,match
+BON21-072,B,3.0,REF-0001 S1B tbl2 r34 column B,3.0,match
+BON21-072,C,6.2,REF-0001 S1B tbl2 r34 column C,6.2,match
+BON21-072,D,6.2,REF-0001 S1B tbl2 r34 column D,6.2,match
+BON21-072,E,29.3,REF-0001 S1B tbl2 r34 column E,29.3,match
+BON21-072,F,32.5,REF-0001 S1B tbl2 r34 column F,32.5,match
+BON21-072,G,8.6,REF-0001 S1B tbl2 r34 column G,8.6,match
+BON21-072,H,6.4,REF-0001 S1B tbl2 r34 column H,6.4,match
+BON21-072,I,6.3,REF-0001 S1B tbl2 r34 column I,6.3,match
+BON21-072,APAA_C20_over_C18,0.007,REF-0001 S1B tbl2 r34 column APAA_C20_over_C18,0.007,match
+BON21-072,UFA_C20_over_C18,0.014,REF-0001 S1B tbl2 r34 column UFA_C20_over_C18,0.014,match
+BON21-072,E_over_H,4.578,REF-0001 S1B tbl2 r34 E (%) / H (%),29.3 / 6.4,derived within 0.0005
+BON21-073,precursor_feedstock,Rice grain,REF-0001 S1B tbl2 r35 Product,Rice grain,match
+BON21-073,duration_h,5,REF-0001 S1B tbl2 r35 Cooking time (h),5,match
+BON21-073,temperature_C,270,REF-0001 S1B tbl2 r35 Cooking temperature (°C),270,match
+BON21-073,atmosphere,air (open tube),REF-0001 S1B tbl2 r35 Sealed + laboratory methods,no,condition mapped
+BON21-073,ceramic,yes,REF-0001 S1B tbl2 r35 Pottery amount (mg),65,arm mapped
+BON21-073,ceramic_powder_mg,65,REF-0001 S1B tbl2 r35 arm / Pottery amount (mg),65,match
+BON21-073,feedstock_mg,300,REF-0001 S1B tbl2 r35 approximate product amount (mg),300,match
+BON21-073,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r35 group heading / product,Terrestrial plant,source group with project subclass
+BON21-073,APAA_C18_detected,yes,REF-0001 S1B tbl2 r35 C18 formed,yes,match
+BON21-073,APAA_C20_detected,yes,REF-0001 S1B tbl2 r35 C20 formed (powder arm only),yes,match
+BON21-073,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r35 table headings; no total yield,,unreported
+BON21-073,A,2.0,REF-0001 S1B tbl2 r35 column A,2.0,match
+BON21-073,B,3.9,REF-0001 S1B tbl2 r35 column B,3.9,match
+BON21-073,C,4.9,REF-0001 S1B tbl2 r35 column C,4.9,match
+BON21-073,D,8.2,REF-0001 S1B tbl2 r35 column D,8.2,match
+BON21-073,E,31.4,REF-0001 S1B tbl2 r35 column E,31.4,match
+BON21-073,F,31.4,REF-0001 S1B tbl2 r35 column F,31.4,match
+BON21-073,G,7.9,REF-0001 S1B tbl2 r35 column G,7.9,match
+BON21-073,H,4.6,REF-0001 S1B tbl2 r35 column H,4.6,match
+BON21-073,I,5.8,REF-0001 S1B tbl2 r35 column I,5.8,match
+BON21-073,APAA_C20_over_C18,0.004,REF-0001 S1B tbl2 r35 column APAA_C20_over_C18,0.004,match
+BON21-073,UFA_C20_over_C18,0.007,REF-0001 S1B tbl2 r35 column UFA_C20_over_C18,0.007,match
+BON21-073,E_over_H,6.826,REF-0001 S1B tbl2 r35 E (%) / H (%),31.4 / 4.6,derived within 0.0005
+BON21-074,precursor_feedstock,Sesame seed,REF-0001 S1B tbl2 r36 Product,Sesame seed,match
+BON21-074,duration_h,5,REF-0001 S1B tbl2 r36 Cooking time (h),5,match
+BON21-074,temperature_C,270,REF-0001 S1B tbl2 r36 Cooking temperature (°C),270,match
+BON21-074,atmosphere,air (open tube),REF-0001 S1B tbl2 r36 Sealed + laboratory methods,no,condition mapped
+BON21-074,ceramic,yes,REF-0001 S1B tbl2 r36 Pottery amount (mg),65,arm mapped
+BON21-074,ceramic_powder_mg,65,REF-0001 S1B tbl2 r36 arm / Pottery amount (mg),65,match
+BON21-074,feedstock_mg,300,REF-0001 S1B tbl2 r36 approximate product amount (mg),300,match
+BON21-074,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r36 group heading / product,Terrestrial plant,source group with project subclass
+BON21-074,APAA_C18_detected,yes,REF-0001 S1B tbl2 r36 C18 formed,yes,match
+BON21-074,APAA_C20_detected,yes,REF-0001 S1B tbl2 r36 C20 formed (powder arm only),yes,match
+BON21-074,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r36 table headings; no total yield,,unreported
+BON21-074,A,1.7,REF-0001 S1B tbl2 r36 column A,1.7,match
+BON21-074,B,3.4,REF-0001 S1B tbl2 r36 column B,3.4,match
+BON21-074,C,4.1,REF-0001 S1B tbl2 r36 column C,4.1,match
+BON21-074,D,7.0,REF-0001 S1B tbl2 r36 column D,7.0,match
+BON21-074,E,31.6,REF-0001 S1B tbl2 r36 column E,31.6,match
+BON21-074,F,33.4,REF-0001 S1B tbl2 r36 column F,33.4,match
+BON21-074,G,7.9,REF-0001 S1B tbl2 r36 column G,7.9,match
+BON21-074,H,4.7,REF-0001 S1B tbl2 r36 column H,4.7,match
+BON21-074,I,6.2,REF-0001 S1B tbl2 r36 column I,6.2,match
+BON21-074,APAA_C20_over_C18,0.003,REF-0001 S1B tbl2 r36 column APAA_C20_over_C18,0.003,match
+BON21-074,UFA_C20_over_C18,0.0,REF-0001 S1B tbl2 r36 column UFA_C20_over_C18,0.000,match
+BON21-074,E_over_H,6.723,REF-0001 S1B tbl2 r36 E (%) / H (%),31.6 / 4.7,derived within 0.0005
+BON21-075,precursor_feedstock,Acorn seed,REF-0001 S1B tbl2 r37 Product,Acorn seed,match
+BON21-075,duration_h,5,REF-0001 S1B tbl2 r37 Cooking time (h),5,match
+BON21-075,temperature_C,270,REF-0001 S1B tbl2 r37 Cooking temperature (°C),270,match
+BON21-075,atmosphere,air (open tube),REF-0001 S1B tbl2 r37 Sealed + laboratory methods,no,condition mapped
+BON21-075,ceramic,yes,REF-0001 S1B tbl2 r37 Pottery amount (mg),65,arm mapped
+BON21-075,ceramic_powder_mg,65,REF-0001 S1B tbl2 r37 arm / Pottery amount (mg),65,match
+BON21-075,feedstock_mg,300,REF-0001 S1B tbl2 r37 approximate product amount (mg),300,match
+BON21-075,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r37 group heading / product,Terrestrial plant,source group with project subclass
+BON21-075,APAA_C18_detected,yes,REF-0001 S1B tbl2 r37 C18 formed,yes,match
+BON21-075,APAA_C20_detected,yes,REF-0001 S1B tbl2 r37 C20 formed (powder arm only),yes,match
+BON21-075,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r37 table headings; no total yield,,unreported
+BON21-075,A,1.7,REF-0001 S1B tbl2 r37 column A,1.7,match
+BON21-075,B,3.6,REF-0001 S1B tbl2 r37 column B,3.6,match
+BON21-075,C,4.5,REF-0001 S1B tbl2 r37 column C,4.5,match
+BON21-075,D,8.1,REF-0001 S1B tbl2 r37 column D,8.1,match
+BON21-075,E,26.6,REF-0001 S1B tbl2 r37 column E,26.6,match
+BON21-075,F,29.2,REF-0001 S1B tbl2 r37 column F,29.2,match
+BON21-075,G,10.9,REF-0001 S1B tbl2 r37 column G,10.9,match
+BON21-075,H,7.5,REF-0001 S1B tbl2 r37 column H,7.5,match
+BON21-075,I,7.9,REF-0001 S1B tbl2 r37 column I,7.9,match
+BON21-075,APAA_C20_over_C18,0.006,REF-0001 S1B tbl2 r37 column APAA_C20_over_C18,0.006,match
+BON21-075,UFA_C20_over_C18,0.009,REF-0001 S1B tbl2 r37 column UFA_C20_over_C18,0.009,match
+BON21-075,E_over_H,3.547,REF-0001 S1B tbl2 r37 E (%) / H (%),26.6 / 7.5,derived within 0.0005
