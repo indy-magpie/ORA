@@ -39,3 +39,12 @@ $ curl -LsS --max-time 45 -o /tmp/ora10-des-pub -w '%{http_code}' https://online
 403, curl exit 0, HTML challenge page
 $ curl -LsS --max-time 45 -o /tmp/ora10-wiley-pdf -w '%{http_code}' https://onlinelibrary.wiley.com/doi/pdf/10.1002/ejlt.200501159
 403, curl exit 0
+
+$ curl -sSL --max-time 30 -o work/primary/ORA-10/Corpus-J45.json -w '%{http_code}' 'https://api.crossref.org/works/10.1016/0009-3084(96)02576-6'
+HTTP 404, curl exit 0
+SHA-256 ae8462e3af85ca7577aaa97ff22a194f9dfd7fada58cf4944b53d2fdfa7b1f92
+
+$ curl -sSL --max-time 30 -o work/primary/ORA-10/CLA-Crossref.json -w '%{http_code}' https://api.crossref.org/works/10.1002/ejlt.200401088
+HTTP 200, curl exit 0
+SHA-256 c4d8aa56347948d081d38e76cd956b18cf867423dea2053ea811524f617a5b01
+Thermally induced formation of conjugated isomers of linoleic acid | 107, 167-172
