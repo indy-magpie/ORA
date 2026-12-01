@@ -1,5 +1,3 @@
 # Research checkpoint
 
-ORA-11 · attempt 1 · review
-
-Base commit `a5a91440e39de0543c2f47af92ac9527243b34c1`. Scoped tables, graph and source mappings ready for separate review of the two claims and raw measures.
+ORA-11 complete after separate review. Scoped network links four compound classes, three proposed transformations and two oil endpoints to source evidence. The diagram identifies the untested conversion to APAA-C18. Artifact commit `e5a67d278cd729103dbb0514bc34c3f0502ba646`. See `workflow/reports/ORA-11-attempt-1.json`. Select ORA-13.
