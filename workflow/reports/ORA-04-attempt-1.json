@@ -1,0 +1,124 @@
+{
+  "task_id": "ORA-04",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "aaa4b33e94165e12ed1e414176ec33880824bc98",
+  "artifact_commit": "8a181f35dba54503dee4b9cf633b86f3594c0d69",
+  "summary": "Source-mapped 75 treatments, preserved conflicting saturated control charges and gas descriptions, and checked alternate files.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-04-treatments.md",
+      "sha256": "bb148e7c686749bcb67060f893c88ffb34eac3e3da0f258835ea6ef8c99a505f"
+    },
+    {
+      "path": "data/audit/ORA-04-treatment-cells.csv",
+      "sha256": "6808b5d54a06d10fbe62ba80c455b3cd9f123b9f1864ceaf6e9f0a6147dccdc9"
+    },
+    {
+      "path": "analysis/audits/treatment_cells.py",
+      "sha256": "0a60472cce0e33d5f87338b1ed42ad2316383dc65fc81d03cab176b030cd6245"
+    },
+    {
+      "path": "workflow/logs/ORA-04-1.txt",
+      "sha256": "0ba86167b97d15b485c563c3ae24e57dfbe9496d625c90e7e0bad6de766db38f"
+    },
+    {
+      "path": "workflow/logs/ORA-04-2.txt",
+      "sha256": "c86a0126f6ffc48bde79c63dab173a807d837dc3d863c8c93baae12e49c9cd49"
+    },
+    {
+      "path": "workflow/logs/ORA-04-3.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-04-4.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/reviews/ORA-04-attempt-1.md",
+      "sha256": "64d65e47ce8337c46f3df8f4944c3225ca7886d132fccb280d0f49ae68e8334f"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python analysis/audits/treatment_cells.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-04-1.txt"
+    },
+    {
+      "command": "sha256sum recovered/bondetti/bondetti2021_treatments*.csv",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-04-2.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-04-3.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-04-4.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-04-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-04-treatments.md",
+        "data/audit/ORA-04-treatment-cells.csv",
+        "analysis/audits/treatment_cells.py",
+        "workflow/reviews/ORA-04-attempt-1.md#ORA-04-C1"
+      ]
+    },
+    {
+      "id": "ORA-04-C2",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-04-treatments.md",
+        "data/audit/ORA-04-treatment-cells.csv",
+        "analysis/audits/treatment_cells.py",
+        "workflow/reviews/ORA-04-attempt-1.md#ORA-04-C2"
+      ]
+    },
+    {
+      "id": "ORA-04-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-04-treatments.md",
+        "data/audit/ORA-04-treatment-cells.csv",
+        "analysis/audits/treatment_cells.py",
+        "workflow/reviews/ORA-04-attempt-1.md#ORA-04-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Powder-arm detection and printed profiles",
+      "source": "REF-0001",
+      "locator": "S1A Word table 1 rows 5\u201322 and S1B Word tables 1\u20132; row and column locators in ORA-04-treatment-cells.csv",
+      "assessment": "Powder-free S1A has a C18 detection cell only. 53 E/H ratios agree with ratios of reported percentages to 0.0005. Missing total yields remain unavailable."
+    },
+    {
+      "claim": "Saturated control charge is internally inconsistent",
+      "source": "REF-0001",
+      "locator": "S1A rows 15\u201316 approximate product amount versus main Table 1 data rows 11\u201312, Laboratory and field experiments paragraph 2",
+      "assessment": "65 mg in S1A versus approximately 20 mg in the article. Four project arm records affected. No charge-dependent calculation accepted."
+    },
+    {
+      "claim": "Physical state of sealed rapeseed tubes",
+      "source": "REF-0001",
+      "locator": "Laboratory and field experiments paragraph 2; Evacuated versus aerobic conditions; DOCX Fig. S1 caption",
+      "assessment": "Eight arm records correspond to sealed yes. Methods say nitrogen; caption says evacuated. Pressure and preparation sequence remain unresolved."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-04-attempt-1.md"
+  },
+  "limitations": [
+    "C18:0 charge, sealed gas preparation, per-food replication and no-powder C20 profiles remain unresolved."
+  ]
+}
