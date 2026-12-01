@@ -1,0 +1,103 @@
+{
+  "task_id": "ORA-03",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "df1ee30588adbc42b6359de3eabb59ca40327d94",
+  "artifact_commit": "931f4c6f82bd3a78807aee4ff9a94aaca4995218",
+  "summary": "Verified all three printed percentages for 39 products and reproduced four source-level closure flags.",
+  "outputs": [
+    {
+      "path": "docs/audits/ORA-03-precursors.md",
+      "sha256": "239486a6c850c3958b953a2b1ad7faa4a883f18e0a59a76b9e1b09d290f17928"
+    },
+    {
+      "path": "data/audit/ORA-03-precursor-cells.csv",
+      "sha256": "3e8512d712b391e3f8e2c38010be3b683263bd1d23021ee1d0b24d977cc364b7"
+    },
+    {
+      "path": "analysis/audits/precursor_cells.py",
+      "sha256": "7a9dbdb04ae5c97e5bab4d82503283e718b498f63c82e5fb2714618f67d96e81"
+    },
+    {
+      "path": "workflow/logs/ORA-03-1.txt",
+      "sha256": "7280acda49aba8e0e127afd0abb265c02e0e3e0e92f31bfb8761142ce48ba751"
+    },
+    {
+      "path": "workflow/logs/ORA-03-2.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-03-3.txt",
+      "sha256": "fd589d0e54ed695fe1f6c01f697cd9bb3a2ce2b00ad9e4a162ab914727821730"
+    },
+    {
+      "path": "workflow/reviews/ORA-03-attempt-1.md",
+      "sha256": "b7f4733aa59c692d189befcb81037fa7b7dd380b0aa9a0ef85bc2614220da680"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python analysis/audits/precursor_cells.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-03-1.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-03-2.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-03-3.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-03-C1",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-03-precursors.md",
+        "data/audit/ORA-03-precursor-cells.csv",
+        "analysis/audits/precursor_cells.py",
+        "workflow/reviews/ORA-03-attempt-1.md#ORA-03-C1"
+      ]
+    },
+    {
+      "id": "ORA-03-C2",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-03-precursors.md",
+        "data/audit/ORA-03-precursor-cells.csv",
+        "analysis/audits/precursor_cells.py",
+        "workflow/reviews/ORA-03-attempt-1.md#ORA-03-C2"
+      ]
+    },
+    {
+      "id": "ORA-03-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-03-precursors.md",
+        "data/audit/ORA-03-precursor-cells.csv",
+        "analysis/audits/precursor_cells.py",
+        "workflow/reviews/ORA-03-attempt-1.md#ORA-03-C3"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "Initial precursor percentages and closure flags",
+      "source": "REF-0001",
+      "locator": "DOCX Table S3, all product rows, Yielding C18:1, C18:2 and C18:3 (%) columns; cell locators in audit table",
+      "assessment": "117 displayed values match. Four shortfalls exceed ordinary nearest-tenth rounding of an exhaustive three-part composition. Their cause is unresolved."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-03-attempt-1.md"
+  },
+  "limitations": [
+    "Composition denominator and reasons for shortfalls remain unresolved."
+  ]
+}
