@@ -1,0 +1,5 @@
+$ git clone --no-local --branch research/apaa-audit /workspace/ORA /tmp/ora13-clean-papers && git -C /tmp/ora13-clean-papers rev-parse HEAD && git -C /tmp/ora13-clean-papers status --porcelain
+Cloning into '/tmp/ora13-clean-papers'...
+0cf62d0e4594376768807de91c0c3be3b9375584
+
+exit_code=0

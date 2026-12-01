@@ -3,6 +3,21 @@
 Completion is per dataset and result, not a single claim that the project is
 reproducible. Recovery checks and scientific validation are separate.
 
+## Draft package checked on 1 December 2026
+
+| Checklist area | Status for the selected paper outputs |
+| --- | --- |
+| Input identity, eligibility, transcription and missingness | Checked for Bondetti S1A/S1B/S2/S3 and the scoped network. Eight hashed model inputs and the ORA-02–06 audits preserve original values, missingness and limits. The two uploaded articles are identified by hash and source locator. |
+| Analysis, units and uncertainty | Checked for the reported outputs. Methods, joins, response denominators, model controls, holdout groups, seeds and sensitivity limits are in the reviewed analysis and ORA-08–09 reports. |
+| Provenance and version boundaries | Checked for the two mechanism claims. The diagram and five tables preserve observation-level links. Other historical network edges, cross-study isomer alignment and missing integration builders remain outstanding. |
+| Software and regeneration | A fresh checkout at 0cf62d0 regenerated all 16 laboratory CSVs, five supplementary tables, the laboratory figure and both network files. Output hashes or byte comparisons matched in the recorded CPython/Graphviz environment. Four numerical controls passed. The checkout reused the previously installed locked Python environment. |
+| Paper outputs and availability | The draft, claim table, two figures, source records, exclusions and reproduction command are indexed. Rechecking private literature pages requires the specified source copies. |
+| Licensing and publication | Author approval, reuse permissions, licensing, deposition and a release tag remain outstanding. |
+
+[Inventory and rerun instructions](paper/inventory.md) · [Fresh-checkout log](../workflow/logs/ORA-13-reproduction-3.txt)
+
+The original recovery checklist below records the starting scope across the wider project.
+
 ## Inputs and evidence
 
 - [x] Preserve recovered working files unchanged and record paths, byte counts,

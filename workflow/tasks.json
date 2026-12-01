@@ -342,7 +342,7 @@
         "ORA-12"
       ],
       "validation": "synthesis",
-      "status": "in_progress",
+      "status": "review",
       "attempts": 1,
       "report": null,
       "blocker": null,

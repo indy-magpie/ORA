@@ -1,0 +1,50 @@
+$ cd /tmp/ora13-clean-papers && PATH=/tmp/ora08-frozen-env/bin:$PATH bash docs/paper/regenerate.sh /tmp/ora13-clean-papers-output
+test_geometry (__main__.Controls.test_geometry) ... ok
+test_holdout (__main__.Controls.test_holdout) ... ok
+test_invalid_inputs (__main__.Controls.test_invalid_inputs) ... ok
+test_source_anchor (__main__.Controls.test_source_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.276s
+
+OK
+39 foods, 33 held-out groups, 73 validated profiles
+M0 mean TVD 0.133515107
+group_mean mean TVD 0.091664879
+row_mean mean TVD 0.091366540
+M1_heldout mean TVD 0.099473310
+M1_full mean TVD 0.095058369
+simplex_in_sample mean TVD 0.039172366
+NNLS_in_sample mean TVD 0.042593656
+34 coefficient fits; boundary hits 0
+S3_closure.csv: OK
+fits.csv: OK
+food_errors.csv: OK
+food_profiles.csv: OK
+identifiability.csv: OK
+laboratory_inclusion.csv: OK
+metrics.csv: OK
+rapeseed.csv: OK
+rapeseed_contrasts.csv: OK
+reference.csv: OK
+reference_distances.csv: OK
+reference_weight_ranges.csv: OK
+rounding.csv: OK
+scenarios.csv: OK
+subset_comparisons.csv: OK
+weights.csv: OK
+39 paired foods; 33 holdout groups; 20 below equal error
+Verified 16 accepted source tables and generated the subset, paired and sensitivity summaries.
+paired_food_errors.csv: OK
+rounding_summary.csv: OK
+scenario_ranges.csv: OK
+subset_errors.csv: OK
+weighting.csv: OK
+prediction-errors.png: OK
+REF=4 CMP=4 RXN=3 OBS=16 EVD=25
+fryer-high-oleate: 8 endpoint measurements
+fryer-normal: 8 endpoint measurements
+ring-network.dot: identical
+ring-network.svg: identical
+
+exit_code=0

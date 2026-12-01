@@ -1,0 +1,7 @@
+$ python /tmp/ora13-linkcheck.py
+docs/paper/inventory.md 19 verified local links
+docs/paper/claims.md 7 verified local links
+docs/paper/README.md 10 verified local links
+docs/reproducibility.md 2 verified local links
+
+exit_code=0

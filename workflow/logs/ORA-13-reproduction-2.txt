@@ -1,0 +1,21 @@
+$ cd /tmp/ora13-clean-papers && /tmp/ora08-frozen-env/bin/python -m pip check && /tmp/ora08-frozen-env/bin/python -m pip freeze && /tmp/ora08-frozen-env/bin/python --version && dot -V && uname -sm
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+No broken requirements found.
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.10.8
+numpy==2.3.5
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.17.0
+tzdata==2026.6
+Python 3.12.14
+dot - graphviz version 2.42.4 (0)
+Linux x86_64
+
+exit_code=0

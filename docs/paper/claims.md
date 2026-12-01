@@ -1,0 +1,10 @@
+# Claim and evidence table
+
+| Claim in the draft | Evidence and locator | Scope or contrary evidence |
+| --- | --- | --- |
+| Measured precursor weights gave mean TVD 0.1335, calibrated weights 0.0995, held-out mean 0.0917. | REF-0001 supporting Tables S1A, S1B and S3. [Subset errors, row all](../../results/2026-12-01-bondetti-robustness/subset_errors.csv) | Each food contributes equally to the mean error. Three S3 species are normalised to their own total. Error concerns relative signal. |
+| Calibration beat the comparator for 20 of 39 foods; the mean ordering persisted in the non-aquatic subset. | [Paired food errors](../../results/2026-12-01-bondetti-robustness/paired_food_errors.csv) and [non_aquatic row](../../results/2026-12-01-bondetti-robustness/subset_errors.csv) | The split uses 33 recognisable groups. No validated archaeological cutoff follows. |
+| Eight components in used sunflower oils represent four basic saturated ring structures. | REF-0002 pp. 102–107, Figs. 1–4, Table 1, peaks 1–8 in both oil columns. [OBS-0001–0016](../../data/literature/observations.csv) | Two oil endpoints. Four peak-specific configurations assigned. Starting-oil background is discussed on p. 108. |
+| The primary and review articles propose different explanations of the same products. | REF-0002 pp. 108–109, Fig. 5 and Table 2; REF-0003 pp. 768–769, Figs. 3–4. [Evidence records](../../data/literature/evidence.csv) | The review’s 275 °C conflicts with the primary frying protocol. The primary authors infer the oleate origin. |
+| Conversion from a purified cyclohexyl product to APAA-C18 remains open. | REF-0004, lines 24–26, CL-72; RXN-0003. [Project record](../../recovered/network/destaillats_integration_notes.md) | Neither audited article reports a conversion assay or an APAA detection limit for this proposed experiment. |
+| The earlier thesis–Bondetti bridge adds no accepted quantitative comparison. | [ORA-12 audit, source mappings and disposition](../audits/ORA-12-integration.md) | The unresolved charge, different atmospheres and mismatched bridge exclude a matched replication claim. |
