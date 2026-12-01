@@ -91,7 +91,11 @@ def main():
             add("duration_h", "Cooking time (h)", s[1])
             add("temperature_C", "Cooking temperature (°C)", s[2])
             assert record["atmosphere"] == ("nitrogen (sealed)" if s[3] == "yes" else "air (open tube)")
-            add("atmosphere", "Sealed + laboratory methods", s[3], "condition mapped")
+            if s[3] == "yes":
+                add("atmosphere", "Sealed; laboratory methods paragraph 2; Fig. S1 caption",
+                    "yes | sealed under nitrogen | evacuated", "gas preparation unresolved")
+            else:
+                add("atmosphere", "Sealed + laboratory methods", s[3], "condition mapped")
             add("ceramic", "without-powder column" if without else "Pottery amount (mg)",
                 "without pottery powder" if without else s[4], "arm mapped")
             if without:
@@ -104,7 +108,7 @@ def main():
             else:
                 add("feedstock_mg", "approximate product amount (mg)", s[5])
             add("commodity_group", "group heading / product", s[0] if lab else group,
-                "project category" if lab else "source group with project subclass")
+                "project category" if lab else "source group with CSV subclass (see PCA text)")
             add("APAA_C18_detected", "C18 formed without pottery powder" if without else "C18 formed",
                 s[19] if without else s[6])
             add("APAA_C20_detected", "C20 formed (powder arm only)", "" if without else s[7],

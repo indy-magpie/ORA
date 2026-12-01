@@ -1,4 +1,4 @@
 $ python analysis/audits/treatment_cells.py
-75 treatment records; assessment counts [('arm mapped', 75), ('blank in source', 2), ('condition mapped', 75), ('dash in source', 70), ('derived absence of added powder', 18), ('derived within 0.0005', 53), ('match', 1040), ('project category', 36), ('source conflict', 4), ('source group with project subclass', 39), ('unavailable', 22), ('unreported', 75), ('unreported for arm', 216)]
+75 treatment records; assessment counts [('arm mapped', 75), ('blank in source', 2), ('condition mapped', 67), ('dash in source', 70), ('derived absence of added powder', 18), ('derived within 0.0005', 53), ('gas preparation unresolved', 8), ('match', 1040), ('project category', 36), ('source conflict', 4), ('source group with CSV subclass (see PCA text)', 39), ('unavailable', 22), ('unreported', 75), ('unreported for arm', 216)]
 
 exit_code=0

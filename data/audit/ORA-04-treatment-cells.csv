@@ -2,7 +2,7 @@ treatment_id,field,legacy_value,source_locator,source_representation,assessment
 BON21-001,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r5 Product,Rape seed oil,match
 BON21-001,duration_h,1,REF-0001 S1A tbl1 r5 Cooking time (h),1,match
 BON21-001,temperature_C,270,REF-0001 S1A tbl1 r5 Cooking temperature (°C),270,match
-BON21-001,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r5 Sealed + laboratory methods,yes,condition mapped
+BON21-001,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r5 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-001,ceramic,yes,REF-0001 S1A tbl1 r5 Pottery amount (mg),100,arm mapped
 BON21-001,ceramic_powder_mg,100,REF-0001 S1A tbl1 r5 arm / Pottery amount (mg),100,match
 BON21-001,feedstock_mg,65,REF-0001 S1A tbl1 r5 approximate product amount (mg),65,match
@@ -25,7 +25,7 @@ BON21-001,E_over_H,0.799,REF-0001 S1A tbl1 r5 E (%) / H (%),13.1 / 16.4,derived 
 BON21-002,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r5 Product,Rape seed oil,match
 BON21-002,duration_h,1,REF-0001 S1A tbl1 r5 Cooking time (h),1,match
 BON21-002,temperature_C,270,REF-0001 S1A tbl1 r5 Cooking temperature (°C),270,match
-BON21-002,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r5 Sealed + laboratory methods,yes,condition mapped
+BON21-002,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r5 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-002,ceramic,no,REF-0001 S1A tbl1 r5 without-powder column,without pottery powder,arm mapped
 BON21-002,ceramic_powder_mg,0,REF-0001 S1A tbl1 r5 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
 BON21-002,feedstock_mg,65,REF-0001 S1A tbl1 r5 approximate product amount (mg),65,match
@@ -48,7 +48,7 @@ BON21-002,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r5 E/H missing components
 BON21-003,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r6 Product,Rape seed oil,match
 BON21-003,duration_h,5,REF-0001 S1A tbl1 r6 Cooking time (h),5,match
 BON21-003,temperature_C,270,REF-0001 S1A tbl1 r6 Cooking temperature (°C),270,match
-BON21-003,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r6 Sealed + laboratory methods,yes,condition mapped
+BON21-003,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r6 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-003,ceramic,yes,REF-0001 S1A tbl1 r6 Pottery amount (mg),100,arm mapped
 BON21-003,ceramic_powder_mg,100,REF-0001 S1A tbl1 r6 arm / Pottery amount (mg),100,match
 BON21-003,feedstock_mg,65,REF-0001 S1A tbl1 r6 approximate product amount (mg),65,match
@@ -71,7 +71,7 @@ BON21-003,E_over_H,0.864,REF-0001 S1A tbl1 r6 E (%) / H (%),14.6 / 16.9,derived 
 BON21-004,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r6 Product,Rape seed oil,match
 BON21-004,duration_h,5,REF-0001 S1A tbl1 r6 Cooking time (h),5,match
 BON21-004,temperature_C,270,REF-0001 S1A tbl1 r6 Cooking temperature (°C),270,match
-BON21-004,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r6 Sealed + laboratory methods,yes,condition mapped
+BON21-004,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r6 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-004,ceramic,no,REF-0001 S1A tbl1 r6 without-powder column,without pottery powder,arm mapped
 BON21-004,ceramic_powder_mg,0,REF-0001 S1A tbl1 r6 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
 BON21-004,feedstock_mg,65,REF-0001 S1A tbl1 r6 approximate product amount (mg),65,match
@@ -94,7 +94,7 @@ BON21-004,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r6 E/H missing components
 BON21-005,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r7 Product,Rape seed oil,match
 BON21-005,duration_h,10,REF-0001 S1A tbl1 r7 Cooking time (h),10,match
 BON21-005,temperature_C,270,REF-0001 S1A tbl1 r7 Cooking temperature (°C),270,match
-BON21-005,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r7 Sealed + laboratory methods,yes,condition mapped
+BON21-005,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r7 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-005,ceramic,yes,REF-0001 S1A tbl1 r7 Pottery amount (mg),100,arm mapped
 BON21-005,ceramic_powder_mg,100,REF-0001 S1A tbl1 r7 arm / Pottery amount (mg),100,match
 BON21-005,feedstock_mg,65,REF-0001 S1A tbl1 r7 approximate product amount (mg),65,match
@@ -117,7 +117,7 @@ BON21-005,E_over_H,1.083,REF-0001 S1A tbl1 r7 E (%) / H (%),17.0 / 15.7,derived 
 BON21-006,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r7 Product,Rape seed oil,match
 BON21-006,duration_h,10,REF-0001 S1A tbl1 r7 Cooking time (h),10,match
 BON21-006,temperature_C,270,REF-0001 S1A tbl1 r7 Cooking temperature (°C),270,match
-BON21-006,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r7 Sealed + laboratory methods,yes,condition mapped
+BON21-006,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r7 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-006,ceramic,no,REF-0001 S1A tbl1 r7 without-powder column,without pottery powder,arm mapped
 BON21-006,ceramic_powder_mg,0,REF-0001 S1A tbl1 r7 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
 BON21-006,feedstock_mg,65,REF-0001 S1A tbl1 r7 approximate product amount (mg),65,match
@@ -140,7 +140,7 @@ BON21-006,E_over_H,NOT_IN_SUPPLEMENT,REF-0001 S1A tbl1 r7 E/H missing components
 BON21-007,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r8 Product,Rape seed oil,match
 BON21-007,duration_h,17,REF-0001 S1A tbl1 r8 Cooking time (h),17,match
 BON21-007,temperature_C,270,REF-0001 S1A tbl1 r8 Cooking temperature (°C),270,match
-BON21-007,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r8 Sealed + laboratory methods,yes,condition mapped
+BON21-007,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r8 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-007,ceramic,yes,REF-0001 S1A tbl1 r8 Pottery amount (mg),100,arm mapped
 BON21-007,ceramic_powder_mg,100,REF-0001 S1A tbl1 r8 arm / Pottery amount (mg),100,match
 BON21-007,feedstock_mg,65,REF-0001 S1A tbl1 r8 approximate product amount (mg),65,match
@@ -163,7 +163,7 @@ BON21-007,E_over_H,1.0,REF-0001 S1A tbl1 r8 E (%) / H (%),16.2 / 16.2,derived wi
 BON21-008,precursor_feedstock,Rape seed oil,REF-0001 S1A tbl1 r8 Product,Rape seed oil,match
 BON21-008,duration_h,17,REF-0001 S1A tbl1 r8 Cooking time (h),17,match
 BON21-008,temperature_C,270,REF-0001 S1A tbl1 r8 Cooking temperature (°C),270,match
-BON21-008,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r8 Sealed + laboratory methods,yes,condition mapped
+BON21-008,atmosphere,nitrogen (sealed),REF-0001 S1A tbl1 r8 Sealed; laboratory methods paragraph 2; Fig. S1 caption,yes | sealed under nitrogen | evacuated,gas preparation unresolved
 BON21-008,ceramic,no,REF-0001 S1A tbl1 r8 without-powder column,without pottery powder,arm mapped
 BON21-008,ceramic_powder_mg,0,REF-0001 S1A tbl1 r8 arm / Pottery amount (mg),without pottery powder,derived absence of added powder
 BON21-008,feedstock_mg,65,REF-0001 S1A tbl1 r8 approximate product amount (mg),65,match
@@ -834,7 +834,7 @@ BON21-037,atmosphere,air (open tube),REF-0001 S1B tbl1 r27 Sealed + laboratory m
 BON21-037,ceramic,yes,REF-0001 S1B tbl1 r27 Pottery amount (mg),65,arm mapped
 BON21-037,ceramic_powder_mg,65,REF-0001 S1B tbl1 r27 arm / Pottery amount (mg),65,match
 BON21-037,feedstock_mg,> 65,REF-0001 S1B tbl1 r27 approximate product amount (mg),> 65,match
-BON21-037,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r27 group heading / product,Terrestrial animal,source group with project subclass
+BON21-037,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r27 group heading / product,Terrestrial animal,source group with CSV subclass (see PCA text)
 BON21-037,APAA_C18_detected,yes,REF-0001 S1B tbl1 r27 C18 formed,yes,match
 BON21-037,APAA_C20_detected,yes,REF-0001 S1B tbl1 r27 C20 formed (powder arm only),yes,match
 BON21-037,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r27 table headings; no total yield,,unreported
@@ -857,7 +857,7 @@ BON21-038,atmosphere,air (open tube),REF-0001 S1B tbl1 r28 Sealed + laboratory m
 BON21-038,ceramic,yes,REF-0001 S1B tbl1 r28 Pottery amount (mg),65,arm mapped
 BON21-038,ceramic_powder_mg,65,REF-0001 S1B tbl1 r28 arm / Pottery amount (mg),65,match
 BON21-038,feedstock_mg,> 65,REF-0001 S1B tbl1 r28 approximate product amount (mg),> 65,match
-BON21-038,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r28 group heading / product,Terrestrial animal,source group with project subclass
+BON21-038,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r28 group heading / product,Terrestrial animal,source group with CSV subclass (see PCA text)
 BON21-038,APAA_C18_detected,yes,REF-0001 S1B tbl1 r28 C18 formed,yes,match
 BON21-038,APAA_C20_detected,no,REF-0001 S1B tbl1 r28 C20 formed (powder arm only),no,match
 BON21-038,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r28 table headings; no total yield,,unreported
@@ -880,7 +880,7 @@ BON21-039,atmosphere,air (open tube),REF-0001 S1B tbl1 r29 Sealed + laboratory m
 BON21-039,ceramic,yes,REF-0001 S1B tbl1 r29 Pottery amount (mg),65,arm mapped
 BON21-039,ceramic_powder_mg,65,REF-0001 S1B tbl1 r29 arm / Pottery amount (mg),65,match
 BON21-039,feedstock_mg,> 65,REF-0001 S1B tbl1 r29 approximate product amount (mg),> 65,match
-BON21-039,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r29 group heading / product,Terrestrial animal,source group with project subclass
+BON21-039,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r29 group heading / product,Terrestrial animal,source group with CSV subclass (see PCA text)
 BON21-039,APAA_C18_detected,yes,REF-0001 S1B tbl1 r29 C18 formed,yes,match
 BON21-039,APAA_C20_detected,yes,REF-0001 S1B tbl1 r29 C20 formed (powder arm only),yes,match
 BON21-039,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r29 table headings; no total yield,,unreported
@@ -903,7 +903,7 @@ BON21-040,atmosphere,air (open tube),REF-0001 S1B tbl1 r30 Sealed + laboratory m
 BON21-040,ceramic,yes,REF-0001 S1B tbl1 r30 Pottery amount (mg),65,arm mapped
 BON21-040,ceramic_powder_mg,65,REF-0001 S1B tbl1 r30 arm / Pottery amount (mg),65,match
 BON21-040,feedstock_mg,> 65,REF-0001 S1B tbl1 r30 approximate product amount (mg),> 65,match
-BON21-040,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r30 group heading / product,Terrestrial animal,source group with project subclass
+BON21-040,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r30 group heading / product,Terrestrial animal,source group with CSV subclass (see PCA text)
 BON21-040,APAA_C18_detected,yes,REF-0001 S1B tbl1 r30 C18 formed,yes,match
 BON21-040,APAA_C20_detected,yes,REF-0001 S1B tbl1 r30 C20 formed (powder arm only),yes,match
 BON21-040,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r30 table headings; no total yield,,unreported
@@ -926,7 +926,7 @@ BON21-041,atmosphere,air (open tube),REF-0001 S1B tbl1 r31 Sealed + laboratory m
 BON21-041,ceramic,yes,REF-0001 S1B tbl1 r31 Pottery amount (mg),65,arm mapped
 BON21-041,ceramic_powder_mg,65,REF-0001 S1B tbl1 r31 arm / Pottery amount (mg),65,match
 BON21-041,feedstock_mg,> 65,REF-0001 S1B tbl1 r31 approximate product amount (mg),> 65,match
-BON21-041,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r31 group heading / product,Terrestrial animal,source group with project subclass
+BON21-041,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r31 group heading / product,Terrestrial animal,source group with CSV subclass (see PCA text)
 BON21-041,APAA_C18_detected,yes,REF-0001 S1B tbl1 r31 C18 formed,yes,match
 BON21-041,APAA_C20_detected,yes,REF-0001 S1B tbl1 r31 C20 formed (powder arm only),yes,match
 BON21-041,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r31 table headings; no total yield,,unreported
@@ -949,7 +949,7 @@ BON21-042,atmosphere,air (open tube),REF-0001 S1B tbl1 r32 Sealed + laboratory m
 BON21-042,ceramic,yes,REF-0001 S1B tbl1 r32 Pottery amount (mg),65,arm mapped
 BON21-042,ceramic_powder_mg,65,REF-0001 S1B tbl1 r32 arm / Pottery amount (mg),65,match
 BON21-042,feedstock_mg,> 65,REF-0001 S1B tbl1 r32 approximate product amount (mg),> 65,match
-BON21-042,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r32 group heading / product,Terrestrial animal,source group with project subclass
+BON21-042,commodity_group,Terrestrial animal / Animals,REF-0001 S1B tbl1 r32 group heading / product,Terrestrial animal,source group with CSV subclass (see PCA text)
 BON21-042,APAA_C18_detected,yes,REF-0001 S1B tbl1 r32 C18 formed,yes,match
 BON21-042,APAA_C20_detected,yes,REF-0001 S1B tbl1 r32 C20 formed (powder arm only),yes,match
 BON21-042,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl1 r32 table headings; no total yield,,unreported
@@ -972,7 +972,7 @@ BON21-043,atmosphere,air (open tube),REF-0001 S1B tbl2 r4 Sealed + laboratory me
 BON21-043,ceramic,yes,REF-0001 S1B tbl2 r4 Pottery amount (mg),65,arm mapped
 BON21-043,ceramic_powder_mg,65,REF-0001 S1B tbl2 r4 arm / Pottery amount (mg),65,match
 BON21-043,feedstock_mg,65,REF-0001 S1B tbl2 r4 approximate product amount (mg),65,match
-BON21-043,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r4 group heading / product,Aquatic animal,source group with project subclass
+BON21-043,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r4 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-043,APAA_C18_detected,yes,REF-0001 S1B tbl2 r4 C18 formed,yes,match
 BON21-043,APAA_C20_detected,yes,REF-0001 S1B tbl2 r4 C20 formed (powder arm only),yes,match
 BON21-043,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r4 table headings; no total yield,,unreported
@@ -995,7 +995,7 @@ BON21-044,atmosphere,air (open tube),REF-0001 S1B tbl2 r5 Sealed + laboratory me
 BON21-044,ceramic,yes,REF-0001 S1B tbl2 r5 Pottery amount (mg),65,arm mapped
 BON21-044,ceramic_powder_mg,65,REF-0001 S1B tbl2 r5 arm / Pottery amount (mg),65,match
 BON21-044,feedstock_mg,> 65,REF-0001 S1B tbl2 r5 approximate product amount (mg),> 65,match
-BON21-044,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r5 group heading / product,Aquatic animal,source group with project subclass
+BON21-044,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r5 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-044,APAA_C18_detected,yes,REF-0001 S1B tbl2 r5 C18 formed,yes,match
 BON21-044,APAA_C20_detected,yes,REF-0001 S1B tbl2 r5 C20 formed (powder arm only),yes,match
 BON21-044,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r5 table headings; no total yield,,unreported
@@ -1018,7 +1018,7 @@ BON21-045,atmosphere,air (open tube),REF-0001 S1B tbl2 r6 Sealed + laboratory me
 BON21-045,ceramic,yes,REF-0001 S1B tbl2 r6 Pottery amount (mg),65,arm mapped
 BON21-045,ceramic_powder_mg,65,REF-0001 S1B tbl2 r6 arm / Pottery amount (mg),65,match
 BON21-045,feedstock_mg,65,REF-0001 S1B tbl2 r6 approximate product amount (mg),65,match
-BON21-045,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r6 group heading / product,Aquatic animal,source group with project subclass
+BON21-045,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r6 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-045,APAA_C18_detected,yes,REF-0001 S1B tbl2 r6 C18 formed,yes,match
 BON21-045,APAA_C20_detected,yes,REF-0001 S1B tbl2 r6 C20 formed (powder arm only),yes,match
 BON21-045,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r6 table headings; no total yield,,unreported
@@ -1041,7 +1041,7 @@ BON21-046,atmosphere,air (open tube),REF-0001 S1B tbl2 r7 Sealed + laboratory me
 BON21-046,ceramic,yes,REF-0001 S1B tbl2 r7 Pottery amount (mg),65,arm mapped
 BON21-046,ceramic_powder_mg,65,REF-0001 S1B tbl2 r7 arm / Pottery amount (mg),65,match
 BON21-046,feedstock_mg,> 65,REF-0001 S1B tbl2 r7 approximate product amount (mg),> 65,match
-BON21-046,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r7 group heading / product,Aquatic animal,source group with project subclass
+BON21-046,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r7 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-046,APAA_C18_detected,yes,REF-0001 S1B tbl2 r7 C18 formed,yes,match
 BON21-046,APAA_C20_detected,yes,REF-0001 S1B tbl2 r7 C20 formed (powder arm only),yes,match
 BON21-046,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r7 table headings; no total yield,,unreported
@@ -1064,7 +1064,7 @@ BON21-047,atmosphere,air (open tube),REF-0001 S1B tbl2 r8 Sealed + laboratory me
 BON21-047,ceramic,yes,REF-0001 S1B tbl2 r8 Pottery amount (mg),65,arm mapped
 BON21-047,ceramic_powder_mg,65,REF-0001 S1B tbl2 r8 arm / Pottery amount (mg),65,match
 BON21-047,feedstock_mg,> 65,REF-0001 S1B tbl2 r8 approximate product amount (mg),> 65,match
-BON21-047,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r8 group heading / product,Aquatic animal,source group with project subclass
+BON21-047,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r8 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-047,APAA_C18_detected,yes,REF-0001 S1B tbl2 r8 C18 formed,yes,match
 BON21-047,APAA_C20_detected,yes,REF-0001 S1B tbl2 r8 C20 formed (powder arm only),yes,match
 BON21-047,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r8 table headings; no total yield,,unreported
@@ -1087,7 +1087,7 @@ BON21-048,atmosphere,air (open tube),REF-0001 S1B tbl2 r9 Sealed + laboratory me
 BON21-048,ceramic,yes,REF-0001 S1B tbl2 r9 Pottery amount (mg),65,arm mapped
 BON21-048,ceramic_powder_mg,65,REF-0001 S1B tbl2 r9 arm / Pottery amount (mg),65,match
 BON21-048,feedstock_mg,> 65,REF-0001 S1B tbl2 r9 approximate product amount (mg),> 65,match
-BON21-048,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r9 group heading / product,Aquatic animal,source group with project subclass
+BON21-048,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r9 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-048,APAA_C18_detected,yes,REF-0001 S1B tbl2 r9 C18 formed,yes,match
 BON21-048,APAA_C20_detected,yes,REF-0001 S1B tbl2 r9 C20 formed (powder arm only),yes,match
 BON21-048,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r9 table headings; no total yield,,unreported
@@ -1110,7 +1110,7 @@ BON21-049,atmosphere,air (open tube),REF-0001 S1B tbl2 r10 Sealed + laboratory m
 BON21-049,ceramic,yes,REF-0001 S1B tbl2 r10 Pottery amount (mg),65,arm mapped
 BON21-049,ceramic_powder_mg,65,REF-0001 S1B tbl2 r10 arm / Pottery amount (mg),65,match
 BON21-049,feedstock_mg,> 65,REF-0001 S1B tbl2 r10 approximate product amount (mg),> 65,match
-BON21-049,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r10 group heading / product,Aquatic animal,source group with project subclass
+BON21-049,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r10 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-049,APAA_C18_detected,yes,REF-0001 S1B tbl2 r10 C18 formed,yes,match
 BON21-049,APAA_C20_detected,yes,REF-0001 S1B tbl2 r10 C20 formed (powder arm only),yes,match
 BON21-049,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r10 table headings; no total yield,,unreported
@@ -1133,7 +1133,7 @@ BON21-050,atmosphere,air (open tube),REF-0001 S1B tbl2 r11 Sealed + laboratory m
 BON21-050,ceramic,yes,REF-0001 S1B tbl2 r11 Pottery amount (mg),65,arm mapped
 BON21-050,ceramic_powder_mg,65,REF-0001 S1B tbl2 r11 arm / Pottery amount (mg),65,match
 BON21-050,feedstock_mg,> 65,REF-0001 S1B tbl2 r11 approximate product amount (mg),> 65,match
-BON21-050,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r11 group heading / product,Aquatic animal,source group with project subclass
+BON21-050,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r11 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-050,APAA_C18_detected,yes,REF-0001 S1B tbl2 r11 C18 formed,yes,match
 BON21-050,APAA_C20_detected,yes,REF-0001 S1B tbl2 r11 C20 formed (powder arm only),yes,match
 BON21-050,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r11 table headings; no total yield,,unreported
@@ -1156,7 +1156,7 @@ BON21-051,atmosphere,air (open tube),REF-0001 S1B tbl2 r12 Sealed + laboratory m
 BON21-051,ceramic,yes,REF-0001 S1B tbl2 r12 Pottery amount (mg),65,arm mapped
 BON21-051,ceramic_powder_mg,65,REF-0001 S1B tbl2 r12 arm / Pottery amount (mg),65,match
 BON21-051,feedstock_mg,> 65,REF-0001 S1B tbl2 r12 approximate product amount (mg),> 65,match
-BON21-051,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r12 group heading / product,Aquatic animal,source group with project subclass
+BON21-051,commodity_group,Aquatic animal / Animals,REF-0001 S1B tbl2 r12 group heading / product,Aquatic animal,source group with CSV subclass (see PCA text)
 BON21-051,APAA_C18_detected,yes,REF-0001 S1B tbl2 r12 C18 formed,yes,match
 BON21-051,APAA_C20_detected,yes,REF-0001 S1B tbl2 r12 C20 formed (powder arm only),yes,match
 BON21-051,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r12 table headings; no total yield,,unreported
@@ -1179,7 +1179,7 @@ BON21-052,atmosphere,air (open tube),REF-0001 S1B tbl2 r14 Sealed + laboratory m
 BON21-052,ceramic,yes,REF-0001 S1B tbl2 r14 Pottery amount (mg),65,arm mapped
 BON21-052,ceramic_powder_mg,65,REF-0001 S1B tbl2 r14 arm / Pottery amount (mg),65,match
 BON21-052,feedstock_mg,65,REF-0001 S1B tbl2 r14 approximate product amount (mg),65,match
-BON21-052,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r14 group heading / product,Terrestrial plant,source group with project subclass
+BON21-052,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r14 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-052,APAA_C18_detected,yes,REF-0001 S1B tbl2 r14 C18 formed,yes,match
 BON21-052,APAA_C20_detected,no,REF-0001 S1B tbl2 r14 C20 formed (powder arm only),no,match
 BON21-052,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r14 table headings; no total yield,,unreported
@@ -1202,7 +1202,7 @@ BON21-053,atmosphere,air (open tube),REF-0001 S1B tbl2 r15 Sealed + laboratory m
 BON21-053,ceramic,yes,REF-0001 S1B tbl2 r15 Pottery amount (mg),65,arm mapped
 BON21-053,ceramic_powder_mg,65,REF-0001 S1B tbl2 r15 arm / Pottery amount (mg),65,match
 BON21-053,feedstock_mg,65,REF-0001 S1B tbl2 r15 approximate product amount (mg),65,match
-BON21-053,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r15 group heading / product,Terrestrial plant,source group with project subclass
+BON21-053,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r15 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-053,APAA_C18_detected,yes,REF-0001 S1B tbl2 r15 C18 formed,yes,match
 BON21-053,APAA_C20_detected,no,REF-0001 S1B tbl2 r15 C20 formed (powder arm only),no,match
 BON21-053,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r15 table headings; no total yield,,unreported
@@ -1225,7 +1225,7 @@ BON21-054,atmosphere,air (open tube),REF-0001 S1B tbl2 r16 Sealed + laboratory m
 BON21-054,ceramic,yes,REF-0001 S1B tbl2 r16 Pottery amount (mg),65,arm mapped
 BON21-054,ceramic_powder_mg,65,REF-0001 S1B tbl2 r16 arm / Pottery amount (mg),65,match
 BON21-054,feedstock_mg,65,REF-0001 S1B tbl2 r16 approximate product amount (mg),65,match
-BON21-054,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r16 group heading / product,Terrestrial plant,source group with project subclass
+BON21-054,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r16 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-054,APAA_C18_detected,yes,REF-0001 S1B tbl2 r16 C18 formed,yes,match
 BON21-054,APAA_C20_detected,no,REF-0001 S1B tbl2 r16 C20 formed (powder arm only),no,match
 BON21-054,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r16 table headings; no total yield,,unreported
@@ -1248,7 +1248,7 @@ BON21-055,atmosphere,air (open tube),REF-0001 S1B tbl2 r17 Sealed + laboratory m
 BON21-055,ceramic,yes,REF-0001 S1B tbl2 r17 Pottery amount (mg),65,arm mapped
 BON21-055,ceramic_powder_mg,65,REF-0001 S1B tbl2 r17 arm / Pottery amount (mg),65,match
 BON21-055,feedstock_mg,65,REF-0001 S1B tbl2 r17 approximate product amount (mg),65,match
-BON21-055,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r17 group heading / product,Terrestrial plant,source group with project subclass
+BON21-055,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r17 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-055,APAA_C18_detected,yes,REF-0001 S1B tbl2 r17 C18 formed,yes,match
 BON21-055,APAA_C20_detected,no,REF-0001 S1B tbl2 r17 C20 formed (powder arm only),no,match
 BON21-055,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r17 table headings; no total yield,,unreported
@@ -1271,7 +1271,7 @@ BON21-056,atmosphere,air (open tube),REF-0001 S1B tbl2 r18 Sealed + laboratory m
 BON21-056,ceramic,yes,REF-0001 S1B tbl2 r18 Pottery amount (mg),65,arm mapped
 BON21-056,ceramic_powder_mg,65,REF-0001 S1B tbl2 r18 arm / Pottery amount (mg),65,match
 BON21-056,feedstock_mg,65,REF-0001 S1B tbl2 r18 approximate product amount (mg),65,match
-BON21-056,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r18 group heading / product,Terrestrial plant,source group with project subclass
+BON21-056,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r18 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-056,APAA_C18_detected,yes,REF-0001 S1B tbl2 r18 C18 formed,yes,match
 BON21-056,APAA_C20_detected,no,REF-0001 S1B tbl2 r18 C20 formed (powder arm only),no,match
 BON21-056,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r18 table headings; no total yield,,unreported
@@ -1294,7 +1294,7 @@ BON21-057,atmosphere,air (open tube),REF-0001 S1B tbl2 r19 Sealed + laboratory m
 BON21-057,ceramic,yes,REF-0001 S1B tbl2 r19 Pottery amount (mg),65,arm mapped
 BON21-057,ceramic_powder_mg,65,REF-0001 S1B tbl2 r19 arm / Pottery amount (mg),65,match
 BON21-057,feedstock_mg,300,REF-0001 S1B tbl2 r19 approximate product amount (mg),300,match
-BON21-057,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r19 group heading / product,Terrestrial plant,source group with project subclass
+BON21-057,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r19 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-057,APAA_C18_detected,yes,REF-0001 S1B tbl2 r19 C18 formed,yes,match
 BON21-057,APAA_C20_detected,no,REF-0001 S1B tbl2 r19 C20 formed (powder arm only),no,match
 BON21-057,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r19 table headings; no total yield,,unreported
@@ -1317,7 +1317,7 @@ BON21-058,atmosphere,air (open tube),REF-0001 S1B tbl2 r20 Sealed + laboratory m
 BON21-058,ceramic,yes,REF-0001 S1B tbl2 r20 Pottery amount (mg),65,arm mapped
 BON21-058,ceramic_powder_mg,65,REF-0001 S1B tbl2 r20 arm / Pottery amount (mg),65,match
 BON21-058,feedstock_mg,300,REF-0001 S1B tbl2 r20 approximate product amount (mg),300,match
-BON21-058,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r20 group heading / product,Terrestrial plant,source group with project subclass
+BON21-058,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r20 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-058,APAA_C18_detected,yes,REF-0001 S1B tbl2 r20 C18 formed,yes,match
 BON21-058,APAA_C20_detected,no,REF-0001 S1B tbl2 r20 C20 formed (powder arm only),no,match
 BON21-058,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r20 table headings; no total yield,,unreported
@@ -1340,7 +1340,7 @@ BON21-059,atmosphere,air (open tube),REF-0001 S1B tbl2 r21 Sealed + laboratory m
 BON21-059,ceramic,yes,REF-0001 S1B tbl2 r21 Pottery amount (mg),65,arm mapped
 BON21-059,ceramic_powder_mg,65,REF-0001 S1B tbl2 r21 arm / Pottery amount (mg),65,match
 BON21-059,feedstock_mg,300,REF-0001 S1B tbl2 r21 approximate product amount (mg),300,match
-BON21-059,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r21 group heading / product,Terrestrial plant,source group with project subclass
+BON21-059,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r21 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-059,APAA_C18_detected,yes,REF-0001 S1B tbl2 r21 C18 formed,yes,match
 BON21-059,APAA_C20_detected,no,REF-0001 S1B tbl2 r21 C20 formed (powder arm only),no,match
 BON21-059,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r21 table headings; no total yield,,unreported
@@ -1363,7 +1363,7 @@ BON21-060,atmosphere,air (open tube),REF-0001 S1B tbl2 r22 Sealed + laboratory m
 BON21-060,ceramic,yes,REF-0001 S1B tbl2 r22 Pottery amount (mg),65,arm mapped
 BON21-060,ceramic_powder_mg,65,REF-0001 S1B tbl2 r22 arm / Pottery amount (mg),65,match
 BON21-060,feedstock_mg,300,REF-0001 S1B tbl2 r22 approximate product amount (mg),300,match
-BON21-060,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r22 group heading / product,Terrestrial plant,source group with project subclass
+BON21-060,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r22 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-060,APAA_C18_detected,yes,REF-0001 S1B tbl2 r22 C18 formed,yes,match
 BON21-060,APAA_C20_detected,no,REF-0001 S1B tbl2 r22 C20 formed (powder arm only),no,match
 BON21-060,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r22 table headings; no total yield,,unreported
@@ -1386,7 +1386,7 @@ BON21-061,atmosphere,air (open tube),REF-0001 S1B tbl2 r23 Sealed + laboratory m
 BON21-061,ceramic,yes,REF-0001 S1B tbl2 r23 Pottery amount (mg),65,arm mapped
 BON21-061,ceramic_powder_mg,65,REF-0001 S1B tbl2 r23 arm / Pottery amount (mg),65,match
 BON21-061,feedstock_mg,300,REF-0001 S1B tbl2 r23 approximate product amount (mg),300,match
-BON21-061,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r23 group heading / product,Terrestrial plant,source group with project subclass
+BON21-061,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r23 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-061,APAA_C18_detected,yes,REF-0001 S1B tbl2 r23 C18 formed,yes,match
 BON21-061,APAA_C20_detected,no,REF-0001 S1B tbl2 r23 C20 formed (powder arm only),no,match
 BON21-061,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r23 table headings; no total yield,,unreported
@@ -1409,7 +1409,7 @@ BON21-062,atmosphere,air (open tube),REF-0001 S1B tbl2 r24 Sealed + laboratory m
 BON21-062,ceramic,yes,REF-0001 S1B tbl2 r24 Pottery amount (mg),65,arm mapped
 BON21-062,ceramic_powder_mg,65,REF-0001 S1B tbl2 r24 arm / Pottery amount (mg),65,match
 BON21-062,feedstock_mg,300,REF-0001 S1B tbl2 r24 approximate product amount (mg),300,match
-BON21-062,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r24 group heading / product,Terrestrial plant,source group with project subclass
+BON21-062,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r24 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-062,APAA_C18_detected,yes,REF-0001 S1B tbl2 r24 C18 formed,yes,match
 BON21-062,APAA_C20_detected,no,REF-0001 S1B tbl2 r24 C20 formed (powder arm only),no,match
 BON21-062,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r24 table headings; no total yield,,unreported
@@ -1432,7 +1432,7 @@ BON21-063,atmosphere,air (open tube),REF-0001 S1B tbl2 r25 Sealed + laboratory m
 BON21-063,ceramic,yes,REF-0001 S1B tbl2 r25 Pottery amount (mg),65,arm mapped
 BON21-063,ceramic_powder_mg,65,REF-0001 S1B tbl2 r25 arm / Pottery amount (mg),65,match
 BON21-063,feedstock_mg,300,REF-0001 S1B tbl2 r25 approximate product amount (mg),300,match
-BON21-063,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r25 group heading / product,Terrestrial plant,source group with project subclass
+BON21-063,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r25 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-063,APAA_C18_detected,yes,REF-0001 S1B tbl2 r25 C18 formed,yes,match
 BON21-063,APAA_C20_detected,no,REF-0001 S1B tbl2 r25 C20 formed (powder arm only),no,match
 BON21-063,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r25 table headings; no total yield,,unreported
@@ -1455,7 +1455,7 @@ BON21-064,atmosphere,air (open tube),REF-0001 S1B tbl2 r26 Sealed + laboratory m
 BON21-064,ceramic,yes,REF-0001 S1B tbl2 r26 Pottery amount (mg),65,arm mapped
 BON21-064,ceramic_powder_mg,65,REF-0001 S1B tbl2 r26 arm / Pottery amount (mg),65,match
 BON21-064,feedstock_mg,300,REF-0001 S1B tbl2 r26 approximate product amount (mg),300,match
-BON21-064,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r26 group heading / product,Terrestrial plant,source group with project subclass
+BON21-064,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r26 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-064,APAA_C18_detected,yes,REF-0001 S1B tbl2 r26 C18 formed,yes,match
 BON21-064,APAA_C20_detected,no,REF-0001 S1B tbl2 r26 C20 formed (powder arm only),no,match
 BON21-064,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r26 table headings; no total yield,,unreported
@@ -1478,7 +1478,7 @@ BON21-065,atmosphere,air (open tube),REF-0001 S1B tbl2 r27 Sealed + laboratory m
 BON21-065,ceramic,yes,REF-0001 S1B tbl2 r27 Pottery amount (mg),65,arm mapped
 BON21-065,ceramic_powder_mg,65,REF-0001 S1B tbl2 r27 arm / Pottery amount (mg),65,match
 BON21-065,feedstock_mg,300,REF-0001 S1B tbl2 r27 approximate product amount (mg),300,match
-BON21-065,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r27 group heading / product,Terrestrial plant,source group with project subclass
+BON21-065,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r27 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-065,APAA_C18_detected,yes,REF-0001 S1B tbl2 r27 C18 formed,yes,match
 BON21-065,APAA_C20_detected,no,REF-0001 S1B tbl2 r27 C20 formed (powder arm only),no,match
 BON21-065,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r27 table headings; no total yield,,unreported
@@ -1501,7 +1501,7 @@ BON21-066,atmosphere,air (open tube),REF-0001 S1B tbl2 r28 Sealed + laboratory m
 BON21-066,ceramic,yes,REF-0001 S1B tbl2 r28 Pottery amount (mg),65,arm mapped
 BON21-066,ceramic_powder_mg,65,REF-0001 S1B tbl2 r28 arm / Pottery amount (mg),65,match
 BON21-066,feedstock_mg,300,REF-0001 S1B tbl2 r28 approximate product amount (mg),300,match
-BON21-066,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r28 group heading / product,Terrestrial plant,source group with project subclass
+BON21-066,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r28 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-066,APAA_C18_detected,yes,REF-0001 S1B tbl2 r28 C18 formed,yes,match
 BON21-066,APAA_C20_detected,no,REF-0001 S1B tbl2 r28 C20 formed (powder arm only),no,match
 BON21-066,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r28 table headings; no total yield,,unreported
@@ -1524,7 +1524,7 @@ BON21-067,atmosphere,air (open tube),REF-0001 S1B tbl2 r29 Sealed + laboratory m
 BON21-067,ceramic,yes,REF-0001 S1B tbl2 r29 Pottery amount (mg),65,arm mapped
 BON21-067,ceramic_powder_mg,65,REF-0001 S1B tbl2 r29 arm / Pottery amount (mg),65,match
 BON21-067,feedstock_mg,65,REF-0001 S1B tbl2 r29 approximate product amount (mg),65,match
-BON21-067,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r29 group heading / product,Terrestrial plant,source group with project subclass
+BON21-067,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r29 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-067,APAA_C18_detected,yes,REF-0001 S1B tbl2 r29 C18 formed,yes,match
 BON21-067,APAA_C20_detected,no,REF-0001 S1B tbl2 r29 C20 formed (powder arm only),no,match
 BON21-067,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r29 table headings; no total yield,,unreported
@@ -1547,7 +1547,7 @@ BON21-068,atmosphere,air (open tube),REF-0001 S1B tbl2 r30 Sealed + laboratory m
 BON21-068,ceramic,yes,REF-0001 S1B tbl2 r30 Pottery amount (mg),65,arm mapped
 BON21-068,ceramic_powder_mg,65,REF-0001 S1B tbl2 r30 arm / Pottery amount (mg),65,match
 BON21-068,feedstock_mg,300,REF-0001 S1B tbl2 r30 approximate product amount (mg),300,match
-BON21-068,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r30 group heading / product,Terrestrial plant,source group with project subclass
+BON21-068,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r30 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-068,APAA_C18_detected,yes,REF-0001 S1B tbl2 r30 C18 formed,yes,match
 BON21-068,APAA_C20_detected,no,REF-0001 S1B tbl2 r30 C20 formed (powder arm only),no,match
 BON21-068,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r30 table headings; no total yield,,unreported
@@ -1570,7 +1570,7 @@ BON21-069,atmosphere,air (open tube),REF-0001 S1B tbl2 r31 Sealed + laboratory m
 BON21-069,ceramic,yes,REF-0001 S1B tbl2 r31 Pottery amount (mg),65,arm mapped
 BON21-069,ceramic_powder_mg,65,REF-0001 S1B tbl2 r31 arm / Pottery amount (mg),65,match
 BON21-069,feedstock_mg,300,REF-0001 S1B tbl2 r31 approximate product amount (mg),300,match
-BON21-069,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r31 group heading / product,Terrestrial plant,source group with project subclass
+BON21-069,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r31 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-069,APAA_C18_detected,yes,REF-0001 S1B tbl2 r31 C18 formed,yes,match
 BON21-069,APAA_C20_detected,no,REF-0001 S1B tbl2 r31 C20 formed (powder arm only),no,match
 BON21-069,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r31 table headings; no total yield,,unreported
@@ -1593,7 +1593,7 @@ BON21-070,atmosphere,air (open tube),REF-0001 S1B tbl2 r32 Sealed + laboratory m
 BON21-070,ceramic,yes,REF-0001 S1B tbl2 r32 Pottery amount (mg),65,arm mapped
 BON21-070,ceramic_powder_mg,65,REF-0001 S1B tbl2 r32 arm / Pottery amount (mg),65,match
 BON21-070,feedstock_mg,300,REF-0001 S1B tbl2 r32 approximate product amount (mg),300,match
-BON21-070,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r32 group heading / product,Terrestrial plant,source group with project subclass
+BON21-070,commodity_group,Terrestrial plant / Leafy plants,REF-0001 S1B tbl2 r32 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-070,APAA_C18_detected,yes,REF-0001 S1B tbl2 r32 C18 formed,yes,match
 BON21-070,APAA_C20_detected,no,REF-0001 S1B tbl2 r32 C20 formed (powder arm only),no,match
 BON21-070,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r32 table headings; no total yield,,unreported
@@ -1616,7 +1616,7 @@ BON21-071,atmosphere,air (open tube),REF-0001 S1B tbl2 r33 Sealed + laboratory m
 BON21-071,ceramic,yes,REF-0001 S1B tbl2 r33 Pottery amount (mg),65,arm mapped
 BON21-071,ceramic_powder_mg,65,REF-0001 S1B tbl2 r33 arm / Pottery amount (mg),65,match
 BON21-071,feedstock_mg,300,REF-0001 S1B tbl2 r33 approximate product amount (mg),300,match
-BON21-071,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r33 group heading / product,Terrestrial plant,source group with project subclass
+BON21-071,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r33 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-071,APAA_C18_detected,yes,REF-0001 S1B tbl2 r33 C18 formed,yes,match
 BON21-071,APAA_C20_detected,yes,REF-0001 S1B tbl2 r33 C20 formed (powder arm only),yes,match
 BON21-071,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r33 table headings; no total yield,,unreported
@@ -1639,7 +1639,7 @@ BON21-072,atmosphere,air (open tube),REF-0001 S1B tbl2 r34 Sealed + laboratory m
 BON21-072,ceramic,yes,REF-0001 S1B tbl2 r34 Pottery amount (mg),65,arm mapped
 BON21-072,ceramic_powder_mg,65,REF-0001 S1B tbl2 r34 arm / Pottery amount (mg),65,match
 BON21-072,feedstock_mg,300,REF-0001 S1B tbl2 r34 approximate product amount (mg),300,match
-BON21-072,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r34 group heading / product,Terrestrial plant,source group with project subclass
+BON21-072,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r34 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-072,APAA_C18_detected,yes,REF-0001 S1B tbl2 r34 C18 formed,yes,match
 BON21-072,APAA_C20_detected,yes,REF-0001 S1B tbl2 r34 C20 formed (powder arm only),yes,match
 BON21-072,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r34 table headings; no total yield,,unreported
@@ -1662,7 +1662,7 @@ BON21-073,atmosphere,air (open tube),REF-0001 S1B tbl2 r35 Sealed + laboratory m
 BON21-073,ceramic,yes,REF-0001 S1B tbl2 r35 Pottery amount (mg),65,arm mapped
 BON21-073,ceramic_powder_mg,65,REF-0001 S1B tbl2 r35 arm / Pottery amount (mg),65,match
 BON21-073,feedstock_mg,300,REF-0001 S1B tbl2 r35 approximate product amount (mg),300,match
-BON21-073,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r35 group heading / product,Terrestrial plant,source group with project subclass
+BON21-073,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r35 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-073,APAA_C18_detected,yes,REF-0001 S1B tbl2 r35 C18 formed,yes,match
 BON21-073,APAA_C20_detected,yes,REF-0001 S1B tbl2 r35 C20 formed (powder arm only),yes,match
 BON21-073,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r35 table headings; no total yield,,unreported
@@ -1685,7 +1685,7 @@ BON21-074,atmosphere,air (open tube),REF-0001 S1B tbl2 r36 Sealed + laboratory m
 BON21-074,ceramic,yes,REF-0001 S1B tbl2 r36 Pottery amount (mg),65,arm mapped
 BON21-074,ceramic_powder_mg,65,REF-0001 S1B tbl2 r36 arm / Pottery amount (mg),65,match
 BON21-074,feedstock_mg,300,REF-0001 S1B tbl2 r36 approximate product amount (mg),300,match
-BON21-074,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r36 group heading / product,Terrestrial plant,source group with project subclass
+BON21-074,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r36 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-074,APAA_C18_detected,yes,REF-0001 S1B tbl2 r36 C18 formed,yes,match
 BON21-074,APAA_C20_detected,yes,REF-0001 S1B tbl2 r36 C20 formed (powder arm only),yes,match
 BON21-074,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r36 table headings; no total yield,,unreported
@@ -1708,7 +1708,7 @@ BON21-075,atmosphere,air (open tube),REF-0001 S1B tbl2 r37 Sealed + laboratory m
 BON21-075,ceramic,yes,REF-0001 S1B tbl2 r37 Pottery amount (mg),65,arm mapped
 BON21-075,ceramic_powder_mg,65,REF-0001 S1B tbl2 r37 arm / Pottery amount (mg),65,match
 BON21-075,feedstock_mg,300,REF-0001 S1B tbl2 r37 approximate product amount (mg),300,match
-BON21-075,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r37 group heading / product,Terrestrial plant,source group with project subclass
+BON21-075,commodity_group,Terrestrial plant / Cereals/fruits/non-leafy vegetables,REF-0001 S1B tbl2 r37 group heading / product,Terrestrial plant,source group with CSV subclass (see PCA text)
 BON21-075,APAA_C18_detected,yes,REF-0001 S1B tbl2 r37 C18 formed,yes,match
 BON21-075,APAA_C20_detected,yes,REF-0001 S1B tbl2 r37 C20 formed (powder arm only),yes,match
 BON21-075,total_APAA_yield,NOT_REPORTED,REF-0001 S1B tbl2 r37 table headings; no total yield,,unreported
