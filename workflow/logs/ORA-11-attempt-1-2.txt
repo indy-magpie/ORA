@@ -1,0 +1,6 @@
+$ XDG_CACHE_HOME=/tmp/ora-font-cache python analysis/network/scoped.py --out /tmp/ora-ring-figure && cmp /tmp/ora-ring-figure/ring-network.svg results/2026-12-01-ring-network/ring-network.svg && cmp /tmp/ora-ring-figure/ring-network.dot results/2026-12-01-ring-network/ring-network.dot
+REF=4 CMP=4 RXN=3 OBS=16 EVD=25
+fryer-high-oleate: 8 endpoint measurements
+fryer-normal: 8 endpoint measurements
+
+exit_code=0

@@ -1,0 +1,12 @@
+digraph ORA {
+graph [rankdir=LR, bgcolor="white", pad=0.2, nodesep=0.5, ranksep=0.7];
+node [shape=box, style="rounded,filled", fillcolor="#edf4f1", color="#496459", fontname="DejaVu Sans"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#305d53"];
+"CMP-0001" [label="Oleate in sunflower\noil"];
+"CMP-0002" [label="C18 saturated\ncyclopentyl fatty\nacids"];
+"CMP-0003" [label="C18 saturated\ncyclohexyl fatty\nacids"];
+"CMP-0004" [label="APAA-C18"];
+"CMP-0001" -> "CMP-0002" [label="Oleate origin inferred\nfrom frying-oil products", style=solid];
+"CMP-0001" -> "CMP-0003" [label="Oleate origin inferred\nfrom frying-oil products", style=solid];
+"CMP-0003" -> "CMP-0004" [label="Proposed test (CL-72)\nconversion unmeasured", style=dashed, color="#805b38"];
+}

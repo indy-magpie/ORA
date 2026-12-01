@@ -1,1 +1,5 @@
 compound_id,label,entity_type,structure,structure_format,identity_status,legacy_locator,notes
+CMP-0001,Oleate in sunflower oil,compound_class,,,reported_assignment,recovered/network/compounds.csv#C003,C18:1 cis-9 acyl precursor attributed in mixed oils. Legacy free-acid identity narrowed here to the acyl group across unspecified lipid carriers.
+CMP-0002,C18 saturated cyclopentyl fatty acids,compound_class,,,reported_assignment,recovered/network/destaillats_integration_notes.md#line 20,C5–C9 and C10–C14 ring positions. See individual Table 1 peak assignments in the observations.
+CMP-0003,C18 saturated cyclohexyl fatty acids,compound_class,,,reported_assignment,recovered/network/destaillats_integration_notes.md#line 20,C4–C9 and C10–C15 ring positions. Purified starting isomer for the proposed CL-72 test is unspecified.
+CMP-0004,APAA-C18,compound_class,,,unresolved,recovered/network/destaillats_integration_notes.md#CL-72,Class-level target of the proposed conversion. No APAA peak or isomer assigned in this experiment.

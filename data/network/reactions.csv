@@ -1,1 +1,4 @@
 reaction_id,reactant_ids,product_ids,transformation,mechanism_status,legacy_locator,notes
+RXN-0001,CMP-0001,CMP-0002,Oleate to cyclopentyl products,proposed,recovered/network/destaillats_integration_notes.md#line 20,"Precursor attribution in normal and high-oleate potato-frying oils, 140–200 °C over 6 h. Endpoint composition and starting-oil background limit causal inference."
+RXN-0002,CMP-0001,CMP-0003,Oleate to cyclohexyl products,proposed,recovered/network/destaillats_integration_notes.md#line 20,"Precursor attribution in normal and high-oleate potato-frying oils, 140–200 °C over 6 h. Endpoint composition and starting-oil background limit causal inference."
+RXN-0003,CMP-0003,CMP-0004,Cyclohexyl product to APAA-C18,proposed,recovered/network/destaillats_integration_notes.md#CL-72,"Project proposal to heat a purified cyclohexyl CFAM under archaeological model conditions and assay for APAA-C18. Temperature, duration, matrix and individual isomer unspecified."
