@@ -1,5 +1,3 @@
 # Research checkpoint
 
-ORA-16 · attempt 1 · review
-
-Base commit `44ea3c4c790e1e5a3f5b20640bc27a9f5f4d8e11`. Direct Table 1/2 transcription, arithmetic and two anchor controls ready for independent review.
+ORA-16 complete after separate review. Four identified and four predicted positions were checked against Dobson. Conditional carbon counts reproduce the two triene controls; cross-study letters and conversion remain unverified. Artifact commit `8528580a14f8e661218f652871dd1991feeabb6f`. See `workflow/reports/ORA-16-attempt-1.json`. This invocation reached three reviewed completions. Check the required inputs for ORA-17 and ORA-18.
