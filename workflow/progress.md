@@ -1,3 +1,5 @@
 # Research checkpoint
 
-ORA-15 complete after separate review. Confirmed the printed interim criterion and a 0.006 laboratory margin. All 28 complete rapeseed pairs place the maximum TVD at 0.421382 under three simultaneous condition changes. Artifact commit `bbce1b6f8bbbd626fd6d689ff24bf4b02e6bff1f`. See `workflow/reports/ORA-15-attempt-1.json`. Select ORA-16.
+ORA-16 · attempt 1 · in_progress
+
+Base commit `44ea3c4c790e1e5a3f5b20640bc27a9f5f4d8e11`. Check source ring positions and compute conditional homologous side-chain indices.
