@@ -1,0 +1,32 @@
+$ XDG_CACHE_HOME=/tmp/ora-font-cache python analysis/network/scoped.py --out /tmp/ora15-network && cmp /tmp/ora15-network/ring-network.svg results/2026-12-01-ring-network/ring-network.svg
+REF=4 CMP=5 RXN=3 OBS=42 EVD=55
+S1B-terrestrial animal: 1 endpoint measurements
+S1B-terrestrial plant: 1 endpoint measurements
+field-buried-salmon: 1 endpoint measurements
+fryer-high-oleate: 8 endpoint measurements
+fryer-normal: 8 endpoint measurements
+rapeseed-1-with: 1 endpoint measurements
+rapeseed-1-without: 1 endpoint measurements
+rapeseed-10-with: 1 endpoint measurements
+rapeseed-10-without: 1 endpoint measurements
+rapeseed-2-with: 1 endpoint measurements
+rapeseed-2-without: 1 endpoint measurements
+rapeseed-3-with: 1 endpoint measurements
+rapeseed-3-without: 1 endpoint measurements
+rapeseed-4-with: 1 endpoint measurements
+rapeseed-4-without: 1 endpoint measurements
+rapeseed-5-with: 1 endpoint measurements
+rapeseed-5-without: 1 endpoint measurements
+rapeseed-6-with: 1 endpoint measurements
+rapeseed-6-without: 1 endpoint measurements
+rapeseed-7-with: 1 endpoint measurements
+rapeseed-7-without: 1 endpoint measurements
+rapeseed-8-with: 1 endpoint measurements
+rapeseed-8-without: 1 endpoint measurements
+rapeseed-9-with: 1 endpoint measurements
+rapeseed-9-without: 1 endpoint measurements
+reported-reference-aquatic animals: 1 endpoint measurements
+reported-reference-terrestrial animals: 1 endpoint measurements
+reported-reference-terrestrial plants: 1 endpoint measurements
+
+exit_code=0

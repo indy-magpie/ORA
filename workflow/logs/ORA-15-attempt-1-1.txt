@@ -1,0 +1,6 @@
+$ cd /tmp/ora15-clean && python analysis/audits/criterion.py /tmp/ora15-independent && for f in /tmp/ora15-independent/*.csv; do cmp "$f" "results/2026-12-02-criterion/$(basename "$f")" || exit 1; done
+Laboratory groups: [('Aquatic animal', 9, 9, 0, 9, Decimal('0.062'), Decimal('0.570')), ('Terrestrial animal', 6, 6, 1, 5, Decimal('0.000'), Decimal('0.056')), ('Terrestrial plant', 24, 24, 19, 5, Decimal('0.000'), Decimal('0.051'))] ; aquatic and outside extrema: 0.062 0.056 margin 0.006
+Field printed ratios: Counter({'-': 48, '0.11': 1, '0.09': 1, '0.10': 1})
+28 complete-profile pairs; maximum: ('BON21-001', '270', '1', 'sealed', 'BON21-015', '200', '5', 'open', 'temperature|duration|tube', 0.42138161838161836) reference distances: [('C18:1', 'C18:2', 0.372), ('C18:1', 'α-C18:3', 0.544938938938939), ('C18:2', 'α-C18:3', 0.4373008008008008)]
+
+exit_code=0
