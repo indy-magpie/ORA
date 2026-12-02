@@ -1,0 +1,6 @@
+# ORA-15 attempt 1 — fresh_context — pass
+Baseline 569baa9; candidate c49674bdef35e1be807a16275c2039856408ff56. Final observation table SHA-256 63cc231e7cb996c3e60bef58fc19709ef5a9cfe2566ebb574daa6ffbaf3601ca, evidence 0a0dc66077ca21bab487cecf6fb05ae75683507e2f8bd1ac6b77854f7ea7f422, memo 50ef15d02187afb8029de4bb5ead5b1b36d6ba0ced759483b850c2a8397f6135.
+
+C1 passed after correction of modal wording, attribution, and identification of the separate salmon skimmings vessel. The reviewer read the XML and supplementary Word tables. C2 passed. Independent ZIP/XML parsing and Fraction arithmetic reproduced every S1B and S2 ratio/locator, all 20 Table 1 outcomes, eight E/H values, 28 pair distances, three reference distances and both extrema. Twelve single-condition comparisons peaked at 0.242; across all 28 the maximum was 0.421381618382. The source-field grouping and 48 dashes were checked. C3 passed. Source qualifiers, holding times, descriptive populations and relative signals are explicit.
+
+Commands included git archive, independent Python source extraction, criterion.py and diff of all seven generated CSVs, scoped.py and cmp on the network DOT/SVG, sha256sum, recovery and workflow checks, and git diff --check. All final checks passed. The study design provides no general minimum heating time or classification accuracy.
