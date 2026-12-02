@@ -370,8 +370,8 @@
         "ORA-12"
       ],
       "validation": "repository",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -387,7 +387,8 @@
           "id": "ORA-14-C3",
           "description": "Mechanical findings are separated from scientific judgements; each finding states its consequence for use in a reviewed network, and no legacy row is promoted to evidence by this audit."
         }
-      ]
+      ],
+      "base_commit": "e3698a1ec398f93d4e171925f78525d2e32d035b"
     },
     {
       "id": "ORA-15",
