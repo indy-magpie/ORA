@@ -1,0 +1,17 @@
+13fbef3
+$ python -m unittest discover -s tests -p test_workflow.py
+ERROR: test_blocked_source_does_not_prevent_independent_code_audit (test_workflow.WorkflowChecks.test_blocked_source_does_not_prevent_independent_code_audit)
+ERROR: test_initial_queue_selects_baseline (test_workflow.WorkflowChecks.test_initial_queue_selects_baseline)
+ERROR: test_valid_historical_report_survives_later_output_edit (test_workflow.WorkflowChecks.test_valid_historical_report_survives_later_output_edit)
+FAIL: test_premature_completion_is_rejected (test_workflow.WorkflowChecks.test_premature_completion_is_rejected)
+Ran 11 tests in 1.937s
+FAILED (failures=1, errors=3)
+
+applied patch e3698a1
+$ python -m unittest discover -s tests -p test_workflow.py
+ERROR: test_blocked_source_does_not_prevent_independent_code_audit (test_workflow.WorkflowChecks.test_blocked_source_does_not_prevent_independent_code_audit)
+FAIL: test_initial_queue_selects_baseline (test_workflow.WorkflowChecks.test_initial_queue_selects_baseline)
+FAIL: test_premature_completion_is_rejected (test_workflow.WorkflowChecks.test_premature_completion_is_rejected)
+FAIL: test_valid_historical_report_survives_later_output_edit (test_workflow.WorkflowChecks.test_valid_historical_report_survives_later_output_edit)
+Ran 11 tests in 2.169s
+FAILED (failures=3, errors=1)

@@ -1,0 +1,5 @@
+2 December 2026 | End-of-run input checks
+work/leads/ contains one regular file: 2026-12-01-external-review-leads.md
+SHA-256 a5b48f6e82d24f5971cf1ed4e7fc6679417b80d45116d2bdf01c6bcd131b1f0c
+work/primary/ORA-17/: no files present. work/primary/ORA-18/: no files present.
+The earlier full texts in work/primary/ORA-10/ are Dobson (1996) and Destaillats & Angers (2005). The ORA-18 historical mechanisms require additional primary articles.

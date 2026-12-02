@@ -1,0 +1,9 @@
+{
+  "task_id": "ORA-18",
+  "attempt": 1,
+  "status": "blocked",
+  "summary": "No historical primary articles were supplied in work/primary/ORA-18/. The two previously checked ORA-10 PDFs do not establish the additional thermal, alkaline, catalytic and co-product claims.",
+  "base_commit": "2b6e7c47249ff78c37d5f045b878c55e420a2402",
+  "resume_when": "Place lawfully obtained primary pages in work/primary/ORA-18/ covering the experimental conditions, product identification, workup and yield denominators. Start with Michael (1966, parts II\u2013III) for the heated versus Pd/C-treated fractions and Sagredos (1971) for the diene controls. Provide original pages plus any translation used for non-English passages. Check supplied claims and explicitly mark the remainder unavailable.",
+  "input_log": "workflow/logs/ORA-17-18-inputs.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "ORA-17",
+  "attempt": 1,
+  "status": "blocked",
+  "summary": "No citation-database exports or citing-paper full texts and supplements were supplied. The external lead alone cannot enumerate the citing population or establish what each author printed or applied.",
+  "base_commit": "2b6e7c47249ff78c37d5f045b878c55e420a2402",
+  "resume_when": "Place forward-citation exports for Bondetti et al. (10.1111/arcm.12631) from at least two named citation sources in work/leads/, ideally including retrieval dates, identifiers and full bibliographic fields. Supply accessible citing papers and their per-sample supplements or documented access gaps in work/primary/ORA-17/. Enumerate and deduplicate the exports; document the citing-statement schema in docs/provenance.md before entering any rows.",
+  "input_log": "workflow/logs/ORA-17-18-inputs.txt"
+}
