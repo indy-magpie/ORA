@@ -399,7 +399,7 @@
         "ORA-09"
       ],
       "validation": "analysis",
-      "status": "in_progress",
+      "status": "review",
       "attempts": 1,
       "report": null,
       "blocker": null,

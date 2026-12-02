@@ -94,7 +94,11 @@ def draw(tables, out):
     dot = ['digraph ORA {', 'graph [rankdir=LR, bgcolor="white", pad=0.2, nodesep=0.5, ranksep=0.7];',
            'node [shape=box, style="rounded,filled", fillcolor="#edf4f1", color="#496459", fontname="DejaVu Sans"];',
            'edge [fontname="DejaVu Sans", fontsize=10, color="#305d53"];']
+    participants = {compound for edge in tables["RXN"].values()
+                    for field in ("reactant_ids", "product_ids") for compound in edge[field].split(";")}
     for key, row in tables["CMP"].items():
+        if key not in participants:
+            continue
         label = json.dumps("\n".join(textwrap.wrap(row["label"], 20)))
         dot.append(f'"{key}" [label={label}];')
     for key, row in tables["RXN"].items():

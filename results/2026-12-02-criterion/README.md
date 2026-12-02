@@ -1,0 +1,7 @@
+# Reference-series ratios and treatment distances
+
+From the repository root run `python analysis/audits/criterion.py /tmp/ora-criterion` and compare the seven CSVs with this directory. The standard-library generator uses the ORA-04 and ORA-06 audited source representations. The S1B laboratory inventory retains every printed ratio and its cell locator. Group counts distinguish printed zero from missingness. S2 field samples remain separate; a dash is unavailable. No ratios were imputed.
+
+For the eight complete rapeseed profiles, divide each A–I value by the sum of its own nine printed values. TVD is half the sum of the nine absolute differences. An incomplete or absent profile supplies no distance: ten powder-free rapeseed arms have no reported composition and two cooler powder arms have no detected profile. E/H is calculated on the same displayed E and H. For each pure precursor close both complete powder-arm replicates separately and average them before comparing the three means. All pair tables name the treatments or precursor references. The combined-condition maximum and the individual reference distances are descriptive.
+
+The external review lead received 2 December 2026 is identified by filename and SHA-256 in the ORA-14 audit. The CL-22/23 arithmetic, source qualifiers, buried salmon count and temperature-series coverage were checked directly. The proposed 0.06 value belongs to the source authors. This package performs no threshold fitting or accuracy evaluation.

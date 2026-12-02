@@ -1,0 +1,40 @@
+treatment,group,food,reported_ratio,locator
+BON21-037,Terrestrial animal,Red Deer1,0.053,REF-0001 S1B tbl1 r27 column APAA_C20_over_C18
+BON21-038,Terrestrial animal,Organic Butter,0.000,REF-0001 S1B tbl1 r28 column APAA_C20_over_C18
+BON21-039,Terrestrial animal,Elk,0.028,REF-0001 S1B tbl1 r29 column APAA_C20_over_C18
+BON21-040,Terrestrial animal,Red Deer2,0.056,REF-0001 S1B tbl1 r30 column APAA_C20_over_C18
+BON21-041,Terrestrial animal,Beaver-6,0.021,REF-0001 S1B tbl1 r31 column APAA_C20_over_C18
+BON21-042,Terrestrial animal,Pork,0.037,REF-0001 S1B tbl1 r32 column APAA_C20_over_C18
+BON21-043,Aquatic animal,Cod Liver Oil,0.271,REF-0001 S1B tbl2 r4 column APAA_C20_over_C18
+BON21-044,Aquatic animal,Salmon Fat,0.128,REF-0001 S1B tbl2 r5 column APAA_C20_over_C18
+BON21-045,Aquatic animal,Salmon Oil,0.062,REF-0001 S1B tbl2 r6 column APAA_C20_over_C18
+BON21-046,Aquatic animal,Duck,0.136,REF-0001 S1B tbl2 r7 column APAA_C20_over_C18
+BON21-047,Aquatic animal,Catfish,0.212,REF-0001 S1B tbl2 r8 column APAA_C20_over_C18
+BON21-048,Aquatic animal,Sturgeon,0.070,REF-0001 S1B tbl2 r9 column APAA_C20_over_C18
+BON21-049,Aquatic animal,Unio Shellfish,0.154,REF-0001 S1B tbl2 r10 column APAA_C20_over_C18
+BON21-050,Aquatic animal,Viviparus Shellfish,0.570,REF-0001 S1B tbl2 r11 column APAA_C20_over_C18
+BON21-051,Aquatic animal,Perch,0.322,REF-0001 S1B tbl2 r12 column APAA_C20_over_C18
+BON21-052,Terrestrial plant,Chestnut Flour,0.000,REF-0001 S1B tbl2 r14 column APAA_C20_over_C18
+BON21-053,Terrestrial plant,Hazelnut Oil,0.000,REF-0001 S1B tbl2 r15 column APAA_C20_over_C18
+BON21-054,Terrestrial plant,Hemp Oil,0.000,REF-0001 S1B tbl2 r16 column APAA_C20_over_C18
+BON21-055,Terrestrial plant,Rice Bran Oil,0.000,REF-0001 S1B tbl2 r17 column APAA_C20_over_C18
+BON21-056,Terrestrial plant,Walnut Oil,0.000,REF-0001 S1B tbl2 r18 column APAA_C20_over_C18
+BON21-057,Terrestrial plant,Leek leave,0.000,REF-0001 S1B tbl2 r19 column APAA_C20_over_C18
+BON21-058,Terrestrial plant,Leek white part,0.000,REF-0001 S1B tbl2 r20 column APAA_C20_over_C18
+BON21-059,Terrestrial plant,Onion,0.000,REF-0001 S1B tbl2 r21 column APAA_C20_over_C18
+BON21-060,Terrestrial plant,Cabbage,0.000,REF-0001 S1B tbl2 r22 column APAA_C20_over_C18
+BON21-061,Terrestrial plant,Almond,0.000,REF-0001 S1B tbl2 r23 column APAA_C20_over_C18
+BON21-062,Terrestrial plant,Walnut,0.000,REF-0001 S1B tbl2 r24 column APAA_C20_over_C18
+BON21-063,Terrestrial plant,Wheat,0.000,REF-0001 S1B tbl2 r25 column APAA_C20_over_C18
+BON21-064,Terrestrial plant,Barley,0.000,REF-0001 S1B tbl2 r26 column APAA_C20_over_C18
+BON21-065,Terrestrial plant,Carrot leave,0.000,REF-0001 S1B tbl2 r27 column APAA_C20_over_C18
+BON21-066,Terrestrial plant,Carrot,0.000,REF-0001 S1B tbl2 r28 column APAA_C20_over_C18
+BON21-067,Terrestrial plant,Olive oil,0.000,REF-0001 S1B tbl2 r29 column APAA_C20_over_C18
+BON21-068,Terrestrial plant,Pistachio,0.000,REF-0001 S1B tbl2 r30 column APAA_C20_over_C18
+BON21-069,Terrestrial plant,Viburnum,0.000,REF-0001 S1B tbl2 r31 column APAA_C20_over_C18
+BON21-070,Terrestrial plant,Spinach,0.000,REF-0001 S1B tbl2 r32 column APAA_C20_over_C18
+BON21-071,Terrestrial plant,Millet seed,0.051,REF-0001 S1B tbl2 r33 column APAA_C20_over_C18
+BON21-072,Terrestrial plant,Quinoa seed,0.007,REF-0001 S1B tbl2 r34 column APAA_C20_over_C18
+BON21-073,Terrestrial plant,Rice grain,0.004,REF-0001 S1B tbl2 r35 column APAA_C20_over_C18
+BON21-074,Terrestrial plant,Sesame seed,0.003,REF-0001 S1B tbl2 r36 column APAA_C20_over_C18
+BON21-075,Terrestrial plant,Acorn seed,0.006,REF-0001 S1B tbl2 r37 column APAA_C20_over_C18
