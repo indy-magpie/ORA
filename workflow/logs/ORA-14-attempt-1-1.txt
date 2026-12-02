@@ -1,0 +1,19 @@
+$ python analysis/audits/network_consistency.py /tmp/ora14-check.csv && cmp /tmp/ora14-check.csv data/audit/ORA-14-network-rows.csv
+recovered/integration/claims.csv 34 unique keys
+recovered/integration/materials.csv 4 unique keys
+recovered/integration/phd_actualistic_experiments.csv 6 unique keys
+recovered/integration/phd_material_experiments.csv 15 unique keys
+recovered/integration/precursor_mechanism_matrix-1.csv 6 unique keys
+recovered/integration/precursor_mechanism_matrix.csv 6 unique keys
+recovered/network/compounds-1.csv 37 unique keys
+recovered/network/compounds.csv 21 unique keys
+recovered/network/isomer_assignments-1.csv 9 unique keys
+recovered/network/isomer_assignments.csv 9 unique keys
+recovered/network/reaction_evidence-1.csv 53 unique keys
+recovered/network/reaction_evidence-2.csv 57 unique keys
+recovered/network/reaction_evidence.csv 27 unique keys
+recovered/network/reactions-1.csv 32 unique keys
+recovered/network/reactions.csv 20 unique keys
+1175 audit rows
+
+exit_code=0
