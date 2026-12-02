@@ -1,0 +1,7 @@
+$ python scripts/check_workflow.py check
+PASS: 38 recovered files match the recovery inventory.
+This checks recovered bytes and row counts, not sources or conclusions.
+PASS: 20 task records are structurally consistent.
+This does not validate scientific findings or establish that a review actually occurred.
+
+exit_code=0

@@ -1,0 +1,4 @@
+$ cd /tmp/ora16-clean && python analysis/network/ring_positions.py /tmp/ora16-clean-output && diff -qr -x README.md /tmp/ora16-clean-output results/2026-12-02-ring-positions
+9 spans; 4 identified; 2 anchored checks; 9 conditionally compared profile labels.
+
+exit_code=0
