@@ -6,6 +6,12 @@ The first empirical milestone ends at ORA-09; the mechanism and integration
 tracks supply the subsequent paper package. Work may continue on independent
 eligible tasks if a required source blocks another track.
 
+ORA-14 to ORA-20 were added on 1 December 2026, after the first paper package
+was accepted. They extend the criterion, citing-literature and mechanism tracks
+toward a revised package. ORA-17 and ORA-18 need author-supplied files under the
+ignored `work/` directory; record filenames, SHA-256 digests and receipt dates,
+and block the task if a required file is absent.
+
 ## ORA-01 — Confirm the baseline and provenance rules
 
 Dependencies: none. Validation: repository.
@@ -261,6 +267,146 @@ Acceptance criteria:
 - **ORA-13-C1:** Every central claim maps to checked evidence/results, with contrary evidence, scope and uncertainty visible; missing work is not narrated as completed.
 - **ORA-13-C2:** A fresh checkout regenerates the selected paper outputs using declared inputs, or each restricted-input exception has a precise retrieval route and limitation.
 - **ORA-13-C3:** The package distinguishes a reviewed draft from author-approved publication; outstanding scientific, licensing and dissemination decisions are listed, with no automatic public release.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-14 — Audit the recovered network versions for internal consistency
+
+Dependencies: ORA-11, ORA-12. Validation: repository.
+
+Inputs: `recovered/network/`; `recovered/integration/claims.csv`; `recovered/integration/precursor_mechanism_matrix.csv`; `recovered/integration/precursor_mechanism_matrix-1.csv`; `docs/recovery.md`; `docs/audits/ORA-12-integration.md`; `any author-supplied audit notes under work/leads/`.
+
+Check every recovered compound, reaction, evidence, isomer and matrix file, version by version, without choosing a canonical one or editing the archive. For each version test: identifier uniqueness and foreign keys; reactions without evidence and compounds without any reaction; proposed or inferred intermediates with no onward reaction; endpoint observations recorded as evidence for an unobserved intermediate step; edges, class labels or notes that still assert something the claims register marks withdrawn or corrected; source-access labels that disagree between files; the grade and strength vocabularies in use; side-chain index conventions that differ between sources; register claims whose status rests on single unreplicated samples; and claims that depend on an alignment the register itself marks unresolved. Treat supplied audit notes as leads to confirm or refute. Add a small checker if it makes the tests repeatable; label it new code.
+
+Deliverables: docs/audits/ORA-14-network-consistency.md, a row-level table under data/audit/ keyed by file and original row key, and any new checker with its log.
+
+Acceptance criteria:
+
+- **ORA-14-C1:** Every recovered network and integration table version is covered by the declared checks; each finding cites the file path and original row key, and the protected archive is unchanged.
+- **ORA-14-C2:** Each disagreement between the claims register and a table, and between versions of the same table, is listed with exact rows and left unrepaired; no version is declared canonical or merged.
+- **ORA-14-C3:** Mechanical findings are separated from scientific judgements; each finding states its consequence for use in a reviewed network, and no legacy row is promoted to evidence by this audit.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-15 — Establish the C20/C18 criterion baseline and its margins
+
+Dependencies: ORA-04, ORA-06, ORA-09. Validation: analysis.
+
+Inputs: `data/raw/source_manifest.csv`; `data/audit/ORA-04-treatment-cells.csv`; `data/audit/ORA-06-field-cells.csv`; `results/2026-12-01-bondetti-reviewed/rapeseed.csv`; `results/2026-12-01-bondetti-reviewed/rapeseed_contrasts.csv`; `results/2026-12-01-bondetti-reviewed/reference_distances.csv`; `recovered/integration/claims.csv`.
+
+Record how REF-0001 itself states the APAA C20/C18 criterion: which quantity is the numerator, the value and the qualifier attached to it, the reference groups and counts behind it, the burial test and its size, what the article says about C20 APAAs from non-aquatic sources, which temperatures and durations were tested for formation, and the limits the authors state. Enter these as source-checked rows, keeping reported observations apart from author interpretation and preserving the article's wording at the stated locator. Then, from audited cells only, tabulate the reported C20/C18 values by commodity group with counts, the lowest value in the aquatic group and the highest outside it, and their difference. Tabulate the profile distance between rapeseed treatments for all pairs, naming the conditions that differ, beside the distances between the pure-precursor references. Treat register claims CL-22 and CL-23 as leads to reproduce or correct. Do not fit, tune or propose a threshold.
+
+Deliverables: Source-checked REF-0001 observation and evidence rows, a versioned results/<date>-criterion/ package with a clean regeneration command, and docs/findings-criterion.md.
+
+Acceptance criteria:
+
+- **ORA-15-C1:** Each recorded statement about the criterion has an exact locator, is typed as reported observation or author interpretation, and keeps the article's own qualifiers; nothing is restated more strongly or more weakly than printed.
+- **ORA-15-C2:** Every derived value regenerates from audited cells by a clean command with counts, denominators, missingness and laboratory/field separation explicit; each legacy figure is reproduced or shown not to reproduce, with the reason.
+- **ORA-15-C3:** The memo states what these data can and cannot support: no threshold is proposed or evaluated for classification accuracy, relative ratios are not treated as yields, and small group sizes are reported as counts and not as population estimates.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-16 — Map reported ring positions to APAA side-chain indices
+
+Dependencies: ORA-05, ORA-11. Validation: analysis.
+
+Inputs: `data/literature/observations.csv`; `data/literature/evidence.csv`; `data/network/compounds.csv`; `data/audit/ORA-05-assignment-crosswalk.csv`; `docs/audits/ORA-10-mechanism-sources.md`; `recovered/network/isomer_assignments.csv`; `recovered/network/isomer_assignments-1.csv`; `results/2026-12-01-bondetti-reviewed/reference.csv`.
+
+For every ring position in the reviewed records, both those identified and those a source scheme predicts without observing, compute the alkyl and carboxyl-side chain lengths that an ortho-disubstituted benzene ring at the same carbons would carry, using the chain-length identity: ring start minus one, plus ring size, plus alkyl length, equals parent chain length. State the index convention used and reconcile it with any source that counts differently. Test the calculation on the two cases the recovered isomer tables call mechanistically anchored. Then set the resulting indices beside the isomer ranges the sources report for oleate-derived APAAs and beside the oleate reference profile, as a conditional comparison only: the REF-0001 peak letters remain unresolved across studies under ORA-05. Create no structural assignment.
+
+Deliverables: New code under analysis/network/, a versioned results/<date>-ring-positions/ table and README, and docs/audits/ORA-16-ring-positions.md.
+
+Acceptance criteria:
+
+- **ORA-16-C1:** Each ring position has a source locator and a status of identified, predicted but unobserved, or project hypothesis; the arithmetic, index convention and test cases are explicit.
+- **ORA-16-C2:** The table regenerates from tracked inputs by a clean command; every comparison with an APAA profile is labelled conditional on the unresolved letter alignment and on the sources' identification limits.
+- **ORA-16-C3:** The note states that positional correspondence is not evidence of conversion, that a missing isomer is not a negative result without a detection limit, and that the purified-intermediate experiment remains a proposal.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-17 — Audit how the citing literature states and applies the criterion
+
+Dependencies: ORA-15. Validation: source.
+
+Inputs: `docs/findings-criterion.md`; `docs/provenance.md`; `data/literature/references.csv`; `author-supplied citation-database exports and lead files under work/leads/`; `author-supplied full texts and supplements under work/primary/ORA-17/`.
+
+First extend docs/provenance.md with a citing-statement table (`citations.csv`, `CIT-0001` upward): one row per statement in a citing work about the criterion or about APAA formation conditions, with the citing and cited references, exact locator, the criterion as printed (numerator, operator and value), which of the cited article's qualifiers are carried, the wording on formation conditions, whether the statement is applied to samples and to how many, whether published per-sample values allow the classification to be recomputed, access basis and review status. Enumerate the works citing REF-0001 from at least two citation sources, deduplicated by DOI, with counts per source and access status per work. Read each accessible work directly and record its statements. Supplied lead files and their classifications are unverified: confirm, correct or leave each unverified. Where a printed form of the criterion differs from REF-0001, record exactly what is printed and test against published per-sample data whether classification followed the printed form; where those data are unavailable, record that the effect cannot be determined. Quote only the few words needed to fix a reading. Record works from one research group, or reusing one dataset, as dependent.
+
+Deliverables: The schema extension, data/literature/citations.csv, verified reference rows, a coverage table and docs/audits/ORA-17-citing-literature.md.
+
+Acceptance criteria:
+
+- **ORA-17-C1:** The citing population is enumerated from at least two sources with counts, deduplication and per-work access status; coverage limits and any concentration by research group or access route are stated; works not read are labelled and not classified.
+- **ORA-17-C2:** Every recorded statement is checked at an exact locator in the document actually read, by direct reading and not from an automated summary; each lead classification is confirmed, corrected or left unverified with the reason.
+- **ORA-17-C3:** The audit separates what is printed, how it is applied and whether the published data show an effect on classification; it attributes no cause or intent to any discrepancy and describes each work only as far as the checked rows support.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-18 — Source-check the historical mechanism claims
+
+Dependencies: ORA-10, ORA-14. Validation: source.
+
+Inputs: `docs/audits/ORA-10-mechanism-sources.md`; `docs/audits/ORA-14-network-consistency.md`; `recovered/network/README-4.md`; `recovered/network/reaction_evidence-2.csv`; `recovered/network/compounds-1.csv`; `recovered/network/reactions-1.csv`; `recovered/integration/precursor_mechanism_matrix-1.csv`; `recovered/integration/claims.csv`; `author-supplied full texts under work/primary/ORA-18/`.
+
+Continue ORA-10 beyond its first two claims. Select and list up to ten further load-bearing claims with the reason for each, covering: which precursors cyclise under alkaline conditions and the negative controls; any catalyst-free thermal route and any intermediate isolated from it; where an aromatic product was observed in the heated mixture and where it appeared only after catalytic or other analytical treatment; the bicyclic branch and its share of products; proposed hydrogen-transfer steps and any search for their co-products; which source each arrow of the schemes used in archaeological papers cites, and what that source reports; and whether C20 or C22 precursors were heated under controlled conditions. For every yield and product identification record the conditions and the full measurement chain (preparation, catalyst, enrichment and derivatisation), and state whether the reported property, such as aromaticity or saturation, was present before that chain. For a source not in English give the original passage locator and identify the translation. A source not supplied leaves its claims visibly unverified.
+
+Deliverables: docs/audits/ORA-18-mechanism-sources.md, a source and claim audit table under data/audit/, verified reference rows and source-checked observations.
+
+Acceptance criteria:
+
+- **ORA-18-C1:** The claim set and its rationale are explicit; each claim is checked at an exact primary location in a source actually read, or labelled secondary or unavailable; legacy access labels are not inherited.
+- **ORA-18-C2:** Every observation records its conditions and measurement chain; a property created by workup or catalytic treatment is never recorded as a property of the heated product, and each yield keeps its denominator and product class.
+- **ORA-18-C3:** Observed products, isolated intermediates, author mechanisms, later citations of them and project hypotheses remain distinct; contrary evidence and conflicts between sources and legacy notes are preserved; translations are identified.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-19 — Extend the reviewed network and generate the precursor-by-route matrix
+
+Dependencies: ORA-14, ORA-16, ORA-18. Validation: source.
+
+Inputs: `docs/audits/ORA-18-mechanism-sources.md`; `docs/audits/ORA-14-network-consistency.md`; `docs/audits/ORA-16-ring-positions.md`; `docs/provenance.md`; `data/network/`; `data/literature/`; `analysis/network/scoped.py`.
+
+Add the audited ORA-18 claims to the reviewed tables. Extend docs/provenance.md so that ring formation and aromatisation are always separate reactions and each compound carries a controlled product class (acyclic precursor, non-aromatic monocyclic, bicyclic or aromatic); record the migration of the ORA-11 rows. Attach an endpoint observation to an overall-conversion reaction, never to an unobserved intermediate step. Generate, from the evidence rows and not by hand, a matrix of precursor against route with separate entries for ring formation and for aromatisation, each one of: demonstrated under stated conditions, proposed, contradicted, not tested, or carried by citation only. Include a precursor as an explicit not-tested row where the audited sources report no controlled experiment. Regenerate the principal figure with evidential status on every edge and with missing steps shown as gaps. Propose no replacement mechanism.
+
+Deliverables: Reviewed CSV tables with legacy mappings, validator results, and a versioned results/<date>-network/ package holding the generated matrix and figure with data, script and caption.
+
+Acceptance criteria:
+
+- **ORA-19-C1:** Every CMP/RXN/OBS/EVD/REF link and controlled value validates; the schema changes and the migration of earlier reviewed rows are documented; legacy locators are retained.
+- **ORA-19-C2:** The matrix and figure regenerate from tracked tables by a clean command; every cell traces to evidence rows or is explicitly not tested, and no cell or edge combines ring formation with aromatisation.
+- **ORA-19-C3:** Each edge states its status and conditions; unsupported steps appear as hypotheses or gaps, connectivity is not presented as a route operating in a cooking vessel, and scope omissions are listed.
+
+For large tables, checkpoint the covered row ranges and remaining rows. A
+budget pause does not turn partial coverage into acceptance. Record the real
+checks and evidence in the report; do not fabricate a successful run or review.
+
+## ORA-20 — Revise the paper package
+
+Dependencies: ORA-15, ORA-17, ORA-19. Validation: synthesis.
+
+Inputs: `docs/paper/`; `docs/findings-bondetti.md`; `docs/findings-criterion.md`; `docs/audits/ORA-17-citing-literature.md`; `the accepted ORA-19 matrix and figure`; `docs/reproducibility.md`; `any author-supplied review notes under work/leads/`.
+
+Revise the draft so that it carries four linked parts: the laboratory reanalysis, the criterion as its source states it, how the citing literature states and applies it, and the mechanism evidence summarised by the matrix and figure, with full records as supplementary material. Report the model comparison as the results support it, including its sensitivity to individual foods. State the conditions under which the pure-precursor references and the foods were heated. Attribute every published result to its source in the abstract and the text. Verify and cite existing guidance on these biomarkers and earlier archaeological use of the cyclic fatty acid literature before positioning the paper against them. Treat supplied review notes as leads. Replace internal project notes in the reference list with accepted records or supplementary material. Prepare, for author approval and without deciding them, the authorship and acknowledgement lines, a factual statement of the author's prior involvement in any reanalysed study drawn from that study's published acknowledgements, the data and code availability statement, and the reuse terms of each source whose data are extracted.
+
+Deliverables: Revised docs/paper/ draft, claim and evidence table, supplementary index, regeneration script and an updated list of author decisions.
+
+Acceptance criteria:
+
+- **ORA-20-C1:** Every central claim maps to accepted evidence or results with scope, contrary evidence and uncertainty; statements about other authors' work go no further than the checked rows; missing work is not narrated as completed.
+- **ORA-20-C2:** A fresh checkout regenerates the selected outputs from declared inputs, or each restricted input has a precise retrieval route and stated limitation.
+- **ORA-20-C3:** The package distinguishes a reviewed draft from author-approved publication; authorship, the prior-involvement statement, venue, licences, reuse rights and inclusion of proposed experiments are listed as open author decisions, with no public release.
 
 For large tables, checkpoint the covered row ranges and remaining rows. A
 budget pause does not turn partial coverage into acceptance. Record the real

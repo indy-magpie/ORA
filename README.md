@@ -110,7 +110,7 @@ Before adding evidence or interpreting outputs, read
 ## Codex research tasks
 
 The [Codex handoff](docs/codex-handoff.md) starts a bounded research loop with
-[13 task cards](docs/codex-tasks.md), a [durable queue](workflow/tasks.json),
+[20 task cards](docs/codex-tasks.md), a [durable queue](workflow/tasks.json),
 source checking and separate review. See [the loop protocol](docs/codex-loop.md)
 for checkpoints, acceptance records, dependencies and blocked tasks.
 

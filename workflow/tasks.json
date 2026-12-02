@@ -361,6 +361,197 @@
         }
       ],
       "base_commit": "665b9289a5eaaf8d64c8362890bde0abc7eded9b"
+    },
+    {
+      "id": "ORA-14",
+      "title": "Audit the recovered network versions for internal consistency",
+      "depends_on": [
+        "ORA-11",
+        "ORA-12"
+      ],
+      "validation": "repository",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-14-C1",
+          "description": "Every recovered network and integration table version is covered by the declared checks; each finding cites the file path and original row key, and the protected archive is unchanged."
+        },
+        {
+          "id": "ORA-14-C2",
+          "description": "Each disagreement between the claims register and a table, and between versions of the same table, is listed with exact rows and left unrepaired; no version is declared canonical or merged."
+        },
+        {
+          "id": "ORA-14-C3",
+          "description": "Mechanical findings are separated from scientific judgements; each finding states its consequence for use in a reviewed network, and no legacy row is promoted to evidence by this audit."
+        }
+      ]
+    },
+    {
+      "id": "ORA-15",
+      "title": "Establish the C20/C18 criterion baseline and its margins",
+      "depends_on": [
+        "ORA-04",
+        "ORA-06",
+        "ORA-09"
+      ],
+      "validation": "analysis",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-15-C1",
+          "description": "Each recorded statement about the criterion has an exact locator, is typed as reported observation or author interpretation, and keeps the article's own qualifiers; nothing is restated more strongly or more weakly than printed."
+        },
+        {
+          "id": "ORA-15-C2",
+          "description": "Every derived value regenerates from audited cells by a clean command with counts, denominators, missingness and laboratory/field separation explicit; each legacy figure is reproduced or shown not to reproduce, with the reason."
+        },
+        {
+          "id": "ORA-15-C3",
+          "description": "The memo states what these data can and cannot support: no threshold is proposed or evaluated for classification accuracy, relative ratios are not treated as yields, and small group sizes are reported as counts and not as population estimates."
+        }
+      ]
+    },
+    {
+      "id": "ORA-16",
+      "title": "Map reported ring positions to APAA side-chain indices",
+      "depends_on": [
+        "ORA-05",
+        "ORA-11"
+      ],
+      "validation": "analysis",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-16-C1",
+          "description": "Each ring position has a source locator and a status of identified, predicted but unobserved, or project hypothesis; the arithmetic, index convention and test cases are explicit."
+        },
+        {
+          "id": "ORA-16-C2",
+          "description": "The table regenerates from tracked inputs by a clean command; every comparison with an APAA profile is labelled conditional on the unresolved letter alignment and on the sources' identification limits."
+        },
+        {
+          "id": "ORA-16-C3",
+          "description": "The note states that positional correspondence is not evidence of conversion, that a missing isomer is not a negative result without a detection limit, and that the purified-intermediate experiment remains a proposal."
+        }
+      ]
+    },
+    {
+      "id": "ORA-17",
+      "title": "Audit how the citing literature states and applies the criterion",
+      "depends_on": [
+        "ORA-15"
+      ],
+      "validation": "source",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-17-C1",
+          "description": "The citing population is enumerated from at least two sources with counts, deduplication and per-work access status; coverage limits and any concentration by research group or access route are stated; works not read are labelled and not classified."
+        },
+        {
+          "id": "ORA-17-C2",
+          "description": "Every recorded statement is checked at an exact locator in the document actually read, by direct reading and not from an automated summary; each lead classification is confirmed, corrected or left unverified with the reason."
+        },
+        {
+          "id": "ORA-17-C3",
+          "description": "The audit separates what is printed, how it is applied and whether the published data show an effect on classification; it attributes no cause or intent to any discrepancy and describes each work only as far as the checked rows support."
+        }
+      ]
+    },
+    {
+      "id": "ORA-18",
+      "title": "Source-check the historical mechanism claims",
+      "depends_on": [
+        "ORA-10",
+        "ORA-14"
+      ],
+      "validation": "source",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-18-C1",
+          "description": "The claim set and its rationale are explicit; each claim is checked at an exact primary location in a source actually read, or labelled secondary or unavailable; legacy access labels are not inherited."
+        },
+        {
+          "id": "ORA-18-C2",
+          "description": "Every observation records its conditions and measurement chain; a property created by workup or catalytic treatment is never recorded as a property of the heated product, and each yield keeps its denominator and product class."
+        },
+        {
+          "id": "ORA-18-C3",
+          "description": "Observed products, isolated intermediates, author mechanisms, later citations of them and project hypotheses remain distinct; contrary evidence and conflicts between sources and legacy notes are preserved; translations are identified."
+        }
+      ]
+    },
+    {
+      "id": "ORA-19",
+      "title": "Extend the reviewed network and generate the precursor-by-route matrix",
+      "depends_on": [
+        "ORA-14",
+        "ORA-16",
+        "ORA-18"
+      ],
+      "validation": "source",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-19-C1",
+          "description": "Every CMP/RXN/OBS/EVD/REF link and controlled value validates; the schema changes and the migration of earlier reviewed rows are documented; legacy locators are retained."
+        },
+        {
+          "id": "ORA-19-C2",
+          "description": "The matrix and figure regenerate from tracked tables by a clean command; every cell traces to evidence rows or is explicitly not tested, and no cell or edge combines ring formation with aromatisation."
+        },
+        {
+          "id": "ORA-19-C3",
+          "description": "Each edge states its status and conditions; unsupported steps appear as hypotheses or gaps, connectivity is not presented as a route operating in a cooking vessel, and scope omissions are listed."
+        }
+      ]
+    },
+    {
+      "id": "ORA-20",
+      "title": "Revise the paper package",
+      "depends_on": [
+        "ORA-15",
+        "ORA-17",
+        "ORA-19"
+      ],
+      "validation": "synthesis",
+      "status": "pending",
+      "attempts": 0,
+      "report": null,
+      "blocker": null,
+      "acceptance": [
+        {
+          "id": "ORA-20-C1",
+          "description": "Every central claim maps to accepted evidence or results with scope, contrary evidence and uncertainty; statements about other authors' work go no further than the checked rows; missing work is not narrated as completed."
+        },
+        {
+          "id": "ORA-20-C2",
+          "description": "A fresh checkout regenerates the selected outputs from declared inputs, or each restricted input has a precise retrieval route and stated limitation."
+        },
+        {
+          "id": "ORA-20-C3",
+          "description": "The package distinguishes a reviewed draft from author-approved publication; authorship, the prior-involvement statement, venue, licences, reuse rights and inclusion of proposed experiments are listed as open author decisions, with no public release."
+        }
+      ]
     }
   ]
 }
