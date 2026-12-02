@@ -1,0 +1,10 @@
+source,locator,ring_start,ring_end,status,reading
+REF-0002,"p. 109 Table 2, double bond 9/radical 8, 1,5 shift; p. 106 Table 1 peaks 3 and 5",4,9,identified,Unbracketed in Table 2 and assigned in the used oils
+REF-0002,"p. 109 Table 2, double bond 9/radical 8, 1,6 shift",9,13,predicted but unobserved,Bracketed by the authors
+REF-0002,"p. 109 Table 2, double bond 9/radical 11, 1,5 shift; p. 106 Table 1 peaks 7 and 8",10,15,identified,Unbracketed in Table 2 and assigned in the used oils
+REF-0002,"p. 109 Table 2, double bond 9/radical 11, 1,6 shift",6,10,predicted but unobserved,Bracketed by the authors
+REF-0002,"p. 109 Table 2, double bond 8/radical 10, 1,5 shift",9,14,predicted but unobserved,Bracketed by the authors
+REF-0002,"p. 109 Table 2, double bond 8/radical 10, 1,6 shift; p. 106 Table 1 peaks 1 and 4",5,9,identified,Unbracketed in Table 2 and assigned in the used oils
+REF-0002,"p. 109 Table 2, double bond 10/radical 9, 1,5 shift",5,10,predicted but unobserved,Bracketed by the authors
+REF-0002,"p. 109 Table 2, double bond 10/radical 9, 1,6 shift; p. 106 Table 1 peaks 2 and 6",10,14,identified,Unbracketed in Table 2 and assigned in the used oils
+project comparison,"C8–C13 span tested against REF-0002 p. 109 Table 2 and archived E maximum in recovered/network/reaction_evidence.csv R010/Evershed",8,13,project hypothesis,Arithmetic test case for n=4; absent from the eight Table 2 positions
