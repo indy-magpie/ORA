@@ -1,0 +1,177 @@
+{
+  "task_id": "ORA-15",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "569baa9d1ceef80016d0f2cf7257a3792370c6ca",
+  "artifact_commit": "bbce1b6f8bbbd626fd6d689ff24bf4b02e6bff1f",
+  "summary": "Confirmed the printed interim criterion and a 0.006 laboratory margin. All 28 complete rapeseed pairs place the maximum TVD at 0.421382 under three simultaneous condition changes.",
+  "outputs": [
+    {
+      "path": "analysis/audits/criterion.py",
+      "sha256": "c6808ac49ca70ce280281a95de172622151d7dd7f33f0425277dbf4ab719091d"
+    },
+    {
+      "path": "analysis/network/scoped.py",
+      "sha256": "7c171c2f6db28b477040c2b848959e69ecf2f80651d6ac5d50aeca79b217767b"
+    },
+    {
+      "path": "data/network/compounds.csv",
+      "sha256": "0bcc7cfb048814f6c5a2cd2cd9eeb4e15ccd9449c60df7bb401ad34196708808"
+    },
+    {
+      "path": "data/literature/observations.csv",
+      "sha256": "63cc231e7cb996c3e60bef58fc19709ef5a9cfe2566ebb574daa6ffbaf3601ca"
+    },
+    {
+      "path": "data/literature/evidence.csv",
+      "sha256": "0a0dc66077ca21bab487cecf6fb05ae75683507e2f8bd1ac6b77854f7ea7f422"
+    },
+    {
+      "path": "docs/findings-criterion.md",
+      "sha256": "50ef15d02187afb8029de4bb5ead5b1b36d6ba0ced759483b850c2a8397f6135"
+    },
+    {
+      "path": "results/2026-12-02-criterion/README.md",
+      "sha256": "dd64921242e6f23116d76255ddc52d650f48030f0f63bb29cc637cfa144a6cdb"
+    },
+    {
+      "path": "results/2026-12-02-criterion/field.csv",
+      "sha256": "d50cff93f7bdcaf11ba2ddeb71b116c902bf7c2fd069e9d71e2a9e6688baf81a"
+    },
+    {
+      "path": "results/2026-12-02-criterion/groups.csv",
+      "sha256": "d0b1c6d65636b2fa78f055e55642bf4decbdce781de8454d94e98193915d4b9e"
+    },
+    {
+      "path": "results/2026-12-02-criterion/laboratory.csv",
+      "sha256": "c7312047a3d8a041938796c2ad10360987f4fd279cd8eb96228fe7451f3f999f"
+    },
+    {
+      "path": "results/2026-12-02-criterion/margin.csv",
+      "sha256": "e9668213be20a529b4e143c5452e32c320e2a29b4be44c0b648f020ff427cff9"
+    },
+    {
+      "path": "results/2026-12-02-criterion/rapeseed-EH.csv",
+      "sha256": "2189338ae457e877bd3d92398f62676c36c7669bd45bb7c58ec9a61e6ae051c4"
+    },
+    {
+      "path": "results/2026-12-02-criterion/rapeseed-pairs.csv",
+      "sha256": "7a9be831d410c1d73f37ab328eae7b05295d15a747a5462faaef873b484be481"
+    },
+    {
+      "path": "results/2026-12-02-criterion/references.csv",
+      "sha256": "3a084914e53f78f5cfda2d4f54de776b52526205c8821bacd4b9317b07f85177"
+    },
+    {
+      "path": "workflow/logs/ORA-15-attempt-1-1.txt",
+      "sha256": "3ecfbd6a949110898648e9136cd0dd1672a43a8db3e8d1faee6a2961e0d699bf"
+    },
+    {
+      "path": "workflow/logs/ORA-15-attempt-1-2.txt",
+      "sha256": "c985d1f51f1d156c6c636b2cb3350efdc1284916a6967ac77fb6ac540e793414"
+    },
+    {
+      "path": "workflow/logs/ORA-15-attempt-1-3.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-15-attempt-1-4.txt",
+      "sha256": "8691e3f43bd3225aefd0a0e3af2bb32e704fc25b7a69a6cc71af684ea4937d31"
+    },
+    {
+      "path": "workflow/logs/ORA-15-attempt-1-5.txt",
+      "sha256": "fa77ab6dcf895a30623113e37b6ee812c6cd35b0cbb9693a0c18de550e6b1cf6"
+    },
+    {
+      "path": "workflow/reviews/ORA-15-attempt-1.md",
+      "sha256": "417516403953d651247eeb2c8e91f7d0adb022fd580d0b26a0f47a1a93299e0a"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cd /tmp/ora15-clean && python analysis/audits/criterion.py /tmp/ora15-independent && for f in /tmp/ora15-independent/*.csv; do cmp \"$f\" \"results/2026-12-02-criterion/$(basename \"$f\")\" || exit 1; done",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-15-attempt-1-1.txt"
+    },
+    {
+      "command": "XDG_CACHE_HOME=/tmp/ora-font-cache python analysis/network/scoped.py --out /tmp/ora15-network && cmp /tmp/ora15-network/ring-network.svg results/2026-12-01-ring-network/ring-network.svg",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-15-attempt-1-2.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-15-attempt-1-3.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-15-attempt-1-4.txt"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-15-attempt-1-5.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-15-C1",
+      "result": "pass",
+      "evidence": [
+        "data/literature/observations.csv",
+        "data/literature/evidence.csv",
+        "docs/findings-criterion.md",
+        "workflow/reviews/ORA-15-attempt-1.md"
+      ]
+    },
+    {
+      "id": "ORA-15-C2",
+      "result": "pass",
+      "evidence": [
+        "analysis/audits/criterion.py",
+        "docs/findings-criterion.md",
+        "results/2026-12-02-criterion/README.md",
+        "results/2026-12-02-criterion/field.csv",
+        "results/2026-12-02-criterion/groups.csv",
+        "results/2026-12-02-criterion/laboratory.csv",
+        "results/2026-12-02-criterion/margin.csv",
+        "results/2026-12-02-criterion/rapeseed-EH.csv",
+        "results/2026-12-02-criterion/rapeseed-pairs.csv",
+        "results/2026-12-02-criterion/references.csv",
+        "workflow/reviews/ORA-15-attempt-1.md"
+      ]
+    },
+    {
+      "id": "ORA-15-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/findings-criterion.md",
+        "results/2026-12-02-criterion/README.md",
+        "workflow/reviews/ORA-15-attempt-1.md"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "claim": "C20/C18 numerator, interim proposal, source populations and burial limits",
+      "source": "REF-0001",
+      "locator": "Lipid analysis paragraph 3; Distinguishing aquatic from terrestrial resources paragraphs 1\u20133 and Fig. 5; S1B and S2",
+      "assessment": "Read XML and audited cells; reported counts and qualifier preserved separately from laboratory extrema and six-month field values."
+    },
+    {
+      "claim": "Formation conditions and legacy CL-22/23",
+      "source": "REF-0001",
+      "locator": "Table 1 data rows 1\u201310; Time and temperature paragraph 1; S1A A\u2013I cells and S1B Salmon Oil and Red Deer2 ratios",
+      "assessment": "Direct comparison distinguishes sufficient conditions, conditional non-detections and multivariable treatment pairs; all reported rounded legacy values reproduced."
+    }
+  ],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-15-attempt-1.md"
+  },
+  "limitations": [
+    "Reference groups and burial samples are small. Ratios are relative responses; no classifier was fitted or evaluated."
+  ]
+}

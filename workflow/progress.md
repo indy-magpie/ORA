@@ -1,5 +1,3 @@
 # Research checkpoint
 
-ORA-15 · attempt 1 · review
-
-Base commit `569baa9d1ceef80016d0f2cf7257a3792370c6ca`. Complete source extraction and computed margins ready for separate review.
+ORA-15 complete after separate review. Confirmed the printed interim criterion and a 0.006 laboratory margin. All 28 complete rapeseed pairs place the maximum TVD at 0.421382 under three simultaneous condition changes. Artifact commit `bbce1b6f8bbbd626fd6d689ff24bf4b02e6bff1f`. See `workflow/reports/ORA-15-attempt-1.json`. Select ORA-16.
