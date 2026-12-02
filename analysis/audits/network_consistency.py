@@ -152,7 +152,10 @@ def check(output):
                 add(path,k,"interpretation","different substrate","R012 C001; CL-17–18; CL-54",r["substrate_catalyst"],"Mixed or diene materials on a triene edge cannot identify a unique precursor. Preserve one-sample and field-design limits.")
             if (rid,study)==("R009","S-Langley2024"):
                 add(path,k,"interpretation","letter alignment","CL-50",r["observation"],"The physical side chains underlying E/H are unresolved across studies.")
+            if study=="S-Michael1966" and rid in {"R019","R024","R025","R009","R012"}:
+                add(path,k,"interpretation","preparation or subsequent treatment","CL-11; C18:2 matrix; reactions-1.csv#R024",r["conditions"],"R019 reports dilution with methyl laurate, R012 reports neat ester; R024 refers back to the mixture, R009 omits dilution and R025 describes subsequent Pd/C treatment.")
             if rid=="R032":
+                add(path,k,"interpretation","scope of alkaline exclusion","CL-30",r["notes"],"A negative direct diene control does not test an upstream desaturation route.")
                 add(path,k,"interpretation","nominal negative control","CL-10; compounds-1.csv#C040",r["observation"],"Trace cyclic products are reported; a blank product field must not become an exact zero.")
             if (rid,study)==("R026","S-Sagredos1971"):
                 add(path,k,"interpretation","alkali versus ceramic","CL-40",r["conditions"],"An alkaline preparation is not a ceramic control.")
