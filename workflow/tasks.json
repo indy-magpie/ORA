@@ -399,8 +399,8 @@
         "ORA-09"
       ],
       "validation": "analysis",
-      "status": "pending",
-      "attempts": 0,
+      "status": "in_progress",
+      "attempts": 1,
       "report": null,
       "blocker": null,
       "acceptance": [
@@ -416,7 +416,8 @@
           "id": "ORA-15-C3",
           "description": "The memo states what these data can and cannot support: no threshold is proposed or evaluated for classification accuracy, relative ratios are not treated as yields, and small group sizes are reported as counts and not as population estimates."
         }
-      ]
+      ],
+      "base_commit": "569baa9d1ceef80016d0f2cf7257a3792370c6ca"
     },
     {
       "id": "ORA-16",
