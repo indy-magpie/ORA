@@ -101,6 +101,7 @@ def check(output):
         "reactions":{"R005":("CL-03","Monocyclic IMDA label conflicts with register correction."),"R006":("CL-03","Second IMDA label requires the same distinction."),"R014":("CL-02","APAA to phenyl-acid edge retains withdrawn attribution."),"R019":("CL-11","Triene-to-dienyl edge does not represent the matrix C18:2-to-cyclohexene proposal."),"R025":("CL-11","Analytical Pd/C aromatisation and decarboxylation complicate the drawn carboxyl-retaining edge."),"R028":("CL-01","Drawn co-product remains in graph despite later negative evidence."),"R030":("CL-03","Single edge combines bicyclic ring formation and aromatisation.")},
         "claims":{"CL-12":("README-4.md lines 64–65","Index range uses a different origin; convert before comparing."),"CL-16":("phd_material_experiments.csv LBX-1A–1C and LBX-2A–2C","Single preparation per condition limits generalisation; check temperatures by row."),"CL-17":("phd_material_experiments.csv LBX-2C","One granite preparation; no population error estimate."),"CL-18":("phd_actualistic_experiments.csv X01–X04","Four griddle records share one experiment label; independent heating events and an exact minimum are unestablished."),"CL-26":("CL-50; ORA-12","Between-study distance requires unresolved letter alignment; equal nominal temperatures exist despite different systems."),"CL-31":("CL-50","A short-chain interpretation of H requires cross-study structural alignment."),"CL-32":("CL-42; CL-54","Unmeasured mineralogy and unreplicated cells limit route attribution."),"CL-53":("compounds.csv C020","Homologue class does not give an EPA/DHA precursor experiment.")}}
     judgments["compounds"].update({
+        "C028":("alpha-C18:3 matrix, intermediate_observed","No isolation asserted here but the matrix reports isolable assigned alkali material. Compare preparation and species before equating them."),
         "C029":("CL-11","One fitted identity has a recorded synthetic standard."),
         "C030":("CL-11","A second fitted identity has a recorded synthetic standard."),
         "C031":("CL-11","Recorded as inferred; conflicts with three standard-matched product identities."),
@@ -128,6 +129,8 @@ def check(output):
                 add(p,k,"interpretation","claim comparison",refs[rid],r["strength"],"Read the recorded observation separately from its assignment to this edge; see audit discussion.")
     for path in families["precursor_mechanism_matrix"]:
         for k,row in records[path].items():
+            if k.startswith("alpha-C18:3"):
+                add(path,k,"interpretation","intermediate isolation","compounds-1.csv#C028",row["intermediate_observed"],"The matrix reports isolable alkali dienes; C028 denies isolation. C033 is a distinct monoene.")
             if k.startswith("C18:1"):
                 add(path,k,"interpretation","scope of prior desaturation","claims.csv#CL-30; integration notes lines 20–24",row["requires_prior_desaturation"],"Alkaline-route condition and universal prerequisite have different scope.")
             if k.startswith("C18:2"):
@@ -152,6 +155,8 @@ def check(output):
                 add(path,k,"interpretation","different substrate","R012 C001; CL-17–18; CL-54",r["substrate_catalyst"],"Mixed or diene materials on a triene edge cannot identify a unique precursor. Preserve one-sample and field-design limits.")
             if (rid,study)==("R009","S-Langley2024"):
                 add(path,k,"interpretation","letter alignment","CL-50",r["observation"],"The physical side chains underlying E/H are unresolved across studies.")
+            if rid=="R012" and "YIELD IN THE CORPUS" in r["notes"]:
+                add(path,k,"interpretation","yield-count conflict","CL-11; R012/Michael and Evershed",r["observation"],"Triene conversion on potsherd and an aromatic fraction relative to methyl linoleate have different substrates and measurement chains.")
             if study=="S-Michael1966" and rid in {"R019","R024","R025","R009","R012"}:
                 add(path,k,"interpretation","preparation or subsequent treatment","CL-11; C18:2 matrix; reactions-1.csv#R024",r["conditions"],"R019 reports dilution with methyl laurate, R012 reports neat ester; R024 refers back to the mixture, R009 omits dilution and R025 describes subsequent Pd/C treatment.")
             if rid=="R032":
