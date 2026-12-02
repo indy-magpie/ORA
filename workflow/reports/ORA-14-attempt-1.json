@@ -1,0 +1,101 @@
+{
+  "task_id": "ORA-14",
+  "attempt": 1,
+  "status": "done",
+  "base_commit": "e3698a1ec398f93d4e171925f78525d2e32d035b",
+  "artifact_commit": "8094de539455819e063bbf74c014f8839b2a8699",
+  "summary": "Audited 336 records across 15 independent CSV snapshots. Field-level differences, graph and access inconsistencies, unreplicated cells and unresolved letter mappings remain explicit.",
+  "outputs": [
+    {
+      "path": "analysis/audits/network_consistency.py",
+      "sha256": "370440ae7818c41dcb42fbd20a7bfd9ef507f52fa94899d7f20bfdf50c5a2c58"
+    },
+    {
+      "path": "data/audit/ORA-14-network-rows.csv",
+      "sha256": "4f06252528094cd2e7f86311def584299eddf71d7226d85447e63414fa7b978f"
+    },
+    {
+      "path": "docs/audits/ORA-14-network-consistency.md",
+      "sha256": "577e1a8a41aec7386d0d06e36be96d3a86f35573283e2bd60044b772522bb2a8"
+    },
+    {
+      "path": "workflow/logs/ORA-14-attempt-1-1.txt",
+      "sha256": "7543ecb65ea510f8176d05e31286da1978b0a402d30a84f3f74116876c0eccde"
+    },
+    {
+      "path": "workflow/logs/ORA-14-attempt-1-2.txt",
+      "sha256": "df739f2ca24d15547f2591729fc1ac3a1935e42a9d55a4650e416d8f0588f322"
+    },
+    {
+      "path": "workflow/logs/ORA-14-attempt-1-3.txt",
+      "sha256": "8691e3f43bd3225aefd0a0e3af2bb32e704fc25b7a69a6cc71af684ea4937d31"
+    },
+    {
+      "path": "workflow/logs/ORA-14-attempt-1-4.txt",
+      "sha256": "fa77ab6dcf895a30623113e37b6ee812c6cd35b0cbb9693a0c18de550e6b1cf6"
+    },
+    {
+      "path": "workflow/reviews/ORA-14-attempt-1.md",
+      "sha256": "e18ac446e6f12c51ca046711f6e0f2e14bdc627ea67a0f0907836e797406da53"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python analysis/audits/network_consistency.py /tmp/ora14-check.csv && cmp /tmp/ora14-check.csv data/audit/ORA-14-network-rows.csv",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-14-attempt-1-1.txt"
+    },
+    {
+      "command": "python scripts/verify_recovery.py",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-14-attempt-1-2.txt"
+    },
+    {
+      "command": "python scripts/check_workflow.py check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-14-attempt-1-3.txt"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "log_path": "workflow/logs/ORA-14-attempt-1-4.txt"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "ORA-14-C1",
+      "result": "pass",
+      "evidence": [
+        "analysis/audits/network_consistency.py",
+        "data/audit/ORA-14-network-rows.csv",
+        "workflow/reviews/ORA-14-attempt-1.md"
+      ]
+    },
+    {
+      "id": "ORA-14-C2",
+      "result": "pass",
+      "evidence": [
+        "data/audit/ORA-14-network-rows.csv",
+        "docs/audits/ORA-14-network-consistency.md",
+        "workflow/reviews/ORA-14-attempt-1.md"
+      ]
+    },
+    {
+      "id": "ORA-14-C3",
+      "result": "pass",
+      "evidence": [
+        "docs/audits/ORA-14-network-consistency.md",
+        "workflow/reviews/ORA-14-attempt-1.md"
+      ]
+    }
+  ],
+  "source_checks": [],
+  "review": {
+    "mode": "fresh_context",
+    "verdict": "pass",
+    "path": "workflow/reviews/ORA-14-attempt-1.md"
+  },
+  "limitations": [
+    "This is an archive consistency audit. No historical claim or access label was accepted as primary scientific evidence."
+  ]
+}
